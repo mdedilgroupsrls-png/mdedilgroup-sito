@@ -60,12 +60,12 @@ Ogni lunedì: i contenuti "pronti" della lista (con il video online) si programm
 | gio 11/2 | legno | A-Frame L strato dopo strato |
 | sab 13/2 | — | **LIBERO** |
 | mar 16/2 | legno | A-frame più fotografate |
-| gio 18/2 | — | **LIBERO** |
+| gio 18/2 | esterni | **reel articolo facciata ventilata EUR** (#14, pronto 3/12; articolo in Home mar 16/2, giorno occupato) |
 | sab 20/2 | legno | villaggio unico, meta ricercata |
 | mar 23/2 | — | **LIBERO** |
 | gio 25/2 | legno | Vivresti in una casa così? A-Frame L |
 
-**Contenuti pronti non programmati: 1 / 26** (3/12/2026: #13 reel cappotto termico; giorni LIBERI rimasti: 11, da gio 7/1 a mar 23/2)
+**Contenuti pronti non programmati: 2 / 26** (3/12/2026: #13 reel cappotto termico, #14 reel facciata ventilata EUR; giorni LIBERI rimasti: 10, da gio 7/1 a mar 23/2)
 
 | # | Reel | File | Stato |
 |---|---|---|---|
@@ -81,6 +81,7 @@ Ogni lunedì: i contenuti "pronti" della lista (con il video online) si programm
 | 11 | Reel articolo IVA al 10% (detrazioni; vetro sfocato, lounge) | video/articolo-iva-10-reel.mp4 | **programmato martedì 8/12 ore 11:12**, il 24/11 |
 | 12 | Reel articolo impianto elettrico (interni; vetro sfocato con barra oro, card numeri, nu-disco 116 bpm) | video/rifacimento-impianto-elettrico-roma-reel.mp4 | **programmato martedì 29/12 ore 11:08** (+ post scheda Google 11:11), il 24/11 |
 | 13 | Reel cappotto termico: facciata ventilata Laurentina e rasante EUR (esterni; righe che salgono dal basso, card prezzo, afro house) | video/cappotto-termico-roma-reel.mp4 · Drive https://drive.google.com/file/d/157U91kKdAfB3KmQVlZePp1wWlJVfoo1_/view | **da programmare sabato 2/1/2027** (testo in `2027-01-reel-cappotto-termico.md`) |
+| 14 | Reel articolo facciata ventilata EUR (esterni; eleganti con linea oro, cinematica) | video/facciata-ventilata-roma-eur-reel.mp4 · Drive https://drive.google.com/file/d/1Fvr1yfUWNzFCAHPHZKjAYoQRa7xe87vg/view | **da programmare giovedì 18/2/2027** (testo in `2027-02-articolo-facciata-ventilata-eur.md`) |
 | 5 | Reel infissi Schüco montati da noi, Piazza Fiume (video IMG_2822, 22,4–31,3 s) | video/reel-infissi-schuco-piazza-fiume.mp4 | **sospeso: infissi non vanno sui social** (Eugenio, 21/10/2026) |
 
 Calendario Metricool al 20/10/2026: reel già programmati il 21/10, 24/10, 27/10, 3/11, 10/11, 17/11. **Restano lì e non contano** (Eugenio, 20/10/2026): il reel della settimana si mette in un altro giorno libero della stessa settimana (martedì–sabato). Primo: settimana 26–31/10, non il 27.

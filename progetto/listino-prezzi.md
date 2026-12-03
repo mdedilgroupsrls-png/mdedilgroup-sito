@@ -88,6 +88,7 @@ Listino di Eugenio "MD Edil Group Esterni 2026 – Cappotto 75/85" del 17/10/202
 | Ripristini | Demolizione frontalini e intradossi ammalorati | m² | 30 |
 | Isolamento (scelta) | Cappotto EPS grafitato 12 cm, rasatura armata inclusa, **finitura esclusa** (si sceglie a parte, Eugenio 17/10/2026) | m² | 75 |
 | Isolamento (scelta) | Cappotto EPS grafitato 14 cm, idem | m² | 85 |
+| Fuori simulatore | **Facciata ventilata** in gres porcellanato su struttura in alluminio con ganci: da 145 €/m² senza isolante; **con isolamento in lana di roccia da 175 €/m²** (Eugenio, 3/12/2026); + IVA, ponteggio e oneri a parte | m² | 145 / 175 |
 | Isolamento (scelta) | Cappotto in **lana di roccia da 10 cm** (Eugenio, 3/12/2026: "110 euro"; sempre 10 cm), compresi prima uno strato sottile di intonaco fibrato e poi la rasatura armata, come l'EPS; finitura esclusa (di solito intonachino, si sceglie a parte) – confermato da Eugenio il 3/12/2026. Cappotto in fibra di legno: no (Eugenio, 3/12/2026) | m² | 110 |
 | Solo pagina (non nel simulatore) | Facciata ventilata in gres porcellanato su struttura in alluminio, ganci a vista; isolante, grande formato, ponteggio e oneri a parte (prezzo "da" confermato da Eugenio il 22/11/2026, rif. prezzario Regione Lazio 2023 A 18.01.13 = 143,41 €/m²) | m² | da 145 |
 | Isolamento (scelta) | Rasante termoisolante Econanosil Eco 2 circa 10 mm con rete, finitura esclusa (prezzo aziendale, da confermare col produttore) | m² | 95 |

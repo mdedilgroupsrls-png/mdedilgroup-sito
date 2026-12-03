@@ -153,11 +153,12 @@ Il taccuino è l'**ultima sezione della Home**, dopo Contatti e prima del footer
 | 26/1 | Detrazioni | da scrivere | da scrivere |
 | 2/2 | Infissi | villa bifamiliare a Trigoria | pronto |
 | 9/2/2027 | Interni | **Ristrutturazione della cucina a Roma: impianti, opere e costi** (`/ristrutturazione-cucina-roma`, pagina della voce usata come articolo, Guide e costi; parole chiave: ristrutturazione cucina Roma, quanto costa ristrutturare la cucina, impianto elettrico cucina, spostare cucina gas, aprire cucina sul soggiorno) + reel da montare | pronto (19/11/2026, online il 23/11) |
-| 16/2 – 20/4/2027 (10 martedì) | a rotazione | da scrivere con il materiale nuovo | da scrivere |
+| 16/2/2027 | Esterni | **I nostri lavori: facciata ventilata in gres porcellanato su un condominio a torre all’EUR** (`/facciata-ventilata-gres-porcellanato-roma-eur`, materiale di Eugenio del 3/12; parole chiave: facciata ventilata Roma, facciata ventilata gres porcellanato, facciata ventilata condominio costo, facciata ventilata lana di roccia, rivestimento facciata gres porcellanato prezzo al mq) + reel (programmato gio 18/2, il 16/2 è occupato) | pronto (3/12/2026, online il 7/12) |
+| 23/2 – 20/4/2027 (9 martedì) | a rotazione | da scrivere con il materiale nuovo | da scrivere |
 
 **Ogni articolo ha il suo reel** (voce Carina, sottotitoli, logo), montato quando si prepara l'articolo e programmato su Metricool per il suo martedì appena il video è online (vedi CLAUDE.md). **Tranne infissi e serramenti: mai sui social** (Eugenio, 21/10/2026): niente reel per gli articoli di infissi; in quelle settimane esce un contenuto della scorta di un altro settore (es. reel posa onice, carosello bagno Piazza Fiume). Reel degli articoli già pronti: bagno e detrazioni 2026 (articoli del 20/10); da montare: tutti gli articoli nuovi non di infissi.
 
-**Scorta articoli: 14 pronti su 26** (19/11/2026) (aggiornare a ogni articolo nuovo). Il materiale nuovo di Eugenio prende il primo martedì libero della sua pagina, rispettando l'alternanza.
+**Scorta articoli: 15 pronti su 26** (3/12/2026) (aggiornare a ogni articolo nuovo). Il materiale nuovo di Eugenio prende il primo martedì libero della sua pagina, rispettando l'alternanza.
 
 ## Google AI e ricerche da controllare (Eugenio, 23/10/2026)
 **Regola (Eugenio, 24/10/2026):** le modifiche SEO fatte il 23/10/2026 (simulatori con pagina propria, guida costi, prezzi nelle guide e in "Cosa ristrutturiamo", titoli che si aprono con link, D.M. 37/08, Dove lavoriamo a Roma) **restano come sono**: non si cambiano, si possono solo migliorare aggiungendo quando porta un vantaggio misurabile o chiaro.
