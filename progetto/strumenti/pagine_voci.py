@@ -191,7 +191,7 @@ VOCI = [
                   ('Intonaco e pittura: in più il nuovo intonaco su tutta la facciata', eur(into)),
                   ('Cappotto termico 12 cm con intonachino colorato', eur(cap12)),
                   ('Cappotto termico 14 cm con intonachino colorato', eur(cap14)),
-                  ('Cappotto termico in lana di roccia con intonachino colorato', eur(capLR)),
+                  ('Cappotto termico in lana di roccia 10 cm con intonachino colorato', eur(capLR)),
                   ('Ponteggio: montaggio, smontaggio e primo mese', eur(pon)),
                   ('Ponteggio: ogni mese in più', eur(X['pon2'])),
                   ('Oneri della sicurezza', '8% dei lavori')]) +
@@ -218,7 +218,7 @@ VOCI = [
              P('Il cappotto isola l’edificio dall’esterno: d’inverno disperde meno calore, d’estate resta più fresco. La rasatura armata è già compresa, la finitura si sceglie a parte.') +
              TAB([('Cappotto in EPS grafitato 12 cm', eur(X['cap12']) + ' al m²'),
                   ('Cappotto in EPS grafitato 14 cm', eur(X['cap14']) + ' al m²'),
-                  ('Cappotto in lana di roccia, non combustibile', eur(X['capLR']) + ' al m²'),
+                  ('Cappotto in lana di roccia 10 cm, non combustibile', eur(X['capLR']) + ' al m²'),
                   ('Rasante termoisolante (circa 1 cm), dove il cappotto non si può fare', eur(X['eco']) + ' al m²')])),
             ('finiture-facciata', 'Finiture: pittura, intonachino e calce',
              TAB([('Pittura silossanica con fissativo e due mani', eur(X['silossanica']) + ' al m²'),
@@ -372,21 +372,21 @@ VOCI = [
         sezioni=[
             ('tre-soluzioni-isolamento-facciata', 'Quattro modi di isolare la facciata',
              TAB([('Cappotto in EPS grafitato con intonachino', 'il più diffuso, da %s al m²' % eur(cap12f)),
-                  ('Cappotto in lana di roccia con intonachino', 'non combustibile, %s al m²' % eur(capLRf)),
+                  ('Cappotto in lana di roccia da 10 cm con intonachino', 'non combustibile, %s al m²' % eur(capLRf)),
                   ('Facciata ventilata in gres porcellanato su struttura in alluminio', 'per edifici di pregio, da 145 € al m²'),
                   ('Rasante termoisolante nanotecnologico da pochi millimetri', 'dove lo spessore non c’è, %s al m²' % eur(X['eco']))]) +
              P('Prezzi + IVA, finitura compresa dove indicato; ponteggio e oneri della sicurezza a parte. Qui sotto trovi come si posa ognuna, con le foto dei nostri cantieri.')),
             ('come-si-fa-cappotto-termico', 'Come si fa il cappotto termico, strato dopo strato',
              '<ol style="margin: 0 0 16px; padding-left: 22px">'
              '<li><b>Preparazione</b> della facciata: si risanano le parti di intonaco staccate e si controllano i ferri di balconi e cornicioni.</li>'
-             '<li><b>Pannelli in EPS grafitato</b> incollati e fissati con tasselli: il grafite li rende più isolanti a parità di spessore. In alternativa pannelli in <b>lana di roccia</b>, che non bruciano: la scelta giusta sui palazzi alti e dove serve più protezione dal fuoco.</li>'
+             '<li><b>Pannelli in EPS grafitato</b> incollati e fissati con tasselli: il grafite li rende più isolanti a parità di spessore. In alternativa pannelli in <b>lana di roccia</b> da 10 cm, che non bruciano, con un primo strato di intonaco fibrato sotto la rasatura armata: la scelta giusta sui palazzi alti e dove serve più protezione dal fuoco.</li>'
              '<li><b>Rasatura armata</b> con rete in fibra di vetro, che tiene insieme i pannelli e protegge dagli urti.</li>'
              '<li><b>Finitura</b> in intonachino colorato con fondo: è già colorato, non va pitturato.</li></ol>' +
              P('Attorno a finestre e balconi si curano i punti dove il calore scappa di più, i cosiddetti ponti termici, con soglie e davanzali adattati al nuovo spessore.')),
             ('prezzi-cappotto-termico', 'Quanto costa il cappotto termico al m²',
              TAB([('Cappotto EPS grafitato 12 cm con rasatura armata', eur(X['cap12']) + ' al m²'),
                   ('Cappotto EPS grafitato 14 cm con rasatura armata', eur(X['cap14']) + ' al m²'),
-                  ('Cappotto in lana di roccia con rasatura armata', eur(X['capLR']) + ' al m²'),
+                  ('Cappotto in lana di roccia 10 cm con intonaco fibrato e rasatura armata', eur(X['capLR']) + ' al m²'),
                   ('Intonachino colorato con fondo', eur(X['intonachino']) + ' al m²'),
                   ('Rasante termoisolante da circa 1 cm, dove il cappotto non si può fare', eur(X['eco']) + ' al m²'),
                   ('Ponteggio: montaggio, smontaggio e primo mese', eur(X['pon1']) + ' al m²')]) +
@@ -422,7 +422,7 @@ VOCI = [
             ('zone-roma-cappotto-termico', 'Dove lavoriamo a Roma', P(ZONE)),
         ],
         faq=[('Quanto costa il cappotto termico al m² a Roma?', 'Con i prezzi del nostro simulatore il cappotto in EPS grafitato con rasatura armata e intonachino costa %s al m² con 12 cm e %s con 14 cm, + IVA, più ponteggio e oneri della sicurezza.' % (eur(cap12f), eur(cap14f))),
-             ('Quanto costa il cappotto in lana di roccia?', 'Con il nostro simulatore il cappotto in lana di roccia con rasatura armata costa %s al m² + IVA; con l’intonachino colorato %s al m². Per un condominio con 700 m² di facciata, con ponteggio del primo mese e oneri della sicurezza, circa %s + IVA.' % (eur(X['capLR']), eur(capLRf), eur(round(C_COND_LR, -2)))),
+             ('Quanto costa il cappotto in lana di roccia?', 'Con il nostro simulatore il cappotto in lana di roccia da 10 cm, con uno strato di intonaco fibrato e la rasatura armata, costa %s al m² + IVA; con l’intonachino colorato %s al m². Per un condominio con 700 m² di facciata, con ponteggio del primo mese e oneri della sicurezza, circa %s + IVA.' % (eur(X['capLR']), eur(capLRf), eur(round(C_COND_LR, -2)))),
              ('Quanto costa il cappotto per una villa?', 'Per una villa con 250 m² di facciata, con il cappotto da 12 cm, l’intonachino, il ponteggio del primo mese e gli oneri della sicurezza, il nostro simulatore calcola circa %s + IVA.' % eur(C_VILLA[0])),
              ('Cos’è la facciata ventilata?', 'È un cappotto a secco: pannelli di lana di roccia fissati al muro, una struttura in alluminio e lastre di gres porcellanato agganciate davanti, con una camera d’aria che lascia passare l’aria e porta via umidità e calore.'),
              ('Quanto costa la facciata ventilata al m²?', 'Da 145 € al m² + IVA per lastre in gres porcellanato su struttura in alluminio con ganci a vista. Isolante in lana di roccia, lastre di grande formato, ponteggio e oneri della sicurezza si calcolano a parte dopo il sopralluogo.'),

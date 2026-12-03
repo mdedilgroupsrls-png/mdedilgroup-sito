@@ -53,7 +53,7 @@
         opz: [
           { v: 'cap12', d: 'Cappotto in EPS grafitato da 12 cm', x: 'Rasatura armata compresa; la finitura si sceglie qui sotto', p: 75 },
           { v: 'cap14', d: 'Cappotto in EPS grafitato da 14 cm', x: 'Rasatura armata compresa; la finitura si sceglie qui sotto', p: 85 },
-          { v: 'capLR', d: 'Cappotto in lana di roccia', x: 'Non combustibile; rasatura armata compresa, la finitura si sceglie qui sotto', p: 110 },
+          { v: 'capLR', d: 'Cappotto in lana di roccia da 10 cm', x: 'Non combustibile; compresi intonaco fibrato e rasatura armata, la finitura si sceglie qui sotto', p: 110 },
           { v: 'eco', d: 'Rasante termoisolante Econanosil Eco 2 (circa 1 cm)', x: 'Con rete in fibra di vetro; la finitura si sceglie qui sotto', p: 95 }
         ] },
       { id: 'notaCap', tipo: 'nota', se: function (c) { return /^cap/.test(sistema(c)); },
