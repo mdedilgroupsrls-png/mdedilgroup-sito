@@ -65,6 +65,9 @@ def esempio(mq, al_mq):
 
 
 F_COND = (esempio(700, parz), esempio(700, cap12))
+capLR = X['capLR'] + X['intonachino']  # cappotto in lana di roccia con intonachino (Eugenio, 3/12/2026)
+F_5P_MQ = 900  # condominio di 5 piani: circa 16 m di altezza x 56 m di perimetro
+F_5P = (esempio(F_5P_MQ, parz), esempio(F_5P_MQ, cap12), esempio(F_5P_MQ, capLR))
 F_VILLA = (esempio(250, parz), esempio(250, cap12))
 
 # --- terrazzo ---
@@ -85,6 +88,8 @@ cap12f = X['cap12'] + X['intonachino']
 cap14f = X['cap14'] + X['intonachino']
 C_VILLA = (esempio(250, cap12f), esempio(250, cap14f))
 C_COND = (esempio(700, cap12f), esempio(700, cap14f))
+capLRf = X['capLR'] + X['intonachino']
+C_COND_LR = esempio(700, capLRf)
 
 ZONE = ('Lavoriamo in tutte le zone di Roma e in provincia: a Roma Nord (Parioli, Salario, Trieste, Nomentana, Monte Sacro, Talenti, Vigna Clara, Cassia, Balduina), '
         'nel Centro e a Prati, a Roma Est (Tiburtino, Prenestino, Tuscolano, Appio Latino), a Roma Sud e Ovest (EUR, Ostiense, Monteverde, Aurelio) e sul litorale (Ostia, Infernetto, Casal Palocco). '
@@ -173,11 +178,11 @@ VOCI = [
     dict(
         file='rifacimento-facciata-roma', madre='ristrutturazioni-esterni', nome_madre='Ristrutturazioni esterni', briciola='FACCIATE',
         title='Rifacimento facciata a Roma: prezzi al m² e condomini | MD Edil Group',
-        desc='Rifacimento della facciata a Roma da %s a %s al m² + IVA: ripristino, intonaco o cappotto termico. Esempi per condominio e villa calcolati con il nostro simulatore.' % (eur(parz), eur(cap14)),
+        desc='Rifacimento della facciata a Roma da %s a %s al m² + IVA: ripristino, intonaco o cappotto termico. Esempi per condominio di 5 piani e villa calcolati con il nostro simulatore.' % (eur(parz), eur(capLR)),
         ey='RISTRUTTURAZIONI ESTERNI · FACCIATE',
         h1='Rifacimento della facciata a Roma: prezzi, lavori ed esempi per condomini e ville',
-        breve=('Con i prezzi del nostro simulatore, rifare una facciata a Roma costa <b style="color: #E2C373">da %s a %s al m² + IVA</b>: dalla ristrutturazione parziale (ripristino e pittura) al cappotto termico da 14 cm con intonachino. '
-               'Ponteggio da %s al m² e oneri della sicurezza (8%%) a parte. Per un condominio con 700 m² di facciate si parte da circa <b>%s + IVA</b>.') % (eur(parz), eur(cap14), eur(pon), eur(round(F_COND[0], -2))),
+        breve=('Con i prezzi del nostro simulatore, rifare una facciata a Roma costa <b style="color: #E2C373">da %s a %s al m² + IVA</b>: dalla ristrutturazione parziale (ripristino e pittura) al cappotto termico in lana di roccia con intonachino. '
+               'Ponteggio da %s al m² e oneri della sicurezza (8%%) a parte. Per un condominio di 5 piani, circa 900 m² di facciate, si parte da circa <b>%s + IVA</b>.') % (eur(parz), eur(capLR), eur(pon), eur(round(F_5P[0], -2))),
         intro='Una facciata che si sfoglia, con crepe o frontalini rovinati, non è solo un problema estetico: fa entrare l’acqua e rovina l’intonaco e il calcestruzzo. Per condomini, palazzine e ville a Roma ci occupiamo di tutto il lavoro, dal rilievo al ponteggio, dal risanamento alla pittura, con il nostro studio tecnico che prepara computo e pratiche.',
         foto=('/img/facciata-03.webp', 'Facciata condominiale rifatta da MD Edil Group, a lavoro finito', 'Una nostra facciata condominiale a lavoro finito.'),
         sezioni=[
@@ -186,6 +191,7 @@ VOCI = [
                   ('Intonaco e pittura: in più il nuovo intonaco su tutta la facciata', eur(into)),
                   ('Cappotto termico 12 cm con intonachino colorato', eur(cap12)),
                   ('Cappotto termico 14 cm con intonachino colorato', eur(cap14)),
+                  ('Cappotto termico in lana di roccia con intonachino colorato', eur(capLR)),
                   ('Ponteggio: montaggio, smontaggio e primo mese', eur(pon)),
                   ('Ponteggio: ogni mese in più', eur(X['pon2'])),
                   ('Oneri della sicurezza', '8% dei lavori')]) +
@@ -212,6 +218,7 @@ VOCI = [
              P('Il cappotto isola l’edificio dall’esterno: d’inverno disperde meno calore, d’estate resta più fresco. La rasatura armata è già compresa, la finitura si sceglie a parte.') +
              TAB([('Cappotto in EPS grafitato 12 cm', eur(X['cap12']) + ' al m²'),
                   ('Cappotto in EPS grafitato 14 cm', eur(X['cap14']) + ' al m²'),
+                  ('Cappotto in lana di roccia, non combustibile', eur(X['capLR']) + ' al m²'),
                   ('Rasante termoisolante (circa 1 cm), dove il cappotto non si può fare', eur(X['eco']) + ' al m²')])),
             ('finiture-facciata', 'Finiture: pittura, intonachino e calce',
              TAB([('Pittura silossanica con fissativo e due mani', eur(X['silossanica']) + ' al m²'),
@@ -219,6 +226,12 @@ VOCI = [
                   ('Intonachino colorato con fondo, senza pittura', eur(X['intonachino']) + ' al m²'),
                   ('Grondaie in alluminio preverniciato', eur(X['gronde']) + ' al metro'),
                   ('Verniciatura delle ringhiere in ferro', eur(X['ringhiere']) + ' al metro')])),
+            ('esempio-facciata-condominio-5-piani', 'Esempio: quanto costa la facciata di un condominio di 5 piani',
+             P('Prendiamo un condominio di 5 piani a Roma, alto circa 16 m e con circa 56 m di perimetro: sono circa %s m² di facciate. Calcolato con il nostro simulatore, con il ponteggio del primo mese e gli oneri della sicurezza:' % eur(F_5P_MQ).replace(' €', '')) +
+             TAB([('Ristrutturazione parziale', eur(round(F_5P[0])) + ' + IVA'),
+                  ('Cappotto termico in EPS 12 cm con intonachino', eur(round(F_5P[1])) + ' + IVA'),
+                  ('Cappotto termico in lana di roccia con intonachino', eur(round(F_5P[2])) + ' + IVA')]) +
+             P('Diviso tra i condòmini secondo i millesimi. Balconi, frontalini, soglie e lattonerie si aggiungono in base allo stato dell’edificio, dopo il sopralluogo.')),
             ('esempio-facciata-condominio-700-mq', 'Esempio: condominio con 700 m² di facciate',
              P('Calcolato con il nostro simulatore, con il ponteggio del primo mese e gli oneri della sicurezza:') +
              TAB([('Ristrutturazione parziale', eur(round(F_COND[0])) + ' + IVA'), ('Cappotto termico 12 cm con intonachino', eur(round(F_COND[1])) + ' + IVA')])),
@@ -230,7 +243,8 @@ VOCI = [
                'Nei condomini ogni proprietario detrae la sua quota: verifica il tuo caso con l’amministratore o il commercialista. Dettagli e fonti ufficiali nell’articolo sul <a href="/bonus-casa-50-pagare-entro-31-dicembre-2026">bonus casa al 50% entro il 31 dicembre 2026</a>.')),
             ('zone-roma-facciate', 'In quali zone di Roma lavoriamo', P(ZONE)),
         ],
-        faq=[('Quanto costa rifare la facciata di un condominio a Roma?', 'Con i nostri prezzi da %s a %s al m² + IVA, più ponteggio e oneri della sicurezza. Per 700 m² di facciate: circa %s + IVA con la ristrutturazione parziale e circa %s + IVA con il cappotto da 12 cm.' % (eur(parz), eur(cap14), eur(round(F_COND[0], -2)), eur(round(F_COND[1], -2)))),
+        faq=[('Quanto costa rifare la facciata di un condominio a Roma?', 'Con i nostri prezzi da %s a %s al m² + IVA, più ponteggio e oneri della sicurezza. Per 700 m² di facciate: circa %s + IVA con la ristrutturazione parziale e circa %s + IVA con il cappotto da 12 cm.' % (eur(parz), eur(capLR), eur(round(F_COND[0], -2)), eur(round(F_COND[1], -2)))),
+             ('Quanto costa la facciata di un condominio di 5 piani?', 'Per un condominio di 5 piani con circa 900 m² di facciate il nostro simulatore calcola circa %s + IVA con la ristrutturazione parziale, %s + IVA con il cappotto in EPS da 12 cm e %s + IVA con il cappotto in lana di roccia, compresi ponteggio del primo mese e oneri della sicurezza.' % (eur(round(F_5P[0], -2)), eur(round(F_5P[1], -2)), eur(round(F_5P[2], -2)))),
              ('Il ponteggio è compreso nel prezzo al m²?', 'No: il ponteggio si calcola a parte, %s al m² per montaggio, smontaggio e primo mese, poi %s al m² per ogni mese in più.' % (eur(pon), eur(X['pon2']))),
              ('Rifate le facciate anche di ville e case singole?', 'Sì: lavoriamo per condomini, palazzine, ville e case indipendenti. Per una villa con 250 m² di facciate la ristrutturazione parziale costa circa %s + IVA.' % eur(round(F_VILLA[0], -2))),
              ('Serve una pratica edilizia per rifare la facciata?', 'Dipende dal lavoro e dalla zona: cambiare colore, aggiungere il cappotto o intervenire in centro storico può richiedere permessi. Il nostro studio tecnico verifica il tuo caso e prepara le pratiche.')],
@@ -348,29 +362,31 @@ VOCI = [
     ),
     dict(
         file='cappotto-termico-roma', madre='ristrutturazioni-esterni', nome_madre='Ristrutturazioni esterni', briciola='CAPPOTTO TERMICO',
-        title='Cappotto termico a Roma: prezzi, facciata ventilata e rasante | MD Edil Group',
-        desc='Cappotto termico a Roma: EPS grafitato da %s al m² + IVA, facciata ventilata in gres porcellanato su lana di roccia e rasante termoisolante da pochi millimetri, con esempi e foto dei nostri cantieri.' % eur(cap12f),
+        title='Cappotto termico a Roma: prezzi EPS e lana di roccia, facciata ventilata | MD Edil Group',
+        desc='Cappotto termico a Roma: in EPS grafitato da %s e in lana di roccia da %s al m² + IVA, facciata ventilata in gres e rasante termoisolante, con esempi e foto dei nostri cantieri.' % (eur(cap12f), eur(capLRf)),
         ey='RISTRUTTURAZIONI ESTERNI · CAPPOTTO TERMICO',
         h1='Cappotto termico a Roma: classico, facciata ventilata e rasante a basso spessore',
-        breve=('Con il nostro simulatore il cappotto termico in EPS grafitato con rasatura armata e intonachino colorato costa <b style="color: #E2C373">%s al m² con 12 cm</b> e <b>%s al m² con 14 cm</b>, <b>+ IVA</b>; a parte il ponteggio (da %s al m²) e gli oneri della sicurezza.') % (eur(cap12f), eur(cap14f), eur(X['pon1'])),
+        breve=('Con il nostro simulatore il cappotto termico in EPS grafitato con rasatura armata e intonachino colorato costa <b style="color: #E2C373">%s al m² con 12 cm</b> e <b>%s al m² con 14 cm</b>; in <b>lana di roccia</b>, che non brucia, <b>%s al m²</b>. Prezzi <b>+ IVA</b>; a parte il ponteggio (da %s al m²) e gli oneri della sicurezza.') % (eur(cap12f), eur(cap14f), eur(capLRf), eur(X['pon1'])),
         intro='Il cappotto termico è il lavoro sulla facciata che si sente di più dentro casa: le pareti esterne smettono di essere fredde d’inverno, d’estate la casa si scalda meno e l’impianto lavora meno ore. Lo realizziamo su ville, villini e condomini di Roma e del Lazio, insieme al rifacimento della facciata e dei balconi, con un solo cantiere e un solo ponteggio.',
         foto=('/img/facciata-ventilata-gres-porcellanato-condominio-ponteggi.webp', 'Condominio a torre in zona Laurentina a Roma con facciata ventilata in lastre di gres porcellanato in corso di posa', 'Un nostro cantiere in zona Laurentina, Roma: facciata ventilata in gres porcellanato su un condominio a torre.'),
         sezioni=[
-            ('tre-soluzioni-isolamento-facciata', 'Tre modi di isolare la facciata',
+            ('tre-soluzioni-isolamento-facciata', 'Quattro modi di isolare la facciata',
              TAB([('Cappotto in EPS grafitato con intonachino', 'il più diffuso, da %s al m²' % eur(cap12f)),
+                  ('Cappotto in lana di roccia con intonachino', 'non combustibile, %s al m²' % eur(capLRf)),
                   ('Facciata ventilata in gres porcellanato su struttura in alluminio', 'per edifici di pregio, da 145 € al m²'),
                   ('Rasante termoisolante nanotecnologico da pochi millimetri', 'dove lo spessore non c’è, %s al m²' % eur(X['eco']))]) +
              P('Prezzi + IVA, finitura compresa dove indicato; ponteggio e oneri della sicurezza a parte. Qui sotto trovi come si posa ognuna, con le foto dei nostri cantieri.')),
             ('come-si-fa-cappotto-termico', 'Come si fa il cappotto termico, strato dopo strato',
              '<ol style="margin: 0 0 16px; padding-left: 22px">'
              '<li><b>Preparazione</b> della facciata: si risanano le parti di intonaco staccate e si controllano i ferri di balconi e cornicioni.</li>'
-             '<li><b>Pannelli in EPS grafitato</b> incollati e fissati con tasselli: il grafite li rende più isolanti a parità di spessore.</li>'
+             '<li><b>Pannelli in EPS grafitato</b> incollati e fissati con tasselli: il grafite li rende più isolanti a parità di spessore. In alternativa pannelli in <b>lana di roccia</b>, che non bruciano: la scelta giusta sui palazzi alti e dove serve più protezione dal fuoco.</li>'
              '<li><b>Rasatura armata</b> con rete in fibra di vetro, che tiene insieme i pannelli e protegge dagli urti.</li>'
              '<li><b>Finitura</b> in intonachino colorato con fondo: è già colorato, non va pitturato.</li></ol>' +
              P('Attorno a finestre e balconi si curano i punti dove il calore scappa di più, i cosiddetti ponti termici, con soglie e davanzali adattati al nuovo spessore.')),
             ('prezzi-cappotto-termico', 'Quanto costa il cappotto termico al m²',
              TAB([('Cappotto EPS grafitato 12 cm con rasatura armata', eur(X['cap12']) + ' al m²'),
                   ('Cappotto EPS grafitato 14 cm con rasatura armata', eur(X['cap14']) + ' al m²'),
+                  ('Cappotto in lana di roccia con rasatura armata', eur(X['capLR']) + ' al m²'),
                   ('Intonachino colorato con fondo', eur(X['intonachino']) + ' al m²'),
                   ('Rasante termoisolante da circa 1 cm, dove il cappotto non si può fare', eur(X['eco']) + ' al m²'),
                   ('Ponteggio: montaggio, smontaggio e primo mese', eur(X['pon1']) + ' al m²')]) +
@@ -379,7 +395,8 @@ VOCI = [
              TAB([('Villa, 250 m² di facciata, cappotto 12 cm con intonachino', eur(C_VILLA[0])),
                   ('Villa, 250 m² di facciata, cappotto 14 cm con intonachino', eur(C_VILLA[1])),
                   ('Condominio, 700 m² di facciata, cappotto 12 cm con intonachino', eur(C_COND[0])),
-                  ('Condominio, 700 m² di facciata, cappotto 14 cm con intonachino', eur(C_COND[1]))]) +
+                  ('Condominio, 700 m² di facciata, cappotto 14 cm con intonachino', eur(C_COND[1])),
+                  ('Condominio, 700 m² di facciata, cappotto in lana di roccia con intonachino', eur(C_COND_LR))]) +
              P('Calcolo con il ponteggio del primo mese e gli oneri della sicurezza, + IVA. Restano a parte soglie, lattonerie, ringhiere e i ripristini dell’intonaco, che trovi nel simulatore.')),
             ('facciata-ventilata-gres-porcellanato', 'Facciata ventilata in gres porcellanato',
              P('La facciata ventilata è un cappotto “a secco”: sul muro si fissano con tasselli i pannelli in <b>lana di roccia</b>, protetti da un velo nero, poi una struttura di profili verticali in alluminio regge con ganci in acciaio le <b>lastre di gres porcellanato</b>. Così l’abbiamo realizzata su un condominio a torre in <b>zona Laurentina</b>. Tra isolante e lastre resta una camera d’aria aperta in basso e in alto: l’aria che sale porta via umidità e d’estate il calore del sole.') +
@@ -403,6 +420,7 @@ VOCI = [
             ('zone-roma-cappotto-termico', 'Dove lavoriamo a Roma', P(ZONE)),
         ],
         faq=[('Quanto costa il cappotto termico al m² a Roma?', 'Con i prezzi del nostro simulatore il cappotto in EPS grafitato con rasatura armata e intonachino costa %s al m² con 12 cm e %s con 14 cm, + IVA, più ponteggio e oneri della sicurezza.' % (eur(cap12f), eur(cap14f))),
+             ('Quanto costa il cappotto in lana di roccia?', 'Con il nostro simulatore il cappotto in lana di roccia con rasatura armata costa %s al m² + IVA; con l’intonachino colorato %s al m². Per un condominio con 700 m² di facciata, con ponteggio del primo mese e oneri della sicurezza, circa %s + IVA.' % (eur(X['capLR']), eur(capLRf), eur(round(C_COND_LR, -2)))),
              ('Quanto costa il cappotto per una villa?', 'Per una villa con 250 m² di facciata, con il cappotto da 12 cm, l’intonachino, il ponteggio del primo mese e gli oneri della sicurezza, il nostro simulatore calcola circa %s + IVA.' % eur(C_VILLA[0])),
              ('Cos’è la facciata ventilata?', 'È un cappotto a secco: pannelli di lana di roccia fissati al muro, una struttura in alluminio e lastre di gres porcellanato agganciate davanti, con una camera d’aria che lascia passare l’aria e porta via umidità e calore.'),
              ('Quanto costa la facciata ventilata al m²?', 'Da 145 € al m² + IVA per lastre in gres porcellanato su struttura in alluminio con ganci a vista. Isolante in lana di roccia, lastre di grande formato, ponteggio e oneri della sicurezza si calcolano a parte dopo il sopralluogo.'),

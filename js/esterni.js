@@ -2,7 +2,7 @@
    Prezzi dal listino "MD Edil Group Esterni 2026" del 17/10/2026, IVA esclusa (vedi progetto/listino-prezzi.md).
    Ogni paragrafo si apre con Sì. Le lavorazioni che si escludono (tipo di cappotto, rasatura, finitura,
    metodo per i terrazzi) sono scelte alternative: se ne può scegliere una sola.
-   Regole del listino: il cappotto EPS comprende già la rasatura armata ma non la finitura, che si sceglie a parte (Eugenio, 17/10/2026); il rasante termoisolante
+   Regole del listino: il cappotto EPS comprende già la rasatura armata ma non la finitura, che si sceglie a parte (Eugenio, 17/10/2026); cappotto in lana di roccia 110 €/m² (Eugenio, 3/12/2026), stessa regola; il rasante termoisolante
    va completato con finitura a calce o intonachino; l'intonachino è già colorato e non va pitturato.
    Oneri della sicurezza: 8% dei lavori scelti, calcolati da soli. Testi delle voci originali MD Edil Group.
    pg = testo del prezzo nella Guida alle lavorazioni, per le voci con un calcolo particolare (Eugenio, 23/10/2026). */
@@ -49,10 +49,11 @@
     { id: 'finiture', t: 'Cappotto termico, rasatura e finitura', s: 'Scegli una sola soluzione per ogni passaggio: il simulatore ti mostra solo le combinazioni corrette, senza lavorazioni doppie.',
       area: { label: 'Superficie delle facciate da trattare (m²)', default: 'mq', hint: 'Se la lasci vuota vale la superficie delle facciate indicata in alto.' }, v: [
       { id: 'sistema', tipo: 'scelta', q: 'area', um: 'm²', nessuno: 'Nessun isolamento termico', d: 'Isolamento termico della facciata (cappotto)',
-        x: 'Il cappotto termico isola le pareti dall’esterno: meno dispersioni di calore, case più calde d’inverno e più fresche d’estate, bollette più leggere. Scegli una sola soluzione: il cappotto in EPS comprende già la rasatura armata, la finitura si sceglie qui sotto.',
+        x: 'Il cappotto termico isola le pareti dall’esterno: meno dispersioni di calore, case più calde d’inverno e più fresche d’estate, bollette più leggere. Scegli una sola soluzione: il cappotto, in EPS o in lana di roccia, comprende già la rasatura armata, la finitura si sceglie qui sotto.',
         opz: [
           { v: 'cap12', d: 'Cappotto in EPS grafitato da 12 cm', x: 'Rasatura armata compresa; la finitura si sceglie qui sotto', p: 75 },
           { v: 'cap14', d: 'Cappotto in EPS grafitato da 14 cm', x: 'Rasatura armata compresa; la finitura si sceglie qui sotto', p: 85 },
+          { v: 'capLR', d: 'Cappotto in lana di roccia', x: 'Non combustibile; rasatura armata compresa, la finitura si sceglie qui sotto', p: 110 },
           { v: 'eco', d: 'Rasante termoisolante Econanosil Eco 2 (circa 1 cm)', x: 'Con rete in fibra di vetro; la finitura si sceglie qui sotto', p: 95 }
         ] },
       { id: 'notaCap', tipo: 'nota', se: function (c) { return /^cap/.test(sistema(c)); },
