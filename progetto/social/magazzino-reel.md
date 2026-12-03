@@ -40,7 +40,7 @@ Ogni lunedì: i contenuti "pronti" della lista (con il video online) si programm
 | sab 26/12 | legno | progettazione → consegna chiavi in mano |
 | mar 29/12 | interni | **reel articolo impianto elettrico** (#12, programmato 24/11: ore 11:08, Metricool 440894056 + Threads 440894105; post scheda Google 11:11, 440894145) |
 | gio 31/12 | legno | terreno → struttura ricettiva |
-| sab 2/1 | — | **LIBERO** |
+| sab 2/1 | esterni | **reel cappotto termico** (#13, pronto 3/12, da programmare dopo la pubblicazione del 7/12; video su Drive) |
 | mar 5/1 | legno | A-Frame L casa vacanze |
 | gio 7/1 | — | **LIBERO** |
 | sab 9/1 | legno | villaggio intero da vivere |
@@ -65,7 +65,7 @@ Ogni lunedì: i contenuti "pronti" della lista (con il video online) si programm
 | mar 23/2 | — | **LIBERO** |
 | gio 25/2 | legno | Vivresti in una casa così? A-Frame L |
 
-**Contenuti pronti non programmati: 0 / 26** (24/11/2026: #10, #11, #12 programmati dopo la pubblicazione del 24/11)
+**Contenuti pronti non programmati: 1 / 26** (3/12/2026: #13 reel cappotto termico; giorni LIBERI rimasti: 11, da gio 7/1 a mar 23/2)
 
 | # | Reel | File | Stato |
 |---|---|---|---|
@@ -80,6 +80,7 @@ Ogni lunedì: i contenuti "pronti" della lista (con il video online) si programm
 | 10 | Reel articolo terrazzo 700 m² San Pietro (esterni; karaoke box oro, drum & bass leggera) | video/articolo-terrazzo-san-pietro-reel.mp4 | **programmato giovedì 24/12 ore 11:24** (+ post scheda Google 11:27), il 24/11: il 19/12 l'ha preso un reel di Eugenio |
 | 11 | Reel articolo IVA al 10% (detrazioni; vetro sfocato, lounge) | video/articolo-iva-10-reel.mp4 | **programmato martedì 8/12 ore 11:12**, il 24/11 |
 | 12 | Reel articolo impianto elettrico (interni; vetro sfocato con barra oro, card numeri, nu-disco 116 bpm) | video/rifacimento-impianto-elettrico-roma-reel.mp4 | **programmato martedì 29/12 ore 11:08** (+ post scheda Google 11:11), il 24/11 |
+| 13 | Reel cappotto termico: facciata ventilata Laurentina e rasante EUR (esterni; righe che salgono dal basso, card prezzo, afro house) | video/cappotto-termico-roma-reel.mp4 · Drive https://drive.google.com/file/d/157U91kKdAfB3KmQVlZePp1wWlJVfoo1_/view | **da programmare sabato 2/1/2027** (testo in `2027-01-reel-cappotto-termico.md`) |
 | 5 | Reel infissi Schüco montati da noi, Piazza Fiume (video IMG_2822, 22,4–31,3 s) | video/reel-infissi-schuco-piazza-fiume.mp4 | **sospeso: infissi non vanno sui social** (Eugenio, 21/10/2026) |
 
 Calendario Metricool al 20/10/2026: reel già programmati il 21/10, 24/10, 27/10, 3/11, 10/11, 17/11. **Restano lì e non contano** (Eugenio, 20/10/2026): il reel della settimana si mette in un altro giorno libero della stessa settimana (martedì–sabato). Primo: settimana 26–31/10, non il 27.

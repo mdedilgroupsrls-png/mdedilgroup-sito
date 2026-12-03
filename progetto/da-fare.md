@@ -77,7 +77,8 @@ Elenco del materiale e delle informazioni che mancano per completare bene pagine
 ## Da completare
 - [x] 24/11/2026 – **Search Console** (decisione di Eugenio): niente collegamento automatico per ora; ogni due settimane, dopo la pubblicazione, Eugenio manda 2–3 foto (Pagine e motivi, Rendimento) e richiede a mano l'indicizzazione delle pagine nuove. Se in futuro vuole l'automatico: strada gratuita con account di servizio Google in sola lettura (mai la password).
 - [x] 24/11/2026 – Prezzo e link proprio per ogni lavorazione dei simulatori interni ed esterni (guida + descrizione nel simulatore). Da fare dopo: le pagine dei simulatori a parte non contengono la guida, lì la descrizione resta senza prezzo.
-- [ ] Reel della cucina (articolo del 9/2/2027) e del cappotto termico: da montare (il 19/11 la cartella di lavoro dei reel era stata cancellata dal riavvio del container); video online al più tardi con la pubblicazione del 25/1/2027.
+- [x] 03/12/2026 – Reel del **cappotto termico** montato (46 s, 7 foto di Eugenio, nella pagina `#video-cappotto-termico`, su Drive), per sabato 2/1/2027.
+- [ ] Reel della cucina (articolo del 9/2/2027): da montare, ma le foto della cucina sono già usate in altri reel → chiesto materiale nuovo a Eugenio (il 19/11 la cartella di lavoro dei reel era stata cancellata dal riavvio del container); video online al più tardi con la pubblicazione del 25/1/2027.
 - [x] 19/11/2026 – Foto di Eugenio nella pagina del cappotto: facciata ventilata in gres e rasante termoisolante (Econanosil Eco 2, dati verificati sulla DoP del fabbricante).
 - [x] 19/11/2026 – Zone: facciata ventilata zona Laurentina, loggia con Nanosil EUR (scritte nella pagina).
 - [x] 22/11/2026 – Facciata ventilata **da 145 € al m² + IVA** (Eugenio), solo nella pagina cappotto (isolante, grande formato, ponteggio e oneri a parte).
