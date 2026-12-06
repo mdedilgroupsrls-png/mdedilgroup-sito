@@ -29,7 +29,7 @@ Ogni lunedì: i contenuti "pronti" della lista (con il video online) si programm
 | mar 1/12 | interni | POV futura casa (+ GBP) |
 | gio 3/12 | legno | terreno con vista → villaggio A-frame |
 | sab 5/12 | interni | camera da letto chiavi in mano |
-| mar 8/12 | detrazioni | **reel articolo IVA al 10%** (#11, programmato 24/11: ore 11:12, Metricool 440893396 + LinkedIn 440893463 + Threads 440893500) |
+| mar 8/12 | detrazioni | **reel articolo bonus ristrutturazione 2027** (#15, montato e programmato il 6/12 come **quarto contenuto della settimana**, eccezione chiesta da Eugenio: ore 11:14, Metricool 456289777, Instagram TRIAL_REEL, Facebook reel, TikTok, YouTube short, Threads, LinkedIn; video su Drive `Interni`). Il reel IVA al 10% (#11) risulta spostato al 2/1 su Metricool |
 | gio 10/12 | legno | A-frame 58 m² a 29.000 € |
 | sab 12/12 | interni | reel posa onice Piazza Fiume (#4, 414617403) |
 | mar 15/12 | legno | case prefabbricate alta efficienza |

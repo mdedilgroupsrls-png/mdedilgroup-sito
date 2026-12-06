@@ -10,6 +10,7 @@ Ogni pagina punta a un gruppo di ricerche, così le pagine non si fanno concorre
 | `/` Home | impresa edile Roma, ristrutturazioni Roma | ristrutturazione chiavi in mano Roma, impresa ristrutturazioni Lazio |
 | `/ristrutturazioni-interni` | ristrutturazione casa Roma, ristrutturazione appartamento Roma | ristrutturazione villa Roma, ristrutturazione bagno Roma, ristrutturazione cucina Roma, costo ristrutturazione casa Roma |
 | `/quanto-costa-ristrutturare-casa-roma` (guida costi) | quanto costa ristrutturare casa Roma, costo ristrutturazione appartamento Roma | prezzo ristrutturazione al mq Roma 2026, ristrutturazione 70 mq costo, ristrutturazione 100 mq costo, cosa è incluso |
+| `/bonus-ristrutturazione-2027` (detrazioni) | bonus ristrutturazione 2027, bonus casa 2027 | detrazione 50% 2027 prima casa, proroga bonus ristrutturazione 2027, legge di bilancio 2027 bonus edilizi, bonus mobili 2027 |
 | `/simulatore-online-costi-ristrutturazioni-interni` | calcola il costo della ristrutturazione, simulatore costi ristrutturazione, calcolo costo ristrutturazione casa | quanto costa ristrutturare casa Roma, preventivo ristrutturazione online, costo ristrutturazione appartamento al m² |
 | `/simulatore-online-costi-ristrutturazioni-esterni` | calcola il costo della facciata, simulatore costo rifacimento facciata, calcolo costo cappotto termico | quanto costa rifare la facciata condominio Roma, costo impermeabilizzazione terrazzo, preventivo facciata online |
 | `/simulatore-online-costi-case-in-legno` | configuratore case in legno, simulatore prezzi case in legno, calcolo costo casa in legno prefabbricata | prezzo casa in legno chiavi in mano, case prefabbricate in legno prezzi, casa in legno costo al mq |
@@ -148,7 +149,7 @@ Il taccuino è l'**ultima sezione della Home**, dopo Contatti e prima del footer
 | 22/12 | Esterni | I nostri lavori: facciata in mosaico all'Aventino, 1.600 m² (`/rifacimento-facciata-mosaico-roma-aventino`, parole chiave: rifacimento facciata condominio Roma, facciata in mosaico, sostituzione mosaico facciata, restauro facciata mosaico Roma) + reel (voce maschile) | pronto (30/10/2026) – case in legno spostato al primo martedì libero |
 | 29/12 | Interni | **Rifacimento dell’impianto elettrico a Roma: quando serve e quanto costa** (`/rifacimento-impianto-elettrico-roma`, pagina della voce usata come articolo, Guide e costi; parole chiave: rifacimento impianto elettrico Roma, costo impianto elettrico casa, impianto elettrico da rifare, prezzo punto luce, dichiarazione di conformità impianto elettrico) + reel | pronto (12/11/2026) – scambiato con detrazioni: l'articolo 2027 aspetta la legge in Gazzetta |
 | 5/1/2027 | Infissi (Guide e costi) | preventivo vero di 5 infissi Rehau Synego | pronto |
-| 12/1 | Detrazioni | **Bonus casa 2027: cosa cambia** – da scrivere solo dopo la pubblicazione della legge di Bilancio 2027 in Gazzetta Ufficiale (fine dicembre), in tempo per la pubblicazione del 4/1 | da scrivere |
+| 12/1 | Detrazioni | **Bonus ristrutturazione 2027: la manovra conferma il 50% sulla prima casa** (`/bonus-ristrutturazione-2027`, scritto il 6/12 su richiesta di Eugenio con il DDL A.C. 3174-bis, online dal 7/12; parole chiave: bonus ristrutturazione 2027, bonus casa 2027, detrazione 50% 2027 prima casa, proroga bonus ristrutturazione 2027, legge di bilancio 2027 bonus edilizi) + reel (già programmato mar 8/12 come quarto reel) – **aggiornare con la legge in Gazzetta Ufficiale nella pubblicazione del 4/1** | pronto (6/12/2026) |
 | 19/1 | Infissi | palazzina con il Superbonus a L'Aquila | pronto |
 | 26/1 | Detrazioni | da scrivere | da scrivere |
 | 2/2 | Infissi | villa bifamiliare a Trigoria | pronto |
@@ -158,7 +159,7 @@ Il taccuino è l'**ultima sezione della Home**, dopo Contatti e prima del footer
 
 **Ogni articolo ha il suo reel** (voce Carina, sottotitoli, logo), montato quando si prepara l'articolo e programmato su Metricool per il suo martedì appena il video è online (vedi CLAUDE.md). **Tranne infissi e serramenti: mai sui social** (Eugenio, 21/10/2026): niente reel per gli articoli di infissi; in quelle settimane esce un contenuto della scorta di un altro settore (es. reel posa onice, carosello bagno Piazza Fiume). Reel degli articoli già pronti: bagno e detrazioni 2026 (articoli del 20/10); da montare: tutti gli articoli nuovi non di infissi.
 
-**Scorta articoli: 15 pronti su 26** (3/12/2026) (aggiornare a ogni articolo nuovo). Il materiale nuovo di Eugenio prende il primo martedì libero della sua pagina, rispettando l'alternanza.
+**Scorta articoli: 16 pronti su 26** (6/12/2026) (aggiornare a ogni articolo nuovo). Il materiale nuovo di Eugenio prende il primo martedì libero della sua pagina, rispettando l'alternanza.
 
 ## Google AI e ricerche da controllare (Eugenio, 23/10/2026)
 **Regola (Eugenio, 24/10/2026):** le modifiche SEO fatte il 23/10/2026 (simulatori con pagina propria, guida costi, prezzi nelle guide e in "Cosa ristrutturiamo", titoli che si aprono con link, D.M. 37/08, Dove lavoriamo a Roma) **restano come sono**: non si cambiano, si possono solo migliorare aggiungendo quando porta un vantaggio misurabile o chiaro.
