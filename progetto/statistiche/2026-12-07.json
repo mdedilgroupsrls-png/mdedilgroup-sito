@@ -1,0 +1,170 @@
+{
+ "data": "2026-12-07",
+ "finestra": "ultime 24 ore fino al 7/12/2026 23:50 (Roma)",
+ "nota": "eventi dai contatori s?e= (solo quelli tra i primi 300 indirizzi del giorno: elenco parziale, contatti con pochi clic possono mancare); città dai contatori s.txt (parziali, '?' = non riconosciuta); comprendono anche le visite di Eugenio e di Claude. Lunedì della pubblicazione: case in legno sempre in testa, Milano davanti a Roma, buon arrivo da Instagram (40+20); nessun clic WhatsApp/chiama/modulo tra gli indirizzi letti, solo 4 'vai al modulo' dalla Home.",
+ "eventi": {
+  "vista-case-in-legno": 227,
+  "vista-home": 85,
+  "arrivo-diretto": 83,
+  "simulazione-case-in-legno": 51,
+  "arrivo-google": 49,
+  "arrivo-instagram": 40,
+  "modello-montblanc": 25,
+  "scheda-casa-a-frame-l": 22,
+  "scheda-casa-flat-double": 21,
+  "modello-a-frame-l": 20,
+  "arrivo-ig": 20,
+  "scheda-casa-olivia": 20,
+  "modello-flat-double": 19,
+  "scheda-casa-mini-barn-boutique": 19,
+  "scheda-casa-barn-mini": 18,
+  "modello-olivia": 18,
+  "scheda-casa-a-frame": 18,
+  "modello-mini-barn-boutique": 18,
+  "modello-a-frame": 18,
+  "modello-barn-mini": 17,
+  "scheda-casa-flat-house-1-5": 16,
+  "vista-simulatore-online-costi-case-in-legno": 16,
+  "modello-flat-house-1-5": 15,
+  "modello-flat-house": 15,
+  "scheda-casa-fjord": 15,
+  "modello-nord-house": 15,
+  "modello-barn-double": 15,
+  "scheda-casa-nord-house": 14,
+  "scheda-casa-siver": 14,
+  "scheda-casa-montblanc": 13,
+  "modello-siver": 13,
+  "scheda-casa-flat-house": 13,
+  "modello-fjord": 12,
+  "vista-simulatore-online-costi-ristrutturazioni-interni": 11,
+  "arrivo-chatgptcom": 11,
+  "vista-chi-siamo": 11,
+  "scheda-casa-sherwood": 10,
+  "modello-sherwood": 10,
+  "scheda-casa-norway": 10,
+  "arrivo-facebook": 9,
+  "scheda-casa-freya-smart": 8,
+  "vista-progettazione-case-in-legno-su-misura": 7,
+  "vista-case-in-legno-difetti-costi-permessi-durata": 7,
+  "modello-norway": 7,
+  "scheda-casa-barn-max-height": 7,
+  "modello-freya-smart": 6,
+  "simulazione-simulatore-online-costi-case-in-legno": 6,
+  "modello-barn-max-height": 6,
+  "arrivo-altro": 6,
+  "modello-barn-house": 5,
+  "vista-case-in-legno-prefabbricate-come-sono-fatte": 5,
+  "vista-simulatore-online-costi-ristrutturazioni-esterni": 4,
+  "scheda-casa-barn-light": 4,
+  "modello-barn-light": 4,
+  "vai-al-modulo-home": 4,
+  "simulazione-ristrutturazioni-esterni": 3
+ },
+ "citta_parziali": [
+  [
+   "Milano (Lombardia)",
+   "vista case in legno 31, vista home 15, simulazione 10, arrivo diretto 9, arrivo Google 8"
+  ],
+  [
+   "Roma (Lazio)",
+   "vista case in legno 21 (+8 Lazio senza città), vista home 7, simulazione 6, modello/scheda Olivia 6+6"
+  ],
+  [
+   "Taranto (Puglia)",
+   "vista case in legno 16, arrivo diretto 16"
+  ],
+  [
+   "Parigi (Francia)",
+   "modello Montblanc 13, vista case in legno 12"
+  ],
+  [
+   "Torino, Bologna, Modena, Carrara, Catania, Padova",
+   "vista case in legno 3-10 ciascuna"
+  ],
+  [
+   "Tel Aviv (Israele)",
+   "vista case in legno 5, arrivo ChatGPT 4"
+  ]
+ ],
+ "pagine_browser": [
+  [
+   "/case-in-legno",
+   101
+  ],
+  [
+   "/",
+   98
+  ],
+  [
+   "/chi-siamo",
+   11
+  ],
+  [
+   "/simulatore-online-costi-case-in-legno",
+   10
+  ],
+  [
+   "/simulatore-online-costi-ristrutturazioni-interni",
+   7
+  ],
+  [
+   "/progettazione-case-in-legno-su-misura",
+   5
+  ],
+  [
+   "/case-in-legno-difetti-costi-permessi-durata",
+   4
+  ],
+  [
+   "/privacy",
+   4
+  ],
+  [
+   "/bonus-casa-50-pagare-entro-31-dicembre-2026",
+   3
+  ],
+  [
+   "/simulatore-online-costi-ristrutturazioni-esterni",
+   3
+  ],
+  [
+   "/facciata-ventilata-gres-porcellanato-roma-eur",
+   2
+  ],
+  [
+   "/case-in-legno-prefabbricate-come-sono-fatte",
+   2
+  ]
+ ],
+ "paesi_browser": [
+  [
+   "IT",
+   188
+  ],
+  [
+   "US",
+   26
+  ],
+  [
+   "NL",
+   16
+  ],
+  [
+   "CY",
+   15
+  ],
+  [
+   "DE",
+   7
+  ],
+  [
+   "IE",
+   6
+  ],
+  [
+   "ES",
+   5
+  ]
+ ],
+ "errori": "nessun errore sulle pagine vere; 404 solo per indirizzi cercati da bot (note-legali, impressum, privacy-policy, .git/HEAD, .env, meta.json 43 volte, traffic-advice): normali tentativi automatici, nessuna azione."
+}
