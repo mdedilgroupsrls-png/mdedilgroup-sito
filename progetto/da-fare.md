@@ -156,6 +156,7 @@ Elenco del materiale e delle informazioni che mancano per completare bene pagine
 - [ ] Decidere quale sede indicare come ufficio
 
 ## Fatto
+- [x] 08/12/2026 – Su richiesta di Eugenio installate in `.claude/skills/` 6 skill da everything-claude-code (seo, content-engine, video-editing, short-video-distribution, market-research, marketing-campaign; licenza MIT). Scelta di Eugenio: solo le parti utili, niente hook, agenti per programmatori né `social-publisher` (SocialClaw). `/.claude/*` bloccato in `netlify.toml`. Le regole di CLAUDE.md restano prioritarie.
 - [x] 03/12/2026 – Materiale di Eugenio (facciata ventilata, condominio a torre all'EUR): articolo `/facciata-ventilata-gres-porcellanato-roma-eur` (in Home dal 16/2/2027) con cursore durante/dopo, video e FAQ; reel #14 (29 s) su Drive per gio 18/2; prezzo 175 €/m² + IVA con lana di roccia anche nella pagina cappotto. Scorta articoli 15/26, social 2/26.
 - [x] 03/12/2026 – Articolo facciata ventilata EUR: aggiunta la fascia di prezzo del mercato a Roma (circa 130–220 € al m²) accanto al nostro "da 175 € al m² + IVA" (ok di Eugenio).
 - [x] 07/12/2026 – Pubblicazione del lunedì fatta (deploy 6b1665b4, pronto alle 08:52); follower Instagram in Home 54.292. Metricool: reel cappotto termico giovedì 7/1 ore 11:37 (sabato 2/1 occupato dal reel IVA) e reel facciata ventilata giovedì 18/2 ore 11:22, con post scheda Google. Nota: il calendario su Metricool è stato riordinato il 29/11 e non coincide più con la tabella di magazzino-reel.md: controllare sempre Metricool prima di scegliere i giorni.
