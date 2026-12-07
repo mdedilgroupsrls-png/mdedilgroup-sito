@@ -136,6 +136,7 @@ Elenco del materiale e delle informazioni che mancano per completare bene pagine
 - [ ] Decidere quale sede indicare come ufficio
 
 ## Fatto
+- [x] 07/12/2026 – Reel di prova "Scheda prezzi animata" (bagno chiavi in mano da 6.500 € IVA inclusa, HyperFrames) approvato da Eugenio: video in `video/reel-costo-bagno-chiavi-in-mano-roma.mp4`, scheda con testo in `progetto/social/2026-12-reel-scheda-prezzi-bagno.md`, scorta #12 (giovedì 24/12), modello riutilizzabile in `progetto/social/modelli-reel/scheda-prezzi/`.
 - [x] 07/12/2026 – Installato il pacchetto **everything-claude-code** (affaan-m, licenza MIT, commit 4adeee6) su richiesta di Eugenio: 328 skill in `.claude/skills/`, 72 agenti in `.claude/agents/`, 99 comandi in `.claude/commands/`. **Hook non installati** (scelta di Eugenio: niente script esterni che girano a ogni passo), e nemmeno `rules` e configurazioni MCP. Origine in `.claude/ecc/ORIGINE.txt`.
 - [x] 22/11/2026 – Installati gli strumenti di montaggio per reel più vari e professionali (HyperFrames di HeyGen, Remotion, skill di animazione di Emil Kowalski, Taste Skill, Impeccable, Frontend Design di Anthropic, UI/UX Pro Max) come skill in `.claude/skills/`; `.claude/` bloccata sul sito in `netlify.toml`. Tipi di montaggio a rotazione in `progetto/social/stili-montaggio.md`. HyperFrames provato con un render 1080×1920; Remotion da provare al primo reel.
 - [x] 02/11/2026 – Modulo contatti: aggiunto il campo Email obbligatorio (`name="email"`), così le notifiche Netlify hanno "Rispondi a" = email del cliente; privacy aggiornata.

@@ -36,7 +36,7 @@ Ogni lunedì: i contenuti "pronti" della lista (con il video online) si programm
 | gio 17/12 | interni | reel articolo bagno Roma (#1, 414617427) |
 | sab 19/12 | esterni | **reel articolo terrazzo San Pietro** (#10, pronto, da programmare dopo il 23/11; + post con foto sulla scheda Google) |
 | mar 22/12 | legno | Olivia 90 m² come nasce |
-| gio 24/12 | — | **LIBERO** |
+| gio 24/12 | interni | **reel scheda prezzi bagno chiavi in mano** (#12, pronto 7/12) |
 | sab 26/12 | legno | progettazione → consegna chiavi in mano |
 | mar 29/12 | — | **LIBERO** |
 | gio 31/12 | legno | terreno → struttura ricettiva |
@@ -65,7 +65,7 @@ Ogni lunedì: i contenuti "pronti" della lista (con il video online) si programm
 | mar 23/2 | — | **LIBERO** |
 | gio 25/2 | legno | Vivresti in una casa così? A-Frame L |
 
-**Contenuti pronti non programmati: 4 / 26** (5/11/2026: #7, #8, #10, #11, tutti con il loro giorno già tenuto)
+**Contenuti pronti non programmati: 4 / 26** (5/11/2026: #7, #8, #10, #11, tutti con il loro giorno già tenuto) **+ #12 dal 7/12/2026** (verificare su Metricool lo stato di #7 e #8)
 
 | # | Reel | File | Stato |
 |---|---|---|---|
@@ -79,6 +79,7 @@ Ogni lunedì: i contenuti "pronti" della lista (con il video online) si programm
 | 9 | Reel facciata in mosaico Aventino, 1.600 m² (esterni; voce maschile italiana Nicola (Kokoro, generata in locale perché il file di Speko non si scaricava), sottotitoli bianchi su vetro, logo solo nel finale) | video/facciata-mosaico-aventino-reel.mp4 | **programmato sabato 14/11 ore 11:14** (Metricool 411745033 + Threads 411745100 + Google Business galleria 411745134 ore 11:17; scelta di Eugenio di metterlo anche su GBP); video da Drive MD Edil Reels |
 | 10 | Reel articolo terrazzo 700 m² San Pietro (esterni; karaoke box oro, drum & bass leggera) | video/articolo-terrazzo-san-pietro-reel.mp4 | pronto (5/11), online con la pubblicazione del 23/11, da programmare **sabato 19/12** (+ post Google Business con foto) |
 | 11 | Reel articolo IVA al 10% (detrazioni; vetro sfocato, lounge) | video/articolo-iva-10-reel.mp4 | pronto (5/11), online con la pubblicazione del 23/11, da programmare **martedì 8/12** (mai Google Business) |
+| 12 | Reel scheda prezzi animata: quanto costa rifare un bagno a Roma (interni; HyperFrames, righe che salgono dal basso, nu-disco) | video/reel-costo-bagno-chiavi-in-mano-roma.mp4 | pronto (7/12/2026, approvato da Eugenio), da programmare **giovedì 24/12** dopo che il video è online; scheda `2026-12-reel-scheda-prezzi-bagno.md` |
 | 5 | Reel infissi Schüco montati da noi, Piazza Fiume (video IMG_2822, 22,4–31,3 s) | video/reel-infissi-schuco-piazza-fiume.mp4 | **sospeso: infissi non vanno sui social** (Eugenio, 21/10/2026) |
 
 Calendario Metricool al 20/10/2026: reel già programmati il 21/10, 24/10, 27/10, 3/11, 10/11, 17/11. **Restano lì e non contano** (Eugenio, 20/10/2026): il reel della settimana si mette in un altro giorno libero della stessa settimana (martedì–sabato). Primo: settimana 26–31/10, non il 27.

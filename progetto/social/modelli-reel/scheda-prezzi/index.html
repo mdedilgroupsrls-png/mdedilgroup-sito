@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="it"><head><meta charset="utf-8">
+<script src="assets/gsap.min.js"></script>
+<style>
+@font-face{font-family:'Urbanist';src:url('assets/fonts/urbanist-latin-400-normal.woff2') format('woff2');font-weight:400}
+@font-face{font-family:'Urbanist';src:url('assets/fonts/urbanist-latin-700-normal.woff2') format('woff2');font-weight:700}
+@font-face{font-family:'Urbanist';src:url('assets/fonts/urbanist-latin-900-normal.woff2') format('woff2');font-weight:900}
+@font-face{font-family:'Manrope';src:url('assets/fonts/manrope-latin-500-normal.woff2') format('woff2');font-weight:500}
+@font-face{font-family:'Manrope';src:url('assets/fonts/manrope-latin-700-normal.woff2') format('woff2');font-weight:700}
+:root{--bg:#0E0D0B;--card:#171512;--line:#2A2722;--gold:#C9A24A;--gold2:#E2C373;--tx:#F3EFE7;--tx2:#D8D2C6;--mute:#8A8478}
+html,body{margin:0;background:var(--bg)}
+#root{width:1080px;height:1920px;position:relative;overflow:hidden;background:var(--bg);font-family:'Manrope',sans-serif;color:var(--tx)}
+.abs{position:absolute;left:0;top:0;width:1080px;height:1920px}
+/* fondo: griglia da progetto + alone oro */
+#grid{background-image:linear-gradient(rgba(201,162,74,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(201,162,74,.07) 1px,transparent 1px);background-size:90px 90px;background-position:0 0}
+#glow{background:radial-gradient(circle at 50% 42%,rgba(201,162,74,.20),rgba(14,13,11,0) 55%)}
+#vign{background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 45%,rgba(0,0,0,.75) 100%)}
+.eyebrow{font-family:'Manrope';font-weight:700;font-size:30px;letter-spacing:.38em;color:var(--gold);text-transform:uppercase}
+.h{font-family:'Urbanist';font-weight:900;line-height:.98;letter-spacing:-2px;text-transform:uppercase}
+.hl{display:inline-block;background:var(--gold);color:#0E0D0B;padding:0 18px;border-radius:6px;position:relative}
+.center{text-align:center}
+/* watermark */
+#wm{position:absolute;left:390px;top:120px;width:300px;display:flex;flex-direction:column;align-items:center;filter:drop-shadow(0 0 18px rgba(0,0,0,.9))}
+#wm img{width:96px}
+#wm span{font-family:'Urbanist';font-weight:700;font-size:22px;letter-spacing:.22em;color:var(--tx);margin-top:8px;white-space:nowrap}
+/* scena 1 */
+#s1 .h{position:absolute;left:110px;right:110px;font-size:104px;white-space:nowrap;text-align:center}
+/* scena 2 */
+.card{position:absolute;background:var(--card);border:1.5px solid var(--line);border-radius:28px}
+#price{font-family:'Urbanist';font-weight:900;font-size:180px;color:var(--gold2);letter-spacing:-5px;line-height:1}
+.pill{display:inline-block;border:2px solid var(--gold);color:var(--gold2);border-radius:999px;padding:12px 30px;font-weight:700;font-size:34px}
+/* scena 3 */
+.tile{position:absolute;width:132px;height:132px;border-radius:14px;border:2px solid var(--line);background:#141210}
+.tile .f{position:absolute;inset:0;border-radius:12px;background:var(--gold);transform-origin:bottom}
+.tile.x{border:2px dashed var(--gold2);background:transparent}
+.tile b{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:'Urbanist';font-weight:900;font-size:44px;color:#0E0D0B}
+.tile.x b{color:var(--gold2);font-size:34px}
+/* scena 4 */
+.chk{position:absolute;left:150px;display:flex;align-items:center;gap:30px;font-family:'Urbanist';font-weight:700;font-size:50px}
+.chk i{width:64px;height:64px;border-radius:50%;background:var(--gold);display:flex;align-items:center;justify-content:center;flex:none}
+.chk i svg{width:34px;height:34px}
+/* scena 5 */
+.chip{position:absolute;left:50%;transform:translateX(-50%);white-space:nowrap;font-family:'Urbanist';font-weight:700;font-size:64px;padding:26px 56px;border-radius:999px;border:2px solid var(--gold);color:var(--tx)}
+/* scena 6 */
+#bro{left:130px;top:430px;width:820px;height:620px;overflow:hidden}
+#bro .bar{height:84px;border-bottom:1.5px solid var(--line);display:flex;align-items:center;padding:0 30px;gap:12px}
+#bro .dot{width:16px;height:16px;border-radius:50%;background:#3A362F}
+#bro .url{margin-left:20px;flex:1;height:48px;border-radius:999px;background:#0E0D0B;display:flex;align-items:center;padding:0 26px;font-size:28px;color:var(--tx2)}
+#bro .url b{color:var(--gold2)}
+.row{position:absolute;left:50px;right:50px;height:104px;border-radius:16px;border:1.5px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 32px;font-size:34px;color:var(--tx2)}
+.row strong{font-family:'Urbanist';font-weight:900;color:var(--gold2);font-size:46px}
+/* didascalie: righe che salgono dal basso */
+.cap{position:absolute;left:130px;right:130px;top:1175px;height:160px;overflow:hidden;text-align:center}
+.cap .ln{display:block;overflow:hidden;height:72px}
+.cap .ln span{display:inline-block;font-family:'Manrope';font-weight:700;font-size:46px;line-height:72px;color:var(--tx);text-shadow:0 2px 12px rgba(0,0,0,.8)}
+.cap .ln em{font-style:normal;color:var(--gold2)}
+.capbar{position:absolute;left:50%;top:1160px;width:120px;height:5px;margin-left:-60px;background:var(--gold);border-radius:4px;transform-origin:center}
+/* chiusura */
+#cl{background:#000}
+#cl .lg{position:absolute;left:365px;top:300px;width:350px}
+#cl .name{position:absolute;left:0;right:0;top:600px;text-align:center;font-family:'Urbanist';font-weight:700;font-size:52px;letter-spacing:.24em;color:var(--tx)}
+#cl .gl{position:absolute;left:240px;width:600px;top:685px;height:3px;background:var(--gold);transform-origin:center}
+#cl .t1{position:absolute;left:0;right:0;top:750px;text-align:center;font-family:'Urbanist';font-weight:900;font-size:52px;color:var(--tx)}
+#cl .t2{position:absolute;left:0;right:0;top:812px;text-align:center;font-family:'Urbanist';font-weight:900;font-size:104px;color:var(--gold)}
+#cl .num{position:absolute;left:200px;width:680px;top:970px;height:112px;border-radius:999px;background:var(--gold);color:#0E0D0B;display:flex;align-items:center;justify-content:center;font-family:'Urbanist';font-weight:900;font-size:60px}
+#cl .t3{position:absolute;left:0;right:0;top:1110px;text-align:center;font-size:38px;color:var(--tx2)}
+#cl .t4{position:absolute;left:0;right:0;top:1190px;text-align:center;font-weight:700;font-size:28px;letter-spacing:.28em;color:var(--gold)}
+#sweep{position:absolute;left:-300px;top:260px;width:200px;height:460px;background:linear-gradient(90deg,rgba(255,255,255,0),rgba(255,240,200,.55),rgba(255,255,255,0));transform:skewX(-18deg);mix-blend-mode:screen}
+</style></head>
+<body>
+<div id="root" data-composition-id="main" data-width="1080" data-height="1920" data-duration="36" data-fps="30">
+
+  <!-- fondo continuo -->
+  <div id="bgw" class="clip abs" data-start="0" data-duration="29.6" data-track-index="0">
+    <div id="grid" class="abs"></div><div id="glow" class="abs"></div><div id="vign" class="abs"></div>
+  </div>
+
+  <!-- S1 hook -->
+  <div id="s1" class="clip abs" data-start="0" data-duration="2.35" data-track-index="1">
+    <div id="s1a" class="h" style="top:560px;color:var(--tx)">Quanto costa</div>
+    <div id="s1b" class="h" style="top:690px"><span class="hl" id="s1hl">rifare un bagno</span></div>
+    <div id="s1c" class="h" style="top:820px;color:var(--tx)">a Roma?</div>
+  </div>
+
+  <!-- S2 prezzo -->
+  <div id="s2" class="clip abs" data-start="2.35" data-duration="4.8" data-track-index="1">
+    <div id="s2e" class="eyebrow center" style="position:absolute;left:0;right:0;top:360px">Bagno chiavi in mano</div>
+    <div id="s2card" class="card" style="left:130px;top:440px;width:820px;height:600px">
+      <div id="s2da" style="position:absolute;left:0;right:0;top:70px;text-align:center;font-family:'Urbanist';font-weight:700;font-size:60px;color:var(--tx2)">da</div>
+      <div style="position:absolute;left:0;right:0;top:160px;text-align:center"><span id="price">0</span><span id="eur" style="font-family:'Urbanist';font-weight:900;font-size:110px;color:var(--gold2)"> €</span></div>
+      <div id="s2line" style="position:absolute;left:110px;width:600px;top:400px;height:4px;background:var(--gold);transform-origin:left"></div>
+      <div id="s2iva" style="position:absolute;left:0;right:0;top:450px;text-align:center"><span class="pill">IVA inclusa</span></div>
+    </div>
+  </div>
+
+  <!-- S3 metri quadri -->
+  <div id="s3" class="clip abs" data-start="7.15" data-duration="6.7" data-track-index="1">
+    <div id="s3t" class="h center" style="position:absolute;left:0;right:0;top:340px;font-size:92px">Fino a <span style="color:var(--gold2)">5 m²</span></div>
+    <div class="tile" id="t1" style="left:170px;top:540px"><div class="f" id="f1"></div><b>1</b></div>
+    <div class="tile" id="t2" style="left:320px;top:540px"><div class="f" id="f2"></div><b>2</b></div>
+    <div class="tile" id="t3" style="left:470px;top:540px"><div class="f" id="f3"></div><b>3</b></div>
+    <div class="tile" id="t4" style="left:620px;top:540px"><div class="f" id="f4"></div><b>4</b></div>
+    <div class="tile" id="t5" style="left:770px;top:540px"><div class="f" id="f5"></div><b>5</b></div>
+    <div class="tile x" id="t6" style="left:395px;top:710px"><b>+1</b></div>
+    <div class="tile x" id="t7" style="left:555px;top:710px"><b>+1</b></div>
+    <div id="s3p" class="center" style="position:absolute;left:0;right:0;top:880px;font-family:'Urbanist';font-weight:900;font-size:76px;color:var(--gold2)">+350 € <span style="color:var(--tx2);font-weight:700;font-size:54px">ogni m² in più</span></div>
+    <div id="s3ex" class="center" style="position:absolute;left:0;right:0;top:995px;font-size:38px;color:var(--tx2)">Esempio: bagno di 7 m² → <b style="color:var(--gold2)">7.200 €</b></div>
+  </div>
+
+  <!-- S4 checklist -->
+  <div id="s4" class="clip abs" data-start="13.85" data-duration="6.95" data-track-index="1">
+    <div id="s4t" class="eyebrow" style="position:absolute;left:150px;top:330px">Dentro c'è tutto</div>
+    <div class="chk" id="c1" style="top:400px"><i><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#0E0D0B" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></i>Demolizioni e smaltimento</div>
+    <div class="chk" id="c2" style="top:520px"><i><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#0E0D0B" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></i>Impianti nuovi</div>
+    <div class="chk" id="c3" style="top:640px"><i><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#0E0D0B" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></i>Impermeabilizzazione</div>
+    <div class="chk" id="c4" style="top:760px"><i><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#0E0D0B" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></i>Posa</div>
+    <div class="chk" id="c5" style="top:880px"><i><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#0E0D0B" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></i>Pittura</div>
+    <div class="chk" id="c6" style="top:1000px"><i><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#0E0D0B" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/></svg></i>Collaudo e certificazioni</div>
+  </div>
+
+  <!-- S5 scegli tu -->
+  <div id="s5" class="clip abs" data-start="20.8" data-duration="4.05" data-track-index="1">
+    <div id="s5t" class="h center" style="position:absolute;left:0;right:0;top:340px;font-size:96px">Li scegli <span class="hl">tu</span></div>
+    <div class="chip" id="ch1" style="top:540px">Piastrelle</div>
+    <div class="chip" id="ch2" style="top:700px">Sanitari</div>
+    <div class="chip" id="ch3" style="top:860px">Rubinetteria</div>
+    <div id="s5n" class="center" style="position:absolute;left:0;right:0;top:1030px;font-size:38px;color:var(--tx2)">esclusi dal prezzo: li scegli insieme a noi</div>
+  </div>
+
+  <!-- S6 simulatore -->
+  <div id="s6" class="clip abs" data-start="24.85" data-duration="4.75" data-track-index="1">
+    <div id="s6t" class="eyebrow center" style="position:absolute;left:0;right:0;top:350px">Simulatore costi online</div>
+    <div id="bro" class="card">
+      <div class="bar"><div class="dot"></div><div class="dot"></div><div class="dot"></div><div class="url">🔒&nbsp;<b>mdedilgroup.it</b>/simulatore</div></div>
+      <div class="row" id="r1" style="top:130px">Bagno chiavi in mano <strong>1</strong></div>
+      <div class="row" id="r2" style="top:260px">Superficie del bagno <strong id="mq">5 m²</strong></div>
+      <div class="row" id="r3" style="top:390px;border-color:var(--gold)">Totale IVA inclusa <strong id="tot">6.500 €</strong></div>
+      <div id="cur" style="position:absolute;left:600px;top:320px;width:44px;height:44px"><svg viewBox="0 0 24 24" width="44" height="44"><path d="M4 2l16 10-7 1.5L10 21z" fill="#F3EFE7" stroke="#0E0D0B" stroke-width="1.2"/></svg></div>
+    </div>
+  </div>
+
+  <!-- watermark logo -->
+  <div id="wmw" class="clip" data-start="0" data-duration="29.6" data-track-index="2"><div id="wm"><img src="assets/logo.png" alt=""><span>MD EDIL GROUP</span></div></div>
+
+  <!-- didascalie -->
+  <div id="capw" class="clip abs" data-start="2.3" data-duration="27.3" data-track-index="3" data-track-kind="captions">
+    <div class="capbar" id="cb"></div>
+    <div class="cap" id="k2"><span class="ln"><span>Con il nostro bagno chiavi in mano</span></span><span class="ln"><span>parti da <em>6.500 €</em>, IVA inclusa</span></span></div>
+    <div class="cap" id="k3"><span class="ln"><span>Il prezzo vale per un bagno</span></span><span class="ln"><span>fino a <em>5 m²</em></span></span></div>
+    <div class="cap" id="k4"><span class="ln"><span>Ogni m² in più:</span></span><span class="ln"><span><em>350 €</em></span></span></div>
+    <div class="cap" id="k5"><span class="ln"><span>Dentro c'è tutto: demolizioni</span></span><span class="ln"><span>e smaltimento, impianti nuovi</span></span></div>
+    <div class="cap" id="k6"><span class="ln"><span>impermeabilizzazione, posa,</span></span><span class="ln"><span>pittura e <em>collaudo</em></span></span></div>
+    <div class="cap" id="k7"><span class="ln"><span>Piastrelle, sanitari e rubinetteria</span></span><span class="ln"><span>li scegli <em>tu</em>, insieme a noi</span></span></div>
+    <div class="cap" id="k8"><span class="ln"><span>Calcola il costo del tuo bagno</span></span><span class="ln"><span>su <em>mdedilgroup.it</em></span></span></div>
+  </div>
+
+  <!-- chiusura -->
+  <div id="cl" class="clip abs" data-start="29.6" data-duration="6.4" data-track-index="4">
+    <img class="lg" id="cllg" src="assets/logo.png" alt="">
+    <div id="sweep"></div>
+    <div class="name" id="clname">MD EDIL GROUP</div>
+    <div class="gl" id="clgl"></div>
+    <div class="t1" id="clt1">SOPRALLUOGO E PREVENTIVO</div>
+    <div class="t2" id="clt2">GRATUITO</div>
+    <div class="num" id="clnum">+39 328 214 5266</div>
+    <div class="t3" id="clt3">Chiama o scrivi su WhatsApp</div>
+    <div class="t4" id="clt4">ROMA E TUTTA LA REGIONE LAZIO</div>
+  </div>
+
+  <!-- flash di passaggio -->
+  <div id="flash" class="clip abs" data-start="0" data-duration="36" data-track-index="5" style="pointer-events:none"><div id="fl" class="abs" style="background:#fff;opacity:0"></div></div>
+</div>
+
+<script>
+const tl=gsap.timeline({paused:true});
+const fmt=n=>String(n).replace(/\B(?=(\d{3})+(?!\d))/g,".");
+const E="power3.out", X="expo.out";
+// fondo che respira
+tl.fromTo("#grid",{backgroundPosition:"0px 0px"},{backgroundPosition:"0px 270px",duration:29.6,ease:"none"},0);
+tl.fromTo("#glow",{scale:1},{scale:1.25,duration:29.6,ease:"sine.inOut"},0);
+tl.from("#wm",{opacity:0,y:-20,duration:.5,ease:E},0.1);
+
+// S1 hook
+tl.from(["#s1a","#s1b","#s1c"],{y:40,duration:.6,stagger:.08,ease:X},0)
+  .fromTo("#s1hl",{backgroundColor:"rgba(201,162,74,0)",color:"#F3EFE7"},{backgroundColor:"#C9A24A",color:"#0E0D0B",duration:.35,ease:E},0.85)
+  .to("#s1",{scale:1.06,duration:2.3,ease:"none"},0)
+  .to(["#s1a","#s1b","#s1c"],{y:-60,opacity:0,duration:.25,ease:"power2.in",stagger:.04},2.05);
+
+// S2 prezzo
+const pr={v:0};
+tl.to("#fl",{opacity:.5,duration:.06},2.33).to("#fl",{opacity:0,duration:.3},2.39);
+tl.from("#s2e",{y:30,opacity:0,duration:.4,ease:E},2.4)
+  .from("#s2card",{y:80,opacity:0,scale:.94,duration:.6,ease:X},2.45)
+  .from("#s2da",{opacity:0,duration:.3},3.9)
+  .to(pr,{v:6500,duration:1.5,ease:"power2.out",onUpdate:()=>{document.getElementById('price').textContent=Math.round(pr.v/50)*50>0?fmt(Math.round(pr.v/50)*50):'0'}},4.3)
+  .from("#price",{scale:.8,transformOrigin:"center",duration:1.5,ease:"power2.out"},4.3)
+  .from("#s2line",{scaleX:0,duration:.7,ease:X},5.8)
+  .from("#s2iva",{y:30,opacity:0,duration:.45,ease:"back.out(2)"},6.05)
+  .to("#s2card",{y:-40,opacity:0,duration:.3,ease:"power2.in"},6.9)
+  .to("#s2e",{opacity:0,duration:.2},6.9);
+
+// S3 metri quadri
+tl.from("#s3t",{y:60,opacity:0,duration:.45,ease:X},7.2);
+["#t1","#t2","#t3","#t4","#t5"].forEach((t,i)=>tl.from(t,{y:60,opacity:0,duration:.4,ease:X},7.35+i*.08));
+["#f1","#f2","#f3","#f4","#f5"].forEach((t,i)=>tl.from(t,{scaleY:0,duration:.35,ease:E},8.9+i*.18));
+tl.from("#t6",{scale:0,rotation:-20,duration:.45,ease:"back.out(2.2)"},10.75)
+  .from("#t7",{scale:0,rotation:20,duration:.45,ease:"back.out(2.2)"},10.95)
+  .from("#s3p",{y:40,opacity:0,duration:.45,ease:X},11.3)
+  .from("#s3ex",{y:30,opacity:0,duration:.45,ease:E},11.75)
+  .to("#s3",{opacity:0,y:-40,duration:.3,ease:"power2.in"},13.6);
+
+// S4 checklist (a tempo con la voce)
+tl.from("#s4t",{x:-40,opacity:0,duration:.4,ease:E},13.9);
+[[ "#c1",15.0],["#c2",16.5],["#c3",17.4],["#c4",18.6],["#c5",19.1],["#c6",19.55]].forEach(([c,t])=>{
+  tl.from(c,{x:-90,opacity:0,duration:.4,ease:X},t-.1).from(c+" i",{scale:0,duration:.35,ease:"back.out(3)"},t);
+});
+tl.to("#s4",{opacity:0,duration:.25},20.55);
+
+// S5 scegli tu
+tl.from("#s5t",{y:60,opacity:0,duration:.45,ease:X},20.82);
+[["#ch1",20.95],["#ch2",21.3],["#ch3",21.9]].forEach(([c,t],i)=>tl.from(c,{y:100,opacity:0,scale:.85,duration:.5,ease:"back.out(1.8)"},t));
+tl.to("#ch1",{borderColor:"#E2C373",backgroundColor:"rgba(201,162,74,.15)",duration:.3},22.4)
+  .to("#ch2",{borderColor:"#E2C373",backgroundColor:"rgba(201,162,74,.15)",duration:.3},22.55)
+  .to("#ch3",{borderColor:"#E2C373",backgroundColor:"rgba(201,162,74,.15)",duration:.3},22.7)
+  .from("#s5n",{opacity:0,y:20,duration:.4},21.9)
+  .to("#s5",{opacity:0,duration:.3},24.5);
+
+// S6 simulatore
+tl.from("#s6t",{y:30,opacity:0,duration:.4,ease:E},24.9)
+  .from("#bro",{y:120,opacity:0,rotationX:18,transformPerspective:1200,duration:.7,ease:X},24.95)
+  .from(["#r1","#r2","#r3"],{y:30,opacity:0,duration:.35,stagger:.15,ease:E},25.5)
+  .from("#cur",{x:200,y:200,opacity:0,duration:.7,ease:"power2.inOut"},26.0)
+  .to("#cur",{scale:.8,duration:.1,yoyo:true,repeat:1},26.8);
+const mq={v:5};
+tl.to(mq,{v:7,duration:1.2,ease:"steps(2)",onUpdate:()=>{const m=Math.round(mq.v);document.getElementById('mq').textContent=m+' m²';document.getElementById('tot').textContent=fmt(6500+(m-5)*350)+' €'}},27.0)
+  .fromTo("#r3",{boxShadow:"0 0 0 rgba(201,162,74,0)"},{boxShadow:"0 0 50px rgba(201,162,74,.45)",duration:.4,yoyo:true,repeat:1},28.2)
+  .to("#s6",{opacity:0,scale:.96,duration:.3},29.3);
+
+// didascalie: righe che salgono dal basso
+const caps=[["#k2",2.34,6.9],["#k3",7.15,10.45],["#k4",10.67,13.6],["#k5",13.91,16.4],["#k6",16.45,20.2],["#k7",20.48,24.7],["#k8",24.84,29.45]];
+caps.forEach(([k,a,b])=>{
+  tl.set(k,{opacity:1},a);
+  tl.from(k+" .ln span",{yPercent:110,duration:.4,stagger:.12,ease:X},a);
+  tl.to(k+" .ln span",{yPercent:-110,duration:.25,stagger:.05,ease:"power2.in"},b-.25);
+  tl.set(k,{opacity:0},b);
+  tl.fromTo("#cb",{scaleX:0},{scaleX:1,duration:.4,ease:X},a);
+});
+gsap.set(caps.map(c=>c[0]),{opacity:0});
+
+// chiusura
+tl.to("#fl",{opacity:.6,duration:.05},29.58).to("#fl",{opacity:0,duration:.35},29.63);
+tl.from("#cllg",{scale:.7,opacity:0,duration:.7,ease:X},29.65)
+  .fromTo("#sweep",{x:0,opacity:1},{x:1500,duration:1.1,ease:"power2.inOut"},30.2)
+  .set("#sweep",{opacity:0},31.35)
+  .from("#clname",{opacity:0,y:20,duration:.6,ease:E},30.0)
+  .from("#clgl",{scaleX:0,duration:.6,ease:X},30.2)
+  .from("#clt1",{y:30,opacity:0,duration:.4,ease:E},30.1)
+  .from("#clt2",{y:40,opacity:0,scale:.9,duration:.5,ease:"back.out(2)"},30.35)
+  .from("#clnum",{y:40,opacity:0,duration:.5,ease:X},30.6)
+  .from("#clt3",{opacity:0,duration:.4},30.9)
+  .from("#clt4",{opacity:0,duration:.4},31.1);
+[31.6,32.6,33.6,34.6].forEach(t=>tl.to("#clnum",{scale:1.06,duration:.25,yoyo:true,repeat:1,ease:"sine.inOut"},t));
+
+
+window.__timelines={main:tl};
+</script>
+</body></html>

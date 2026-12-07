@@ -25,7 +25,7 @@ Note tecniche (cloud): il browser dei render non raggiunge i CDN, quindi GSAP e 
 Ogni reel nuovo usa un tipo diverso dal reel precedente (si segna in `magazzino-reel.md`, colonna o nota "montaggio").
 
 1. **Classico cantiere** (ffmpeg, come finora): foto/video del cantiere, Ken Burns, sottotitoli a rotazione.
-2. **Scheda prezzi animata** (HyperFrames): voce → prezzo "da" che si compone, barra oro, link alla pagina del simulatore. Prezzi solo dal listino del suo simulatore.
+2. **Scheda prezzi animata** (HyperFrames): voce → prezzo "da" che si compone, barra oro, link alla pagina del simulatore. Prezzi solo dal listino del suo simulatore. **Approvato da Eugenio il 7/12/2026**: modello pronto in `progetto/social/modelli-reel/scheda-prezzi/` (primo reel: bagno chiavi in mano).
 3. **Mappa di Roma** (Remotion maps o HyperFrames): il quartiere del cantiere che si accende, percorso oro, poi le foto.
 4. **Prima / dopo con tenda** (HyperFrames): divisore oro che scorre, didascalie in alto.
 5. **Checklist / 3 dettagli** (HyperFrames + animazioni Emil): voci che entrano a cascata con spunta oro.
