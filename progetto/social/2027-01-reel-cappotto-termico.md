@@ -1,6 +1,6 @@
 # Reel – Cappotto termico a Roma: facciata ventilata e rasante termoisolante
 
-Stato: **da programmare – sabato 2/1/2027** (10:30–12:00), primo giorno LIBERO; esterni, in mezzo a due case in legno
+Stato: **programmato giovedì 7/1/2027 ore 11:37** (Metricool 457330930; sabato 2/1 era già occupato dal reel IVA) + post scheda Google ore 11:40 (457330954)
 Video: https://drive.google.com/file/d/157U91kKdAfB3KmQVlZePp1wWlJVfoo1_/view?usp=drivesdk (Drive, "chiunque abbia il link", cartella Esterni e facciate); sul sito https://mdedilgroup.it/video/cappotto-termico-roma-reel.mp4 dalla pubblicazione del 7/12
 Reti: Instagram TRIAL_REEL, Facebook reel, TikTok, YouTube short, Threads, LinkedIn. Mai Google Business (sulla scheda Google: post con foto, vedi sotto).
 Posizione: 📍 Roma, Lazio, Italia
@@ -24,6 +24,6 @@ Nella tua casa d’inverno senti freddo vicino ai muri? 👇
 
 #cappottotermico #facciataventilata #ristrutturazioneroma #isolamentotermico #mdedilgroup
 
-## Post scheda Google Business (stesso giorno, sabato 2/1)
+## Post scheda Google Business (stesso giorno, giovedì 7/1)
 Foto: img/facciata-ventilata-gres-porcellanato-condominio-ponteggi.webp
 Testo: Cappotto termico e facciata ventilata a Roma: in zona Laurentina abbiamo posato lastre in gres porcellanato su pannelli in lana di roccia, all’EUR un rasante termoisolante di pochi millimetri dove il cappotto non entrava. Con il nostro simulatore il cappotto in EPS con intonachino parte da 100 € al m² + IVA: https://mdedilgroup.it/cappotto-termico-roma
