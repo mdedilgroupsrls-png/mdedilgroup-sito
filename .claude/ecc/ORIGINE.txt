@@ -1,0 +1,1 @@
+everything-claude-code (affaan-m), commit 4adeee6, 2026-12-07. Installati: skills, agents, commands. NON installati: hooks, rules, mcp-configs.
