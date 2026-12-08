@@ -50,7 +50,13 @@ Oggi il 99% dei clic arriva da chi cerca "md edil group". Le ricerche generiche 
 - Da fare: in GA4 segnare `generate_lead` come **evento chiave** (lo fa Eugenio dal pannello) e leggere il canale "Organic Search" separato da "Direct" e social.
 - Controllare che sul telefono il pulsante WhatsApp/chiamata sia visibile in tutte le pagine delle voci.
 
-## Decisioni aperte (Eugenio)
+## Decisioni di Eugenio (8/12/2026)
+- Niente `/ristrutturazioni-roma`: **blocco "Ristrutturazioni a Roma" in Home** (fatto).
+- **Mai "INFiX"** sul sito.
+- Menu e footer: solo una voce in più, **"Tutti i servizi" (`/servizi`)**, la pagina con tutte le pagine principali e i loro approfondimenti (fatto).
+- Zone: anche quelle **senza cantiere** (elenco in `/servizi`, Home e `llms.txt`); le pagine di quartiere restano solo con un lavoro vero.
+
+### Domande dell'8/12 (chiuse)
 1. Creare `/ristrutturazioni-roma` come pagina nuova o rafforzare la Home (raccomandato)?
 2. Cosa è "INFiX" (nome della divisione infissi? va scritto sul sito?).
 3. Si possono aggiungere link alle pagine pilastro nel menu e nel footer (il brief lo chiede, la regola del 20/10 no)?

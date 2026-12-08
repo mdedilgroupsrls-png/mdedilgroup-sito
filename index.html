@@ -365,6 +365,13 @@ footer{border-top:1px solid var(--line);padding-block:50px 110px;background:var(
 .no-intro .curtain{display:none}
 .no-intro .brand span::after{animation-delay:.3s}
 @media (max-width:440px){.soc{gap:6px}.soc a{width:42px;height:42px}}
+.rr-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.rr-grid>div{padding:28px 26px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.rr-grid h3{margin:0 0 10px;font-size:22px;font-weight:600;color:var(--gold2)}
+.rr-grid p{margin:0 0 16px;color:var(--ink2);font-size:15px}
+.rr-grid a,.rr-zone a{color:var(--gold2);text-decoration:underline;text-underline-offset:3px}
+.rr-intro{max-width:70ch;color:var(--ink2);font-size:17px;margin:0 0 34px}
+.rr-zone{color:var(--mute);font-size:15px;margin:28px 0 0;max-width:90ch}
 </style>
 <script>try{if(sessionStorage.getItem('mdIntro')||location.hash)document.documentElement.classList.add('no-intro');else sessionStorage.setItem('mdIntro','1')}catch(e){}</script>
 </head>
@@ -390,7 +397,7 @@ footer{border-top:1px solid var(--line);padding-block:50px 110px;background:var(
   <div class="wrap">
     <a class="brand" href="/" aria-label="MD Edil Group, torna alla Home"><img width="429" height="324" src="/img/logo-md-edil-group.webp" alt=""><span><b>MD EDIL GROUP</b></span></a>
     <nav class="menu" aria-label="Menu principale">
-      <a href="/studio-tecnico">Studio tecnico</a><a href="/interior-design">Interior design</a><a href="/ristrutturazioni-interni">Ristrutturazioni interni</a><a href="/ristrutturazioni-esterni">Ristrutturazioni esterni</a><a href="/infissi-serramenti">Infissi e serramenti</a><a href="/case-in-legno">Case in legno</a><a href="/chi-siamo">Chi siamo</a>
+      <a href="/studio-tecnico">Studio tecnico</a><a href="/interior-design">Interior design</a><a href="/ristrutturazioni-interni">Ristrutturazioni interni</a><a href="/ristrutturazioni-esterni">Ristrutturazioni esterni</a><a href="/infissi-serramenti">Infissi e serramenti</a><a href="/case-in-legno">Case in legno</a><a href="/chi-siamo">Chi siamo</a><a href="/servizi">Tutti i servizi</a>
     </nav>
   </div>
 </header>
@@ -429,6 +436,19 @@ footer{border-top:1px solid var(--line);padding-block:50px 110px;background:var(
   </div>
 </section>
 <div class="peek" id="peek" aria-hidden="true"><img alt=""></div>
+
+<section id="ristrutturazioni-roma" style="padding-top:0" data-node>
+  <div class="wrap">
+    <div class="head"><div><div class="eyebrow">Ristrutturazioni a Roma</div><h2 id="ristrutturazioni-a-roma-interni-esterni-e-infissi">Ristrutturazioni a Roma: interni, esterni e infissi</h2><i class="tl"></i></div></div>
+    <p class="rr-intro">MD Edil Group è un’impresa edile di Roma che segue la ristrutturazione dal sopralluogo alla consegna: progetto e pratiche con il nostro studio tecnico, squadre specializzate per ogni lavorazione e un solo contratto. Sopralluogo e preventivo gratuiti.</p>
+    <div class="rr-grid">
+      <div><h3 id="interni">Interni</h3><p>Appartamenti e ville chiavi in mano: da 600 a 1.000 € al m² IVA inclusa, secondo i lavori. Bagno completo da 5.500 € IVA inclusa.</p><a href="/ristrutturazioni-interni">Ristrutturazione di appartamenti a Roma</a></div>
+      <div><h3 id="esterni-2">Esterni</h3><p>Facciate di condomini e ville da 48,50 a 135 € al m² + IVA; impermeabilizzazione dei terrazzi senza demolire da 71 € al m² + IVA.</p><a href="/ristrutturazioni-esterni">Rifacimento di facciate e terrazzi a Roma</a></div>
+      <div><h3 id="infissi">Infissi</h3><p>Finestre in PVC Rehau Synego da 149 € + IVA, con posa senza opere murarie; scorrevoli, tapparelle e zanzariere.</p><a href="/infissi-serramenti">Sostituzione degli infissi a Roma</a></div>
+    </div>
+    <p class="rr-zone">Lavoriamo in tutta Roma, da Parioli, Prati e Monte Sacro a Talenti, Balduina, Cassia, EUR, Infernetto e il litorale, e in provincia a Monterotondo e Fonte Nuova. <a href="/servizi">Tutti i servizi e le zone</a></p>
+  </div>
+</section>
 
 <section id="interior" style="background:var(--bg2);padding-bottom:clamp(50px,7vw,90px)" data-node>
   <div class="wrap">
@@ -670,6 +690,7 @@ footer{border-top:1px solid var(--line);padding-block:50px 110px;background:var(
       <span>MD EDIL GROUP S.R.L.S. · P.IVA 17112431006</span>
       <span>Email: <span class="js-mail">scrivici dal modulo contatti</span></span>
       <span>Sede legale: Via Po 22, 00198 Roma · Sede operativa: Via Monti Lepini 9, 00015 Monterotondo (RM)</span>
+      <span><a href="/servizi">Tutti i servizi</a></span>
       <span><a href="/privacy">Privacy · Cookie</a></span>
     </div>
   </div>

@@ -1,5 +1,10 @@
 # SEO-CHANGELOG
 
+## 8/12/2026 (2) – Decisioni di Eugenio
+- **Home**: nuovo blocco `#ristrutturazioni-roma` "Ristrutturazioni a Roma: interni, esterni e infissi" dopo "I nostri servizi": risposta diretta, prezzi "da" dei tre listini, link alle tre pagine madri, zone e link a `/servizi`. Niente pagina `/ristrutturazioni-roma` (eviterebbe concorrenza con la Home).
+- **Nuova pagina `/servizi` "Tutti i servizi"**: in menu e footer di tutte le 39 pagine (e quindi nei generatori, che copiano header e footer). Elenca le pagine principali con i loro approfondimenti, simulatori, lavori e detrazioni; sezione zone servite di Roma e provincia (anche zone senza cantiere, Monterotondo, Fonte Nuova). JSON-LD CollectionPage + BreadcrumbList. In sitemap e `llms.txt`.
+- "INFiX": mai sul sito (regola in `azienda.md`).
+
 ## 8/12/2026 – Progetto SEO, Local SEO e AI search (brief di Eugenio)
 - Analizzati i 7 CSV di Search Console (14/10–6/12/2026): baseline in `SEO-AUDIT.md`.
 - Controllo tecnico di tutte le 43 pagine: nessun link rotto, nessuna immagine senza alt, JSON-LD valido ovunque, sitemap e robots corretti.

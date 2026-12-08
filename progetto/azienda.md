@@ -1,6 +1,7 @@
 # MD Edil Group – dati dell'azienda
 
 ## Identità
+- **"INFiX"** (Eugenio, 8/12/2026): **non usare mai questa parola sul sito**.
 - **Esperienza (Eugenio, 23/10/2026):** "più di 10 anni" di lavoro; **non scrivere l'anno di nascita dell'impresa**. **Certificazioni:** nessuna (niente ISO 9001 né SOA): non scriverle mai. Eugenio vuole sapere in futuro cosa serve per la ISO 9001.
 - **Ragione sociale:** MD EDIL GROUP S.R.L.S.
 - **P.IVA:** 17112431006
@@ -38,6 +39,7 @@ Scritte così nel fondo di tutte le pagine, nei contatti della Home e nell'infor
 - **Preventivi PDF** (Eugenio, 23/10/2026): nell'intestazione **solo l'indirizzo "Via Monti Lepini 9, 00015 Monterotondo (RM)"**, senza scritte "sede legale" o "sede operativa" e mai Via Po (sia il PDF creato dai simulatori, `js/preventivo-pdf.js`, sia i PDF di esempio in `preventivi/`). Nei dati strutturati (JSON-LD) restano tutti e due gli indirizzi, prima Via Po.
 
 ## Zone di lavoro
+- **Zone servite (Eugenio, 8/12/2026):** si possono scrivere anche le zone di Roma **dove non abbiamo ancora avuto cantieri** (Roma Nord, Centro, Est, Sud, Ovest, Litorale, Parioli, Talenti, Balduina, Cassia, Infernetto…) e in provincia **Monterotondo e Fonte Nuova**; elenco completo in `/servizi#zone-servite-roma-e-provincia`. Le pagine di quartiere restano solo dove c'è un lavoro vero.
 - Riquadro "Dove lavoriamo a Roma" di /ristrutturazioni-interni (Eugenio, 23/10/2026: "puoi aggiungere tutte le zone di Roma"): zone di Roma divise in Roma Nord, Centro, Roma Est, Roma Sud e Ovest, Litorale; le zone dei cantieri veri hanno il link al lavoro (Porta Pia, Piazza Fiume, Olgiata, Monte Sacro, EUR, Corso Trieste, Trigoria). Cantieri di interni anche a Prati, Manzoni, San Giovanni, Corso Francia, Via Cassia.
 - Ristrutturazioni: **Roma e Milano** (sul sito vanno citate entrambe), con Roma e Lazio come zona principale. **Milano solo per ristrutturazioni complete** (cantieri interi), non per bagni o lavori piccoli (Eugenio, 20/10/2026)
 - Case in legno: **tutta Italia**

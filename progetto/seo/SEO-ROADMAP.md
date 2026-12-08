@@ -7,7 +7,8 @@ Priorità = impatto stimato ÷ lavoro. Tutto si lavora sul branch e va online co
 |---|---|---|---|
 | 1 | Entità unica nei dati strutturati (`@id` `#impresa` sulle 6 pagine principali) | medio | ✅ 8/12 |
 | 2 | Pagina facciata: title "Costo rifacimento facciata a Roma: prezzi al m² 2026" e H1 con "costi al m²" (548 impressioni per ricerche sul costo) | medio | ✅ 8/12 |
-| 3 | Risposte di Eugenio alle 4 decisioni aperte (`SEO-STRATEGY.md`) | – | in attesa |
+| 3 | Risposte di Eugenio alle 4 decisioni aperte | – | ✅ 8/12 |
+| 3b | Blocco "Ristrutturazioni a Roma" in Home, pagina `/servizi` nel menu e nel footer, zone di Roma anche senza cantiere | alto | ✅ 8/12 |
 | 4 | Search Console: richiedere l'indicizzazione di `/ristrutturazione-bagno-roma`, `/cappotto-termico-roma`, `/controsoffitti-cartongesso-roma`, `/facciata-ventilata-gres-porcellanato-roma-eur` (Eugenio, dopo la pubblicazione) | medio | da fare |
 | 5 | GA4: segnare `generate_lead` come evento chiave (Eugenio, pannello GA4) | misura | da fare |
 | 6 | Pagine madri interni ed esterni: paragrafo iniziale con risposta diretta (prezzo da/a dai simulatori, cosa comprende, zone) e link descrittivi verso le figlie | alto | da fare |
@@ -19,7 +20,7 @@ Priorità = impatto stimato ÷ lavoro. Tutto si lavora sul branch e va online co
 | 8 | Pagina nuova **rifacimento e impermeabilizzazione balconi a Roma** (pos. 11–13 già oggi) | alto |
 | 9 | Guida **quanto costa sostituire gli infissi a Roma** con esempio calcolato dal simulatore | alto |
 | 10 | Guida costi casa: aggiungere esempi **80 e 120 m²** (`progetto/strumenti/esempi_costi_casa.js`) | medio |
-| 11 | Blocco "Ristrutturazioni a Roma" in Home oppure pagina `/ristrutturazioni-roma` (secondo la decisione di Eugenio) | alto |
+| 11 | ~~Blocco "Ristrutturazioni a Roma" in Home~~ fatto l'8/12 | – |
 | 12 | `BreadcrumbList` nelle pagine principali | basso |
 
 ## Fase 3 – febbraio–marzo 2027

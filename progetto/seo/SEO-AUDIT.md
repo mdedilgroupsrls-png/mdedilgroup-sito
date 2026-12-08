@@ -85,6 +85,6 @@ Non compaiono ancora: `/ristrutturazione-bagno-roma` (era "scansionata, non indi
 
 ## 3. Cose richieste nel brief che non si possono fare così come scritte
 - **Infissi Salamander e infissi in alluminio**: MD Edil Group oggi monta PVC Rehau (Synego, Synego Slide); l'alluminio è "in futuro" (`progetto/azienda.md`). Niente pagine su prodotti non venduti.
-- **Divisione "INFiX"**: non compare in nessun documento del progetto. Serve la conferma di Eugenio prima di usarla.
+- **Divisione "INFiX"**: Eugenio (8/12/2026) ha deciso di **non usare mai** questa parola sul sito.
 - **Recensioni, valutazioni, certificazioni**: nessuna recensione nei dati strutturati, niente ISO o SOA (regola del progetto).
 - **Pagine per quartiere**: solo dove esiste un cantiere vero (Monte Sacro, EUR, Corso Trieste, Trigoria, Olgiata, Aventino, San Pietro, Porta Pia, Piazza Fiume). Niente pagine fotocopia.
