@@ -156,6 +156,7 @@ Elenco del materiale e delle informazioni che mancano per completare bene pagine
 - [ ] Decidere quale sede indicare come ufficio
 
 ## Fatto
+- [x] 08/12/2026 – Reel cantiere Casal Bertone (5° piano, 70 m², impianti elettrico, idrico, predisposizione caldaia e clima sul balcone) montato in stile futuristico (52 s) e approvato da Eugenio come **"Reels impiantistica modello"**: skill `.claude/skills/reels-impiantistica-modello/` con script ed esempio. Da programmare su Metricool dopo l'ok di Eugenio.
 - [x] 08/12/2026 – Su richiesta di Eugenio installate in `.claude/skills/` 6 skill da everything-claude-code (seo, content-engine, video-editing, short-video-distribution, market-research, marketing-campaign; licenza MIT). Scelta di Eugenio: solo le parti utili, niente hook, agenti per programmatori né `social-publisher` (SocialClaw). `/.claude/*` bloccato in `netlify.toml`. Le regole di CLAUDE.md restano prioritarie.
 - [x] 03/12/2026 – Materiale di Eugenio (facciata ventilata, condominio a torre all'EUR): articolo `/facciata-ventilata-gres-porcellanato-roma-eur` (in Home dal 16/2/2027) con cursore durante/dopo, video e FAQ; reel #14 (29 s) su Drive per gio 18/2; prezzo 175 €/m² + IVA con lana di roccia anche nella pagina cappotto. Scorta articoli 15/26, social 2/26.
 - [x] 03/12/2026 – Articolo facciata ventilata EUR: aggiunta la fascia di prezzo del mercato a Roma (circa 130–220 € al m²) accanto al nostro "da 175 € al m² + IVA" (ok di Eugenio).
