@@ -17,7 +17,7 @@ Ogni pagina punta a un gruppo di ricerche, così le pagine non si fanno concorre
 | `/ristrutturazione-bagno-roma` | ristrutturazione bagno Roma, rifacimento bagno Roma | quanto costa rifare un bagno, bagno chiavi in mano Roma, impermeabilizzazione doccia, ristrutturazione bagno prezzi |
 | `/finiture-di-pregio-roma` | finiture di pregio ristrutturazione Roma | collettore idrico sportello d'ispezione a filo, angoli a 45 gradi piastrelle (jolly), posa grandi lastre gres 120x280, tagli di luce LED soffitto, tessuto in fibra di vetro antifessure / rasatura armata pareti |
 | `/quanto-costa-ristrutturare-bagno-roma` (articolo) | quanto costa ristrutturare un bagno a Roma | costo rifacimento bagno, prezzo bagno chiavi in mano Roma, bagno piccolo 3 mq costo |
-| `/rifacimento-facciata-roma` | ristrutturazione facciata Roma, rifacimento facciata condominio Roma | costo rifacimento facciata al mq, restauro balconi frontalini Roma, cappotto termico prezzo Roma, ripristino intonaco facciata |
+| `/rifacimento-facciata-roma` | **costo rifacimento facciata Roma** (title dall'8/12/2026), ristrutturazione facciata Roma, rifacimento facciata condominio Roma | costo rifacimento facciata al mq, restauro balconi frontalini Roma, cappotto termico prezzo Roma, ripristino intonaco facciata |
 | `/rifacimento-facciata-mosaico-roma-aventino` | rifacimento facciata in mosaico Roma, facciata condominio mosaico Aventino | sostituzione mosaico facciata, restauro facciata mosaico Roma, rifacimento facciata condominio Roma |
 | `/impermeabilizzazione-terrazzo-roma` | ristrutturazione terrazzo Roma, impermeabilizzazione terrazzo Roma, rifacimento terrazzo Roma | costo impermeabilizzazione terrazzo al mq, impermeabilizzare senza demolire, infiltrazioni terrazzo |
 | `/ristrutturazioni-esterni#prezzi-facciate` | rifacimento facciata condominio Roma costo | costo cappotto termico al mq Roma, prezzo tinteggiatura facciata, ponteggio facciata costo |
@@ -29,6 +29,7 @@ Ogni pagina punta a un gruppo di ricerche, così le pagine non si fanno concorre
 | `/studio-tecnico` | pratiche edilizie Roma, CILA Roma, SCIA Roma | studio tecnico ristrutturazioni Roma |
 
 ## Fatto
+- 8/12/2026 – **Progetto SEO, Local SEO e AI search** (brief di Eugenio con 7 CSV di Search Console 14/10–6/12): documenti in `progetto/seo/` (`SEO-AUDIT.md`, `SEO-STRATEGY.md`, `KEYWORD-MAP.csv`, `SEO-ROADMAP.md`, `CONTENT-PLAN.md`, `SEO-CHANGELOG.md`). Baseline: 1.968 clic, 7.660 impressioni; ricerche senza il nome = 15 clic su 1.534 impressioni (0,9% dei clic); 73% dei clic da telefono. Fatti: `@id` `#impresa` nel `GeneralContractor` delle 6 pagine principali; title di `/rifacimento-facciata-roma` → "Costo rifacimento facciata a Roma: prezzi al m² 2026". **La mappa delle parole chiave completa è `progetto/seo/KEYWORD-MAP.csv`**: aggiornarla insieme alla tabella qui sopra.
 - 16/10/2026: Search Console verificata (file `googlebe237534b9cfb8ff.html`), sitemap inviata e letta.
 - 16/10/2026: titoli, descrizioni per Google e titoli principali (H1) riscritti con le parole chiave di ogni pagina; Home: sezione servizi "Ristrutturazioni chiavi in mano a Roma, dal progetto alla consegna".
 - 16/10/2026: dati strutturati "Service" su ogni pagina di servizio (zona servita: Roma/Lazio, case in legno Italia); "FAQPage" sulla pagina infissi.
@@ -227,6 +228,7 @@ Ogni voce che si apre con la descrizione (interni: "Cosa ristrutturiamo" e Guida
 - **Guida ai costi di tapparelle e zanzariere** (Eugenio, 21/10/2026): un altro preventivo di esempio, separato da quello degli infissi, con tapparelle in alluminio coibentato e zanzariere (misure dal foglio di Eugenio del 21/10: tapparelle 110×155 ×2, 106,5×155, 150×240 ×2, oppure un esempio nuovo che manderà lui). Da fare più avanti, quando lo chiede.
 
 ## Domande aperte per Eugenio (aggiornare quando risponde; **richiedere quelle senza risposta**, ma **al massimo 3-4 domande per messaggio**, messaggi brevi)
+- **Progetto SEO 8/12/2026** (chieste l'8/12): 1) pagina nuova `/ristrutturazioni-roma` o blocco "Ristrutturazioni a Roma" in Home (consigliato)? 2) cos'è "INFiX" e va scritto sul sito? 3) link alle pagine pilastro in menu/footer (il brief lo chiede, la regola del 20/10 no)? 4) quali zone di Roma hanno cantieri documentati oltre a quelle già sul sito? Altre in sospeso: Salamander e alluminio non si scrivono finché non si vendono.
 - Google Business: sembra verificato, da controllare insieme (schermate di categorie, servizi, zona) – Servizi Locali ancora in verifica
 - Bagno: [x] lavoro raccontato con foto durante/dopo (villa all'Olgiata, 20/10/2026). Superficie (circa 4–5 m²) e durata (più di una settimana) inserite. Ancora utile: altri bagni con foto e zona quando ci sono. **Non usare per ora `img/bagno-lastre.webp` (bagno in cantiere) né `img/dettaglio-impianti.webp`**: Eugenio manderà più avanti le foto del bagno finito (20/10/2026)
 - Pagina dettagli: altri dettagli con foto (cos'è + dove) quando Eugenio li manda

@@ -177,10 +177,10 @@ VOCI = [
     ),
     dict(
         file='rifacimento-facciata-roma', madre='ristrutturazioni-esterni', nome_madre='Ristrutturazioni esterni', briciola='FACCIATE',
-        title='Rifacimento facciata a Roma: prezzi al m² e condomini | MD Edil Group',
+        title='Costo rifacimento facciata a Roma: prezzi al m² 2026 | MD Edil Group',
         desc='Rifacimento della facciata a Roma da %s a %s al m² + IVA: ripristino, intonaco o cappotto termico. Esempi per condominio di 5 piani e villa calcolati con il nostro simulatore.' % (eur(parz), eur(capLR)),
         ey='RISTRUTTURAZIONI ESTERNI · FACCIATE',
-        h1='Rifacimento della facciata a Roma: prezzi, lavori ed esempi per condomini e ville',
+        h1='Rifacimento della facciata a Roma: costi al m², lavori ed esempi per condomini e ville',
         breve=('Con i prezzi del nostro simulatore, rifare una facciata a Roma costa <b style="color: #E2C373">da %s a %s al m² + IVA</b>: dalla ristrutturazione parziale (ripristino e pittura) al cappotto termico in lana di roccia con intonachino. '
                'Ponteggio da %s al m² e oneri della sicurezza (8%%) a parte. Per un condominio di 5 piani, circa 900 m² di facciate, si parte da circa <b>%s + IVA</b>.') % (eur(parz), eur(capLR), eur(pon), eur(round(F_5P[0], -2))),
         intro='Una facciata che si sfoglia, con crepe o frontalini rovinati, non è solo un problema estetico: fa entrare l’acqua e rovina l’intonaco e il calcestruzzo. Per condomini, palazzine e ville a Roma ci occupiamo di tutto il lavoro, dal rilievo al ponteggio, dal risanamento alla pittura, con il nostro studio tecnico che prepara computo e pratiche.',
