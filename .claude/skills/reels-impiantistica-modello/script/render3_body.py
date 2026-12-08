@@ -163,17 +163,49 @@ def finale(t):
             pass
         chips(fr,t,[('ELETTRICO ✓',T_FINE+1.0),('IDRICO ✓',T_FINE+1.3),('CALDAIA ✓',T_FINE+1.6),('CLIMA ✓',T_FINE+1.9)],310)
     return fr
+HOOK_END=2.0
+def plan_layer(p,q,la):
+    base=ImageChops.add(Image.composite(Image.new('RGB',(PS,PS)),prima.convert('RGB'),wipe(prima,p,'x')),Image.composite(pcy.convert('RGB'),Image.new('RGB',(PS,PS)),wipe(pcy,p,'x')))
+    gl=Image.composite(pgo.convert('RGB'),Image.new('RGB',(PS,PS)),wipe(pgo,q,'y'))
+    lay=ImageChops.add(base,gl).convert('RGBA')
+    if la>0: lay.alpha_composite(plab if la>=1 else Image.blend(Image.new('RGBA',plab.size,(0,0,0,0)),plab,la))
+    return lay
+def intro_plan(t):  # 0-2 s: pianta prima che si disegna e diventa progetto
+    fr=grid.copy().convert('RGBA')
+    p1=ease(t/0.8); lay=Image.new('RGB',(PS,PS)); lay.paste(prima,(0,0),wipe(prima,p1))
+    if t>0.9: lay=plan_layer(ease((t-0.9)/0.7),ease((t-1.1)/0.7),0).convert('RGB')
+    fr.paste(ImageChops.add(fr.crop((PX,PY,PX+PS,PY+PS)).convert('RGB'),lay),(PX,PY))
+    if p1<1: scanline(fr,PY+PS*p1)
+    hook(fr,t); hud(fr,t)
+    return fr
+PIP=400; PIPX=W-PIP-50; PIPY=850
+def pip(fr,t,a):
+    if a<=0: return
+    tp=t-S_PROG
+    if tp<0: lay=prima.convert('RGBA'); lab='PIANTA · PRIMA'; col=CY
+    else: lay=plan_layer(ease(tp/1.2),ease((tp-0.4)/1.3),ease((tp-1.4)/0.5)); lab='PIANTA · PROGETTO'; col=GOLD2
+    card=Image.new('RGBA',(PIP+24,PIP+70),(4,14,26,int(215*a)))
+    dc=ImageDraw.Draw(card,'RGBA'); dc.rectangle((0,0,PIP+23,PIP+69),outline=CY+(int(200*a),),width=3)
+    dc.text((12,10),lab,font=MONO(24),fill=col+(int(255*a),))
+    sm=lay.resize((PIP,PIP),Image.LANCZOS); sm.putalpha(Image.eval(sm.convert('L'),lambda x:int(min(255,x*2.2)*a)))
+    card.alpha_composite(sm,(12,52))
+    fr.alpha_composite(card,(PIPX,PIPY+int(40*(1-a))))
 def frame(t):
     if t>=CLOSE: return closing(t-CLOSE)
-    if t<S_DEMO: fr=planscene(t)
-    elif t<T_ENTRA:  # zoom nella pianta che si apre sul video
-        k=ease((t-S_DEMO)/(T_ENTRA-S_DEMO)); fr=planscene(S_DEMO-0.01)
-        z=1+2.5*k; cw,ch=W/z,H/z; cx,cy=W/2,PY+PS*0.55
-        fr=fr.crop((int(cx-cw/2),int(cy-ch/2),int(cx+cw/2),int(cy+ch/2))).resize((W,H),Image.BILINEAR)
-        v0=segframe('P1',0); fr=Image.blend(fr,v0,ease((k-0.6)/0.4))
+    if t<HOOK_END: fr=intro_plan(t)
+    elif t<S_PROG:
+        fr=play('A0',HOOK_END,0,t); fr=scanmode(fr,0.15)
+        if t<S_INFO: hook(fr,t-HOOK_END+0.3)
+        else: chips(fr,t,[('70 m²',wt('70')),('5° PIANO',wt('quinto')),('ROMA',wt('Casal'))])
+        pip(fr,t,ease((t-HOOK_END-0.3)/0.4))
     elif t<T_CAM:
-        fr=play('P1',T_ENTRA,T_CAM,t,0,(4.0)/(T_CAM-T_ENTRA)); fr=scanmode(fr,0.25)
-        title(fr,t-T_ENTRA,'> MODALITÀ IMPIANTI: ON',CY,262)
+        fr=play('B0',S_PROG,0,t,0,7.0/(T_CAM-S_PROG))
+        if t<T_ENTRA:
+            fr=scanmode(fr,0.15); title(fr,t-S_PROG,'> PROGETTO',GOLD2,262)
+            chips(fr,t,[('3 CAMERE',wt('tre')),('CUCINA A VISTA',wt('cucina')),('2 BAGNI',wt('due'))],310)
+            pip(fr,t,1-ease((t-T_ENTRA+0.4)/0.4))
+        else:
+            fr=scanmode(fr,0.25); title(fr,t-T_ENTRA,'> MODALITÀ IMPIANTI: ON',CY,262)
     elif t<T_CAM+1.25: fr=play('P2',T_CAM,0,t); fr=scanmode(fr,0.2)
     elif t<T_SOG: fr=freeze('P2',T_CAM+1.25,t,lambda d,tt: d_camera(d,tt+1.25),'> CAMERA · PROGETTO ARREDI')
     elif t<T_SOG+1.35: fr=play('P3',T_SOG,0,t); fr=scanmode(fr,0.2)
@@ -203,14 +235,14 @@ def frame(t):
         else: title(fr,t-ts,'> CALDAIA + CLIMA · BALCONE',(255,150,80),262)
     else: fr=finale(t)
     fr=fr.convert('RGBA'); fr.alpha_composite(logo_s,((W-lw)//2,95))
-    if S_DEMO<=t<CLOSE:
+    if HOOK_END<=t<CLOSE:
         g=Image.new('RGBA',(W,H),(0,0,0,0)); dg=ImageDraw.Draw(g)
         for yy in range(0,460,8): dg.rectangle((0,yy,W,yy+8),fill=(0,0,0,int(120*(1-yy/460))))
         for yy in range(1380,H,8): dg.rectangle((0,yy,W,yy+8),fill=(0,0,0,int(150*(yy-1380)/(H-1380))))
         fr=Image.alpha_composite(fr,g)
         if t>=T_ENTRA and t<T_FINE: title(fr,0.6,'',CY)  # placeholder
     subs(fr,t)
-    for tt in (S_PROG,T_ENTRA,T_CAM+1.25,T_SOG,T_BAG,T_CANT,T_FINE):
+    for tt in (HOOK_END,S_PROG,T_ENTRA,T_CAM+1.25,T_SOG,T_BAG,T_CANT,T_FINE):
         if abs(t-tt)<0.16: fr=glitch(fr,1-abs(t-tt)/0.16)
     return fr.convert('RGB')
 N=int((TEND or END)*FPS); T0=float(sys.argv[3]) if len(sys.argv)>3 else 0

@@ -25,10 +25,10 @@ Massimo 3-4 domande per messaggio.
 - Controlla subito con i fogli di anteprima quale video è "prima" e quale è "cantiere" (i nomi IMG_ non lo dicono).
 
 ## Struttura del reel (circa 50 s, 9:16, 30 fps)
-1. **Hook (0-3 s)**: "Questa casa l'abbiamo costruita prima al computer", titolo nero e oro; la pianta di prima si disegna come uno scanner su griglia blu notte (HUD con angoli, "REC", coordinate, zona).
-2. **Dati**: chip con m², piano, Roma.
-3. **Progetto**: una linea passa sulla pianta e la trasforma; pareti nuove in oro, etichette stanze, chip (es. 3 camere, cucina a vista, 2 bagni). Se l'immagine di progetto è un render: scritta "Render di progetto".
-4. **Entriamo**: zoom nella pianta che si apre sul video della casa prima, "> MODALITÀ IMPIANTI: ON".
+1. **Hook: solo 2 secondi** (Eugenio, 8/12/2026: "all'inizio è troppo lunga la descrizione"). Titolo nero e oro "Costruita prima al computer"; la pianta di prima si disegna su griglia blu notte e diventa la pianta di progetto (HUD con angoli, "REC", zona).
+2. **Subito il video** della casa prima, a tutto schermo, con sopra tutto il resto: il titolo dell'hook che resta ancora un attimo, poi i chip dei dati (m², piano, Roma) e un **riquadro con la pianta** in basso a destra ("PIANTA · PRIMA").
+3. **Progetto**, sempre sopra il video che cammina: nel riquadro la pianta diventa quella di progetto (pareti nuove in oro, etichette), con il titolo "> PROGETTO" e i chip (es. 3 camere, cucina a vista, 2 bagni). Se l'immagine di progetto è un render: scritta "Render di progetto".
+4. **Entriamo**: il riquadro sparisce e il video continua con "> MODALITÀ IMPIANTI: ON".
 5. **Stanza per stanza** (breve ripresa reale, poi fermo immagine in "modalità scansione" blu con leggero zoom) e sopra si disegnano gli impianti in base agli arredi:
    - camera: letto in prospettiva, 2 prese ai lati della testiera, TV + presa, split clima;
    - cucina: mobili in wireframe, linee dedicate induzione e forno, acqua lavello e lavastoviglie;
