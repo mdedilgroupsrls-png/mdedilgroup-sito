@@ -259,3 +259,4 @@ Elenco del materiale e delle informazioni che mancano per completare bene pagine
 - Aggiornamenti settimanali del sito con nuove informazioni e foto dei lavori
 - Articoli per il blog e lavoro SEO, obiettivo: primi risultati su Google per ristrutturazioni di pregio a Roma e Milano
 - Riutilizzare il video del tour villa (`video/tour-villa.mp4`) nel nuovo design
+- [ ] Apple Mappe (9/12/2026): la scheda "MD Edil Group – sede legale" (4,4 stelle, vicino a Vitinia) è quella che ChatGPT mostra sulla mappa; Eugenio la rivendica e la corregge su Apple Business Connect (gratis). Google Business invece è a posto: 5,0 stelle, 7 recensioni (9/12).
