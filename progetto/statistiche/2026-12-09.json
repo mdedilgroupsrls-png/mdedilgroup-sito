@@ -1,0 +1,212 @@
+{
+ "data": "2026-12-09",
+ "finestra": "ultime 24 ore fino al 9/12/2026 23:50 (Roma)",
+ "nota": "eventi COMPLETI dai contatori s?e= (filtro sulla funzione stat, non più solo i primi 300 indirizzi); città dai contatori s.txt (parziali, '?' = non riconosciuta); comprendono anche le visite di Eugenio e di Claude. Sera: pubblicazione straordinaria (Bing, IndexNow, Behold vicino ai reel). Primi arrivi da ChatGPT: 6 (4 da Firenze). Contatti: 5 WhatsApp case in legno + 1 dal simulatore, 2 stime su WhatsApp, 4 PDF della stima, 9 'vai al modulo' dalla Home.",
+ "eventi": {
+  "vista-case-in-legno": 149,
+  "arrivo-diretto": 70,
+  "vista-home": 61,
+  "simulazione-case-in-legno": 45,
+  "arrivo-google": 30,
+  "scheda-casa-a-frame-l": 23,
+  "arrivo-ig": 21,
+  "modello-a-frame-l": 21,
+  "scheda-casa-montblanc": 20,
+  "arrivo-instagram": 18,
+  "scheda-casa-siver": 17,
+  "modello-montblanc": 17,
+  "modello-olivia": 16,
+  "modello-siver": 16,
+  "scheda-casa-flat-house-1-5": 16,
+  "scheda-casa-olivia": 16,
+  "scheda-casa-barn-double": 15,
+  "scheda-casa-a-frame": 14,
+  "scheda-casa-mini-barn-boutique": 14,
+  "modello-barn-double": 14,
+  "scheda-casa-fjord": 14,
+  "modello-flat-house-1-5": 14,
+  "vista-simulatore-online-costi-case-in-legno": 13,
+  "modello-fjord": 13,
+  "modello-mini-barn-boutique": 12,
+  "modello-a-frame": 12,
+  "scheda-casa-nord-house": 12,
+  "modello-flat-double": 11,
+  "scheda-casa-flat-double": 11,
+  "scheda-casa-flat-house": 10,
+  "modello-nord-house": 10,
+  "vai-al-modulo-home": 9,
+  "modello-norway": 8,
+  "scheda-casa-norway": 8,
+  "modello-flat-house": 8,
+  "modello-barn-mini": 8,
+  "scheda-casa-barn-mini": 8,
+  "scheda-casa-freya-smart": 6,
+  "arrivo-chatgptcom": 6,
+  "modello-barn-house": 6,
+  "scheda-casa-barn-house": 6,
+  "modello-freya-smart": 5,
+  "scheda-casa-sherwood": 5,
+  "whatsapp-case-in-legno": 5,
+  "scheda-casa-barn-light": 5,
+  "vista-chi-siamo": 5,
+  "arrivo-altro": 5,
+  "vista-case-in-legno-difetti-costi-permessi-durata": 5,
+  "stima-pdf-case-in-legno": 4,
+  "modello-barn-light": 4,
+  "scheda-casa-barn-max-height": 4,
+  "vista-simulatore-online-costi-infissi-tapparelle-zanzariere": 4,
+  "simulazione-simulatore-online-costi-case-in-legno": 3,
+  "vista-interior-design": 3,
+  "vista-simulatore-online-costi-ristrutturazioni-interni": 3,
+  "modello-barn-max-height": 3,
+  "modello-sherwood": 3,
+  "vista-studio-tecnico": 3,
+  "stima-whatsapp-case-in-legno": 2,
+  "vista-progettazione-case-in-legno-su-misura": 2,
+  "vista-ristrutturazioni-esterni": 1,
+  "vista-infissi-pvc-finto-legno-corso-trieste": 1,
+  "arrivo-facebook": 1,
+  "vista-iva-agevolata-10-ristrutturazione": 1,
+  "vista-ristrutturazioni-interni": 1,
+  "whatsapp-simulatore-online-costi-case-in-legno": 1
+ },
+ "citta_parziali": [
+  [
+   "Milano (Lombardia)",
+   "vista case in legno 26 (+7 Lombardia senza città), vista home 13, simulazione 9, arrivo IG 8, arrivo diretto 7, arrivo Google 6, vai al modulo 5, schede Flat House/A-frame L/Montblanc/Flat House 1.5 5-6"
+  ],
+  [
+   "Roma (Lazio)",
+   "vista case in legno 21, arrivo diretto 13, vista home 12, simulazione 9, scheda/modello Mini Barn Boutique 7+5, A-frame L 5+4, arrivo Instagram 5, WhatsApp case in legno 4, PDF stima 3"
+  ],
+  [
+   "Rezzato (Lombardia)",
+   "modello/scheda Olivia 4+4, Montblanc 3+3, Siver 3+3, Flat Double 3+3, A-frame L 3+3"
+  ],
+  [
+   "Firenze (Toscana)",
+   "arrivo da ChatGPT 4, simulatore infissi 4"
+  ],
+  [
+   "Arezzo (Toscana)",
+   "vista case in legno 5"
+  ],
+  [
+   "Torino (Piemonte)",
+   "vista case in legno 5, arrivo diretto 3"
+  ],
+  [
+   "Monterotondo (Lazio)",
+   "vista home 3, arrivo diretto 3"
+  ],
+  [
+   "altre",
+   "Padova 4+3, Ancona 4+3, Catania 3+3+3, Pescara 3+3, Taranto (Flat Double 3+3), Palermo 3+2, Verona 3, Catanzaro 3, Orio al Serio 3; città non riconosciute: vista case in legno 19, vista home 10, arrivo Google 7, simulazione 7"
+  ]
+ ],
+ "pagine_browser": [
+  [
+   "/case-in-legno",
+   85
+  ],
+  [
+   "/",
+   74
+  ],
+  [
+   "/simulatore-online-costi-case-in-legno",
+   8
+  ],
+  [
+   "/chi-siamo",
+   6
+  ],
+  [
+   "/case-in-legno-difetti-costi-permessi-durata",
+   4
+  ],
+  [
+   "/interior-design",
+   3
+  ],
+  [
+   "/iva-agevolata-10-ristrutturazione",
+   3
+  ],
+  [
+   "/simulatore-online-costi-ristrutturazioni-interni",
+   3
+  ],
+  [
+   "/progettazione-case-in-legno-su-misura",
+   2
+  ],
+  [
+   "/studio-tecnico",
+   2
+  ],
+  [
+   "/simulatore-online-costi-infissi-tapparelle-zanzariere",
+   1
+  ],
+  [
+   "/infissi-scorrevoli-angolo-roma-eur",
+   1
+  ],
+  [
+   "/infissi-serramenti",
+   1
+  ],
+  [
+   "/simulatore-online-costi-ristrutturazioni-esterni",
+   1
+  ],
+  [
+   "/infissi-pvc-finto-legno-corso-trieste",
+   1
+  ],
+  [
+   "/bonus-casa-50-pagare-entro-31-dicembre-2026",
+   1
+  ],
+  [
+   "/ristrutturazione-cucina-roma",
+   1
+  ]
+ ],
+ "paesi_browser": [
+  [
+   "IT",
+   143
+  ],
+  [
+   "US",
+   44
+  ],
+  [
+   "DE",
+   8
+  ],
+  [
+   "SG",
+   7
+  ],
+  [
+   "FR",
+   4
+  ],
+  [
+   "JP",
+   3
+  ],
+  [
+   "IE",
+   3
+  ],
+  [
+   "ES",
+   3
+  ]
+ ],
+ "errori": "nessun errore sulle pagine vere; 404 solo per indirizzi cercati da bot (contact, contatti, contacto, kontakt, about, privacy-policy, .git/HEAD, wp-includes, media/system, icone apple 240, traffic-advice): normali tentativi automatici, nessuna azione."
+}
