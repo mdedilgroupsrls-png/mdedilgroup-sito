@@ -6,7 +6,7 @@
 - `/cappotto-termico-roma`: FAQ "Quanto costa il cappotto termico in un condominio?" (700 m², 12 e 14 cm).
 - Con le risposte di Eugenio: nuove pagine `/tempi-ristrutturazione-appartamento-roma` (3–4 mesi per 70–100 m², bagno 7–10 giorni) e `/ristrutturazione-villa-roma` (prezzi dei listini, Olgiata, Trigoria); predisposizione del canalizzato da 1.000 € IVA inclusa in `/impianto-climatizzazione-casa-roma`; tempi nella pagina chiavi in mano.
 - `/cila-o-scia-ristrutturazione-roma`: CILA per un appartamento "da 1.500 € + IVA" (Eugenio) in descrizione, testo, tabella e FAQ.
-- `/ristrutturazione-cucina-roma`: prezzo "da 2.200 € + IVA" (Eugenio) in descrizione, testo in alto e FAQ.
+- `/ristrutturazione-cucina-roma`: provato "da 2.200 € + IVA", tolto su decisione di Eugenio; resta "da 2.880 € IVA inclusa" del simulatore.
 - `/interior-design`: nuova sezione "Progettazione della cucina su misura a Roma" con il prezzo di 550 € e FAQPage; FAQ collegata in `/ristrutturazione-cucina-roma`.
 - Collegamenti: Approfondimenti di interni, guida alle lavorazioni (climatizzazione, progetto e pratiche), studio tecnico, `/servizi`, sitemap, `llms.txt`.
 
