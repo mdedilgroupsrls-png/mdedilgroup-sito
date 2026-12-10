@@ -355,6 +355,7 @@ VOCI = [
         ],
         faq=[('Quanto costa ristrutturare una cucina a Roma?', 'Con i prezzi del nostro simulatore le opere per una cucina completa (prese dedicate, punto acqua, gas, rivestimento e pareti) partono da circa %s IVA inclusa. Mobili, elettrodomestici e piastrelle sono a parte.' % eur(CUC_BASE)),
              ('Conviene il piano a induzione o il gas?', 'Con il piano a induzione non serve la linea del gas, ma una linea elettrica dedicata e una potenza del contatore adeguata. Lo valutiamo insieme durante il sopralluogo.'),
+             ('Quanto costa il progetto della cucina su misura?', 'Con il nostro interior design la progettazione della cucina su misura costa 550 €, con la cucina disegnata insieme agli impianti.'),
              ('Montate anche i mobili della cucina?', 'Prepariamo impianti e pareti secondo il progetto del mobiliere, così il montaggio della cucina su misura avviene senza modifiche dell’ultimo minuto.'),
              ('Si può aprire la cucina sul soggiorno?', 'Sì: un tramezzo si demolisce, un muro portante richiede una cerchiatura calcolata dal nostro ingegnere e una pratica edilizia, che prepariamo noi.')],
         sim=('/simulatore-online-costi-ristrutturazioni-interni', 'CALCOLA IL COSTO DELLA TUA CUCINA'),

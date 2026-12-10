@@ -197,6 +197,7 @@ Regole decise da Eugenio:
 
 - Case in legno, voce "pareti" (16/10/2026): si chiama **"Montaggio delle pareti divisorie e rivestimento interno"**; rivestimento in legno di abete o cartongesso compreso nel prezzo, altri rivestimenti su preventivo. Prezzi invariati.
 - **CILA** (Eugenio, 10/12/2026): per la ristrutturazione di un appartamento parte indicativamente **da 1.500 € + IVA** (Eugenio: "più IVA"; sul sito come prezzo "da", pagina `/cila-o-scia-ristrutturazione-roma`). Il simulatore resta a 40 €/m² per progetto, pratica e direzione lavori.
+- **Interior design, progettazione della cucina su misura** (Eugenio, 10/12/2026): **550 €** (IVA da confermare). Sul sito in `/interior-design#quanto-costa-progettare-una-cucina-su-misura` e nelle FAQ di `/ristrutturazione-cucina-roma`.
 - **Tempi** (Eugenio, 10/12/2026): ristrutturazione completa di un appartamento da 70 a 100 m² da 3 a 4 mesi; bagno da 7 a 10 giorni.
 - Case in legno, **predisposizione climatizzazione** (16/10/2026): **1.950 € per unità** (1 motore + 2 split), uguale per tutti i modelli; il cliente sceglie il numero di unità (2 unità = 3.900 €). Sostituisce i vecchi prezzi per modello (colonna "clima" in `case-in-legno.html`, non più usata).
 - Case in legno, **trasporto** (16/10/2026): nella descrizione c'è scritto che il costo è indicativo e viene verificato e confermato nel preventivo, prima della firma del contratto.
