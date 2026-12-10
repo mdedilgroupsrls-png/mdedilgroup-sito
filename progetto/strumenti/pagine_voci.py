@@ -518,12 +518,12 @@ VOCI = [
     dict(
         file='cila-o-scia-ristrutturazione-roma', madre='ristrutturazioni-interni', nome_madre='Ristrutturazioni interni', briciola='CILA O SCIA',
         title='CILA o SCIA per ristrutturare casa a Roma: quale serve | MD Edil Group',
-        desc='CILA o SCIA per ristrutturare casa a Roma: quando servono, edilizia libera, tempi, sanzioni e costo. Progetto e pratiche con il nostro studio tecnico a %s al m² IVA inclusa.' % eur(I['proget']),
+        desc='CILA o SCIA per ristrutturare casa a Roma: quando servono, tempi e sanzioni. La CILA per un appartamento parte da 1.500 €; progetto e pratiche a %s al m² IVA inclusa.' % eur(I['proget']),
         ey='PRATICHE EDILIZIE · CILA E SCIA',
         h1='CILA o SCIA: quali permessi servono per ristrutturare casa a Roma',
         breve=('Per ristrutturare un appartamento serve quasi sempre la <b style="color: #E2C373">CILA</b>, se i lavori non toccano le strutture (spostare pareti, rifare impianti e bagni, unire o dividere stanze). '
                'Serve la <b style="color: #E2C373">SCIA</b> se si interviene su muri portanti, solai o altre parti strutturali. Pitture e cambio dei pavimenti, senza modificare gli spazi, sono <b>edilizia libera</b>. '
-               'Con il nostro studio tecnico progetto, pratica e direzione lavori costano <b>%s al m², IVA inclusa</b>: %s per 70 m².') % (eur(I['proget']), eur(70 * I['proget'])),
+               'La <b style="color: #E2C373">CILA per ristrutturare un appartamento parte indicativamente da 1.500 €</b>; con il nostro studio tecnico il pacchetto completo di rilievo, progetto, pratica e direzione lavori costa <b>%s al m², IVA inclusa</b>: %s per 70 m².') % (eur(I['proget']), eur(70 * I['proget'])),
         intro='Il permesso giusto dipende da cosa si fa, non da quanto si spende. Il nostro studio tecnico interno, con un’architetta abilitata, fa il rilievo, sceglie la pratica, la presenta al Comune di Roma e segue i lavori fino all’aggiornamento del catasto. Qui sotto le regole in breve, dal Testo unico dell’edilizia (D.P.R. 380/2001).',
         foto=('/img/camera-progetto.webp', 'Progetto di una camera preparato dallo studio tecnico di MD Edil Group per una ristrutturazione a Roma', 'Un progetto del nostro studio tecnico.'),
         sezioni=[
@@ -540,7 +540,8 @@ VOCI = [
             ('fine-lavori-e-catasto', 'Fine lavori e aggiornamento del catasto',
              P('A lavori finiti il tecnico comunica la fine dei lavori al Comune. Se la pianta della casa è cambiata, si aggiorna anche la planimetria catastale: la prepariamo noi, così la casa resta in regola per una vendita, un mutuo o le detrazioni fiscali.')),
             ('costo-cila-scia-roma', 'Quanto costano progetto e pratiche',
-             TAB([('Rilievo, progetto esecutivo e degli impianti, presentazione della pratica (CILA o SCIA)', eur(I['proget']) + ' al m²'),
+             TAB([('CILA per la ristrutturazione di un appartamento (indicativo)', 'da 1.500 €'),
+                  ('Rilievo, progetto esecutivo e degli impianti, presentazione della pratica (CILA o SCIA)', eur(I['proget']) + ' al m²'),
                   ('Esempio: appartamento di 50 m²', eur(50 * I['proget'])),
                   ('Esempio: appartamento di 70 m²', eur(70 * I['proget'])),
                   ('Esempio: appartamento di 100 m²', eur(100 * I['proget']))]) +
@@ -549,7 +550,7 @@ VOCI = [
         ],
         faq=[('Per ristrutturare casa serve la CILA o la SCIA?', 'La CILA se i lavori non toccano le strutture (pareti interne, impianti, bagni); la SCIA se si interviene su muri portanti, solai o altre parti strutturali.'),
              ('Per rifare il bagno serve la CILA?', 'Se il bagno resta dov’è e si sostituiscono pavimenti, rivestimenti, sanitari e impianti senza cambiare la distribuzione, è manutenzione ordinaria. Se si sposta o si crea un bagno, o si spostano pareti, serve la CILA.'),
-             ('Quanto costa una CILA a Roma?', 'Con il nostro studio tecnico progetto, pratica e direzione lavori costano %s al m² IVA inclusa: %s per un appartamento di 70 m². I diritti di segreteria del Comune sono a parte.' % (eur(I['proget']), eur(70 * I['proget']))),
+             ('Quanto costa una CILA a Roma?', 'Per ristrutturare un appartamento la CILA parte indicativamente da 1.500 €. Il pacchetto completo con rilievo, progetto, pratica e direzione lavori costa %s al m² IVA inclusa: %s per un appartamento di 70 m². I diritti di segreteria del Comune sono a parte.' % (eur(I['proget']), eur(70 * I['proget']))),
              ('Quanto tempo ci vuole per la CILA?', 'La CILA si presenta online e i lavori possono iniziare lo stesso giorno; il tempo è quello del rilievo e del progetto. Con la SCIA i lavori partono alla presentazione, ma il Comune ha 30 giorni per i controlli.'),
              ('Cosa succede se ristrutturo senza CILA?', 'La sanzione è di 1.000 €, ridotta a un terzo se la CILA si presenta mentre i lavori sono in corso. Senza pratica si rischia anche di perdere le detrazioni fiscali e di avere problemi alla vendita.')],
         sim=('/simulatore-online-costi-ristrutturazioni-interni', 'CALCOLA IL COSTO DELLA TUA CASA'),
