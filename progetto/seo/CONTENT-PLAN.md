@@ -31,7 +31,7 @@ Contenuti nuovi, da inserire nel piano (ordine proposto):
 |---|---|---|---|---|
 | 1 | **Impianto di climatizzazione in casa a Roma: costi** (pagina della voce, `pagine_voci.py`) | Interni | costo impianto aria condizionata casa, climatizzatore canalizzato appartamento | prezzi già in `js/ristrutturazione.js` |
 | 2 | **Ristrutturazione chiavi in mano: cosa comprende** (già nel piano, sale di priorità) | Interni | cosa comprende una ristrutturazione chiavi in mano, ristrutturazione completa appartamento | `azienda.md` |
-| 3 | **CILA o SCIA: quali permessi servono per ristrutturare casa** | Studio tecnico / Interni | cila o scia ristrutturazione, permessi per ristrutturare casa, pratiche edilizie ristrutturazione | norme verificate su fonti ufficiali; conferma dell'architetta |
+| 3 | **CILA o SCIA: quali permessi servono per ristrutturare casa** | Studio tecnico / Interni | cila o scia ristrutturazione, permessi per ristrutturare casa, pratiche edilizie ristrutturazione | norme verificate su fonti ufficiali; pubblicata senza revisione (Eugenio, 10/12/2026) |
 | 4 | **Quanto dura la ristrutturazione di un appartamento** | Interni | quanto dura una ristrutturazione, tempi ristrutturazione casa | tempi veri dei cantieri di Eugenio |
 | 5 | **Quanto costa una casa in legno di 50 m²** (esempio dentro `/case-in-legno-difetti-costi-permessi-durata`, niente pagina nuova) | Case in legno | quanto costa una casa in legno 50 mq, casa in legno chiavi in mano costo | stime al m² già nella pagina |
 | 6 | **Ristrutturazione di ville a Roma** | Interni | ristrutturazione villa Roma, costo ristrutturazione villa, ristrutturare villa con giardino | foto della villa all'Olgiata e di altre ville |

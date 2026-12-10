@@ -30,6 +30,7 @@ Regole del documento: la posa della ceramica è in due sezioni (02.13 e 08.01) m
 | Muratura | Massetto tradizionale sabbia-cemento | m² | 34,50 |
 | Muratura | (Posa ceramica fino a 60×60: uguale a "Pavimenti", non si conta due volte) | m² | 44,50 |
 | Aria condizionata | Predisposizione e installazione 1 motore + 2 split, fornitura esclusa | a corpo | 1.170,00 |
+| Climatizzatore canalizzato (solo sul sito, Eugenio 10/12/2026) | Predisposizione; controsoffitto e macchina a parte | a corpo | da 1.000,00 |
 | Elettrico | Punto elettrico (luce o presa), frutti tipo BTicino e assistenza muraria | punto | 95,00 |
 | Elettrico | Centralino elettrico fino a 70 m² | cad. | 750,00 |
 | Idrico | Centralina distributiva con raccordo alla caldaia | cad. | 679,00 |
@@ -195,6 +196,7 @@ Regole decise da Eugenio:
 - I colori di tapparelle e zanzariere nelle strisce sono indicativi (ricostruiti dalle tabelle dei cataloghi).
 
 - Case in legno, voce "pareti" (16/10/2026): si chiama **"Montaggio delle pareti divisorie e rivestimento interno"**; rivestimento in legno di abete o cartongesso compreso nel prezzo, altri rivestimenti su preventivo. Prezzi invariati.
+- **Tempi** (Eugenio, 10/12/2026): ristrutturazione completa di un appartamento da 70 a 100 m² da 3 a 4 mesi; bagno da 7 a 10 giorni.
 - Case in legno, **predisposizione climatizzazione** (16/10/2026): **1.950 € per unità** (1 motore + 2 split), uguale per tutti i modelli; il cliente sceglie il numero di unità (2 unità = 3.900 €). Sostituisce i vecchi prezzi per modello (colonna "clima" in `case-in-legno.html`, non più usata).
 - Case in legno, **trasporto** (16/10/2026): nella descrizione c'è scritto che il costo è indicativo e viene verificato e confermato nel preventivo, prima della firma del contratto.
 

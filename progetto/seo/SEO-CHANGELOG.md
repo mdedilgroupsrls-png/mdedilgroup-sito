@@ -4,6 +4,7 @@
 - Nuove pagine: `/ristrutturazione-chiavi-in-mano-cosa-comprende`, `/impianto-climatizzazione-casa-roma`, `/cila-o-scia-ristrutturazione-roma` (Service, BreadcrumbList, FAQPage).
 - `/case-in-legno-difetti-costi-permessi-durata`: nuova voce e FAQ "Quanto costa una casa in legno di 50 m²?".
 - `/cappotto-termico-roma`: FAQ "Quanto costa il cappotto termico in un condominio?" (700 m², 12 e 14 cm).
+- Con le risposte di Eugenio: nuove pagine `/tempi-ristrutturazione-appartamento-roma` (3–4 mesi per 70–100 m², bagno 7–10 giorni) e `/ristrutturazione-villa-roma` (prezzi dei listini, Olgiata, Trigoria); predisposizione del canalizzato da 1.000 € IVA inclusa in `/impianto-climatizzazione-casa-roma`; tempi nella pagina chiavi in mano.
 - Collegamenti: Approfondimenti di interni, guida alle lavorazioni (climatizzazione, progetto e pratiche), studio tecnico, `/servizi`, sitemap, `llms.txt`.
 
 ## 8/12/2026 (2) – Decisioni di Eugenio
