@@ -1,5 +1,11 @@
 # SEO-CHANGELOG
 
+## 10/12/2026 – Risposte alle domande di AnswerThePublic
+- Nuove pagine: `/ristrutturazione-chiavi-in-mano-cosa-comprende`, `/impianto-climatizzazione-casa-roma`, `/cila-o-scia-ristrutturazione-roma` (Service, BreadcrumbList, FAQPage).
+- `/case-in-legno-difetti-costi-permessi-durata`: nuova voce e FAQ "Quanto costa una casa in legno di 50 m²?".
+- `/cappotto-termico-roma`: FAQ "Quanto costa il cappotto termico in un condominio?" (700 m², 12 e 14 cm).
+- Collegamenti: Approfondimenti di interni, guida alle lavorazioni (climatizzazione, progetto e pratiche), studio tecnico, `/servizi`, sitemap, `llms.txt`.
+
 ## 8/12/2026 (2) – Decisioni di Eugenio
 - **Home**: nuovo blocco `#ristrutturazioni-roma` "Ristrutturazioni a Roma: interni, esterni e infissi" dopo "I nostri servizi": risposta diretta, prezzi "da" dei tre listini, link alle tre pagine madri, zone e link a `/servizi`. Niente pagina `/ristrutturazioni-roma` (eviterebbe concorrenza con la Home).
 - **Nuova pagina `/servizi` "Tutti i servizi"**: in menu e footer di tutte le 39 pagine (e quindi nei generatori, che copiano header e footer). Elenca le pagine principali con i loro approfondimenti, simulatori, lavori e detrazioni; sezione zone servite di Roma e provincia (anche zone senza cantiere, Monterotondo, Fonte Nuova). JSON-LD CollectionPage + BreadcrumbList. In sitemap e `llms.txt`.
