@@ -310,11 +310,11 @@ VOCI = [
     dict(
         file='ristrutturazione-cucina-roma', madre='ristrutturazioni-interni', nome_madre='Ristrutturazioni interni', briciola='CUCINA',
         title='Ristrutturazione cucina a Roma: costi di impianti e opere | MD Edil Group',
-        desc='Quanto costa ristrutturare la cucina a Roma: impianti, gas, punto acqua e posa da %s IVA inclusa, con tre esempi calcolati dal nostro simulatore e le cucine che abbiamo fatto.' % eur(CUC_BASE),
+        desc='Quanto costa ristrutturare la cucina a Roma: da 2.200 € + IVA per impianti, gas, punto acqua e posa, con tre esempi calcolati dal nostro simulatore e le cucine che abbiamo fatto.',
         ey='RISTRUTTURAZIONI INTERNI · CUCINA',
         h1='Ristrutturazione della cucina a Roma: impianti, opere e costi',
-        breve=('Con i prezzi del nostro simulatore, le opere per rifare una cucina a Roma partono da <b style="color: #E2C373">%s IVA inclusa</b>: impianto elettrico con prese dedicate, punto acqua con scarico, linea del gas, posa del rivestimento tra base e pensili, rasatura e pittura. '
-               'Mobili, elettrodomestici e piastrelle si scelgono a parte.') % eur(CUC_BASE),
+        breve=('La ristrutturazione della cucina a Roma parte <b style="color: #E2C373">da 2.200 € + IVA</b>: impianto elettrico con prese dedicate, punto acqua con scarico, linea del gas, posa del rivestimento tra base e pensili, rasatura e pittura. '
+               'Mobili, elettrodomestici e piastrelle si scelgono a parte; la progettazione della cucina su misura costa 550 €.'),
         intro='Una cucina su misura dura vent’anni, ma funziona bene solo se sotto ci sono gli impianti giusti: prese dove servono gli elettrodomestici, l’acqua e lo scarico nel punto esatto del lavello, il gas o la linea per il piano a induzione. Per questo la progettiamo insieme all’impianto, prima che arrivi il mobiliere, e consegniamo le pareti pronte per il montaggio.',
         foto=('/img/lavoro-14.webp', 'Cucina a U con colonne a filo e mensole in rovere ristrutturata a Roma Corso Francia', 'Ristrutturazione di una cucina a U a Corso Francia, Roma.'),
         sezioni=[
@@ -353,7 +353,7 @@ VOCI = [
              P('Dentro una ristrutturazione, le opere della cucina rientrano nel bonus ristrutturazioni e possono aprire la strada al bonus mobili: trovi le regole nella <a href="/bonus-mobili-elettrodomestici-2026">guida al bonus mobili 2026</a>.')),
             ('zone-roma-ristrutturazione-cucina', 'Dove lavoriamo a Roma', P(ZONE)),
         ],
-        faq=[('Quanto costa ristrutturare una cucina a Roma?', 'Con i prezzi del nostro simulatore le opere per una cucina completa (prese dedicate, punto acqua, gas, rivestimento e pareti) partono da circa %s IVA inclusa. Mobili, elettrodomestici e piastrelle sono a parte.' % eur(CUC_BASE)),
+        faq=[('Quanto costa ristrutturare una cucina a Roma?', 'La ristrutturazione della cucina parte da 2.200 € + IVA (prese dedicate, punto acqua, gas, rivestimento e pareti). Con i prezzi voce per voce del simulatore, una cucina completa costa circa %s IVA inclusa. Mobili, elettrodomestici e piastrelle sono a parte.' % eur(CUC_BASE)),
              ('Conviene il piano a induzione o il gas?', 'Con il piano a induzione non serve la linea del gas, ma una linea elettrica dedicata e una potenza del contatore adeguata. Lo valutiamo insieme durante il sopralluogo.'),
              ('Quanto costa il progetto della cucina su misura?', 'Con il nostro interior design la progettazione della cucina su misura costa 550 €, con la cucina disegnata insieme agli impianti.'),
              ('Montate anche i mobili della cucina?', 'Prepariamo impianti e pareti secondo il progetto del mobiliere, così il montaggio della cucina su misura avviene senza modifiche dell’ultimo minuto.'),
