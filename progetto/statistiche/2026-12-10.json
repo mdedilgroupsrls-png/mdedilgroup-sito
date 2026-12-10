@@ -1,0 +1,276 @@
+{
+ "data": "2026-12-10",
+ "finestra": "ultime 24 ore fino al 10/12/2026 23:50 (Roma)",
+ "nota": "eventi COMPLETI dai contatori s?e= (filtro sulla funzione stat); città dai contatori s.txt (parziali, primi 100, '?' = non riconosciuta); comprendono anche le visite di Eugenio e di Claude (2 eventi dall'indirizzo di anteprima Netlify esclusi). Arrivi da ChatGPT: 6. Contatti: 4 WhatsApp case in legno + 1 dal simulatore esterni, 3 stime su WhatsApp case in legno + 1 esterni, 4 PDF stima esterni (Milano) + 1 case in legno.",
+ "eventi": {
+  "vista-case-in-legno": 115,
+  "vista-home": 54,
+  "arrivo-diretto": 50,
+  "simulazione-case-in-legno": 26,
+  "arrivo-google": 21,
+  "arrivo-instagram": 21,
+  "modello-a-frame": 16,
+  "scheda-casa-a-frame": 16,
+  "arrivo-ig": 15,
+  "modello-montblanc": 13,
+  "scheda-casa-montblanc": 12,
+  "modello-a-frame-l": 10,
+  "modello-olivia": 10,
+  "scheda-casa-a-frame-l": 9,
+  "modello-mini-barn-boutique": 9,
+  "scheda-casa-olivia": 9,
+  "arrivo-altro": 8,
+  "scheda-casa-mini-barn-boutique": 8,
+  "modello-flat-house-1-5": 8,
+  "vista-simulatore-online-costi-case-in-legno": 8,
+  "modello-freya-smart": 7,
+  "vista-ristrutturazioni-interni": 7,
+  "scheda-casa-flat-house-1-5": 7,
+  "modello-barn-mini": 7,
+  "modello-fjord": 7,
+  "modello-nord-house": 7,
+  "scheda-casa-freya-smart": 6,
+  "arrivo-chatgptcom": 6,
+  "scheda-casa-fjord": 6,
+  "vista-simulatore-online-costi-ristrutturazioni-esterni": 6,
+  "scheda-casa-nord-house": 6,
+  "scheda-casa-barn-mini": 6,
+  "modello-flat-house": 6,
+  "modello-barn-light": 6,
+  "modello-barn-house": 6,
+  "scheda-casa-flat-house": 5,
+  "vista-chi-siamo": 5,
+  "scheda-casa-barn-light": 5,
+  "vista-case-in-legno-prefabbricate-come-sono-fatte": 4,
+  "whatsapp-case-in-legno": 4,
+  "stima-pdf-ristrutturazioni-esterni": 4,
+  "modello-norway": 4,
+  "scheda-casa-barn-house": 4,
+  "simulazione-simulatore-online-costi-case-in-legno": 4,
+  "modello-barn-max-height": 3,
+  "modello-flat-double": 3,
+  "vista-ristrutturazioni-esterni": 3,
+  "simulazione-ristrutturazioni-esterni": 3,
+  "vista-infissi-serramenti": 3,
+  "scheda-casa-norway": 3,
+  "scheda-casa-flat-double": 3,
+  "vista-case-in-legno-difetti-costi-permessi-durata": 3,
+  "vista-privacy": 3,
+  "stima-whatsapp-case-in-legno": 3,
+  "modello-siver": 2,
+  "vista-bonus-casa-50-pagare-entro-31-dicembre-2026": 2,
+  "modello-barn-double": 2,
+  "scheda-casa-barn-double": 2,
+  "modello-sherwood": 2,
+  "vista-simulatore-online-costi-infissi-tapparelle-zanzariere": 2,
+  "scheda-casa-barn-max-height": 2,
+  "vista-interior-design": 2,
+  "vista-simulatore-online-costi-ristrutturazioni-interni": 2,
+  "vista-impermeabilizzazione-terrazzo-roma": 1,
+  "vista-infissi-villa-bifamiliare-trigoria": 1,
+  "vista-preventivo-infissi-pvc-rehau-synego": 1,
+  "vista-rifacimento-impianto-elettrico-roma": 1,
+  "vista-infissi-scorrevoli-vetrata-roma-nord": 1,
+  "vista-infissi-scorrevoli-angolo-roma-eur": 1,
+  "scheda-casa-siver": 1,
+  "scheda-casa-sherwood": 1,
+  "vista-infissi-pvc-finto-legno-corso-trieste": 1,
+  "vista-rifacimento-facciata-roma": 1,
+  "vista-ristrutturazione-bagno-roma": 1,
+  "vista-infissi-pvc-monte-sacro-roma": 1,
+  "vista-rifacimento-terrazzo-roma-vista-san-pietro": 1,
+  "whatsapp-simulatore-online-costi-ristrutturazioni-esterni": 1,
+  "vista-rifacimento-facciata-mosaico-roma-aventino": 1,
+  "vista-infissi-palazzina-superbonus-l-aquila": 1,
+  "vista-studio-tecnico": 1,
+  "stima-pdf-case-in-legno": 1,
+  "vista-ristrutturazione-cucina-roma": 1,
+  "vista-quanto-costa-ristrutturare-bagno-roma": 1,
+  "arrivo-facebook": 1,
+  "vista-progettazione-case-in-legno-su-misura": 1,
+  "vista-cappotto-termico-roma": 1,
+  "vista-controsoffitti-cartongesso-roma": 1,
+  "vista-bonus-mobili-elettrodomestici-2026": 1,
+  "stima-whatsapp-ristrutturazioni-esterni": 1,
+  "vista-iva-agevolata-10-ristrutturazione": 1,
+  "vista-quanto-costa-ristrutturare-casa-roma": 1,
+  "vista-detrazioni-ristrutturazione-infissi-2026": 1,
+  "vista-facciata-ventilata-gres-porcellanato-roma-eur": 1,
+  "vista-finiture-di-pregio-roma": 1
+ },
+ "citta_parziali": [
+  [
+   "Milano (Lombardia)",
+   "vista case in legno 14 (+3 Lombardia senza città), arrivo diretto 7, simulatore esterni 4 viste, 4 PDF stima esterni, 2 simulazioni esterni, arrivo IG 3, arrivo Google 3, home 3"
+  ],
+  [
+   "Roma (Lazio)",
+   "vista case in legno 12, home 5, arrivo diretto 4, arrivo IG 3, simulazione case in legno 2"
+  ],
+  [
+   "Monterotondo (Lazio)",
+   "home 7, arrivo diretto 3, arrivo Google 2, case in legno 2 (in parte visite di Eugenio)"
+  ],
+  [
+   "Bologna (Emilia-Romagna)",
+   "case in legno 5, home 5, Freya Smart 2, simulazione 2"
+  ],
+  [
+   "Montecchio Maggiore (Veneto)",
+   "A-frame 3, case in legno 3, arrivo diretto 3, simulazione 2"
+  ],
+  [
+   "Colliano (Campania)",
+   "case in legno 3, Flat House/Flat Double/Olivia/Fjord 2 ciascuno"
+  ],
+  [
+   "Catanzaro (Calabria)",
+   "case in legno 4, A-frame L 2, simulazione 2"
+  ],
+  [
+   "Brienza (Basilicata)",
+   "Nord House 3"
+  ],
+  [
+   "Napoli (Campania)",
+   "home 3, arrivo IG 3, case in legno 2"
+  ],
+  [
+   "Bari, Trani (Puglia)",
+   "case in legno 3+2"
+  ],
+  [
+   "Sinnai (Sardegna)",
+   "Montblanc 2, case in legno 2"
+  ],
+  [
+   "Grottaferrata (Lazio)",
+   "Fjord 2"
+  ],
+  [
+   "Forlì (Emilia-Romagna)",
+   "Barn Mini 2, Barn Light 2"
+  ],
+  [
+   "Zurigo (Svizzera)",
+   "Flat House 1.5 2, simulatore case in legno 2"
+  ],
+  [
+   "Reykjavik (Islanda)",
+   "case in legno 3"
+  ],
+  [
+   "altre",
+   "Firenze, Torino, Monza, Oppeano, Auronzo di Cadore, Rimini, Dallas"
+  ]
+ ],
+ "pagine_browser": [
+  [
+   "/",
+   84
+  ],
+  [
+   "/case-in-legno",
+   62
+  ],
+  [
+   "/simulatore-online-costi-case-in-legno",
+   10
+  ],
+  [
+   "/ristrutturazioni-esterni",
+   7
+  ],
+  [
+   "/ristrutturazioni-interni",
+   7
+  ],
+  [
+   "/chi-siamo",
+   7
+  ],
+  [
+   "/ristrutturazione-cucina-roma",
+   4
+  ],
+  [
+   "/bonus-mobili-elettrodomestici-2026",
+   4
+  ],
+  [
+   "/infissi-serramenti",
+   4
+  ],
+  [
+   "/interior-design",
+   3
+  ],
+  [
+   "/simulatore-online-costi-ristrutturazioni-interni",
+   3
+  ],
+  [
+   "/case-in-legno-prefabbricate-come-sono-fatte",
+   3
+  ],
+  [
+   "/privacy",
+   3
+  ],
+  [
+   "/bonus-casa-50-pagare-entro-31-dicembre-2026",
+   3
+  ],
+  [
+   "/simulatore-online-costi-ristrutturazioni-esterni",
+   3
+  ],
+  [
+   "/iva-agevolata-10-ristrutturazione",
+   3
+  ]
+ ],
+ "paesi_browser": [
+  [
+   "IT",
+   104
+  ],
+  [
+   "US",
+   71
+  ],
+  [
+   "SG",
+   12
+  ],
+  [
+   "DE",
+   11
+  ],
+  [
+   "CH",
+   8
+  ],
+  [
+   "HK",
+   8
+  ],
+  [
+   "BR",
+   7
+  ],
+  [
+   "IE",
+   4
+  ],
+  [
+   "CN",
+   3
+  ],
+  [
+   "JP",
+   3
+  ]
+ ],
+ "errori": "nessun errore sulle pagine vere; 404 solo per indirizzi cercati da bot (contact, wp-includes json2.js, .well-known/traffic-advice, .well-known/llms.txt): normali tentativi automatici, nessuna azione."
+}
