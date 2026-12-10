@@ -53,7 +53,7 @@ Ogni lunedì: i contenuti "pronti" della lista (con il video online) si programm
 | mar 19/1 | legno | villaggio A-Frame L con piscina |
 | gio 21/1 | — | **LIBERO** |
 | sab 23/1 | legno | dal terreno alla struttura finita |
-| mar 26/1 | — | **LIBERO** |
+| mar 26/1 | detrazioni | **reel articolo bonifico parlante** (#17, pronto 10/12 su Drive, da programmare; testo in `2027-01-articolo-bonifico-parlante.md`) |
 | gio 28/1 | legno | come si costruisce un'A-frame |
 | sab 30/1 | — | **LIBERO** |
 | mar 2/2 | legno | terreno di un ettaro, cosa può diventare |
@@ -68,7 +68,7 @@ Ogni lunedì: i contenuti "pronti" della lista (con il video online) si programm
 | mar 23/2 | — | **LIBERO** |
 | gio 25/2 | legno | Vivresti in una casa così? A-Frame L |
 
-**Contenuti pronti non programmati: 1 / 26** (10/12/2026: #16 reel impianti Casal Bertone per mar 12/1; #13 e #14 programmati il 7/12; giorni LIBERI rimasti: 8 – sab 16/1, gio 21/1, mar 26/1, sab 30/1, gio 4/2, mar 9/2, sab 13/2, mar 23/2)
+**Contenuti pronti non programmati: 2 / 26** (10/12/2026: #16 reel impianti Casal Bertone per mar 12/1, #17 reel articolo bonifico parlante per mar 26/1; giorni LIBERI rimasti: 7 – sab 16/1, gio 21/1, sab 30/1, gio 4/2, mar 9/2, sab 13/2, mar 23/2)
 
 | # | Reel | File | Stato |
 |---|---|---|---|
@@ -86,6 +86,7 @@ Ogni lunedì: i contenuti "pronti" della lista (con il video online) si programm
 | 13 | Reel cappotto termico: facciata ventilata Laurentina e rasante EUR (esterni; righe che salgono dal basso, card prezzo, afro house) | video/cappotto-termico-roma-reel.mp4 · Drive https://drive.google.com/file/d/157U91kKdAfB3KmQVlZePp1wWlJVfoo1_/view | **programmato giovedì 7/1/2027 ore 11:37** (Metricool 457330930 + scheda Google 457330954; testo in `2027-01-reel-cappotto-termico.md`) |
 | 14 | Reel articolo facciata ventilata EUR (esterni; eleganti con linea oro, cinematica) | video/facciata-ventilata-roma-eur-reel.mp4 · Drive https://drive.google.com/file/d/1Fvr1yfUWNzFCAHPHZKjAYoQRa7xe87vg/view | **programmato giovedì 18/2/2027 ore 11:22** (Metricool 457330995 + scheda Google 11:25, 457331031) (testo in `2027-02-articolo-facciata-ventilata-eur.md`) |
 | 16 | Reel impianti progettati prima, Casal Bertone (interni; modello impiantistica: piante, impianti 3D, cantiere vero) | Drive https://drive.google.com/file/d/1yb_kPocr0HoD4RrhpahGOsgF0nShgZIG/view | **pronto – da programmare mar 12/1/2027** (testo in `2027-01-reel-impianti-casal-bertone.md`) |
+| 17 | Reel articolo bonifico parlante (detrazioni; box oro testo nero, card, base lenta 96 bpm) | video/bonifico-parlante-ristrutturazione-reel.mp4 · Drive https://drive.google.com/file/d/18WDP_KY9dmEjq6yzfqkVR9p6pyVr6vRu/view | **pronto – da programmare mar 26/1/2027** (testo in `2027-01-articolo-bonifico-parlante.md`) |
 | 5 | Reel infissi Schüco montati da noi, Piazza Fiume (video IMG_2822, 22,4–31,3 s) | video/reel-infissi-schuco-piazza-fiume.mp4 | **sospeso: infissi non vanno sui social** (Eugenio, 21/10/2026) |
 
 Calendario Metricool al 20/10/2026: reel già programmati il 21/10, 24/10, 27/10, 3/11, 10/11, 17/11. **Restano lì e non contano** (Eugenio, 20/10/2026): il reel della settimana si mette in un altro giorno libero della stessa settimana (martedì–sabato). Primo: settimana 26–31/10, non il 27.
