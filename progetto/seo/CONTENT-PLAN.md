@@ -22,3 +22,20 @@ Le pagine vanno **online subito** con la pubblicazione successiva; la scheda del
 Riserve, solo con materiale di Eugenio: ristrutturazione **locali commerciali e uffici**, **tetti e coperture**, **restauro parquet** (solo se lo fa davvero), nuovi cantieri con quartiere (Parioli, Talenti, Balduina, Cassia, Infernetto, Fonte Nuova: solo se c'è un lavoro vero).
 
 Ogni pagina nuova: title con parola chiave + Roma, description ≤ 160 caratteri, H1 unico, risposta diretta in alto, tabella prezzi, esempio calcolato, FAQ (FAQPage), link alla pagina madre e al simulatore, BreadcrumbList, foto webp con alt descrittivo, voce in `pagine.md`, `seo.md`, `llms.txt`, sitemap (`sitemap.py`), `link_titoli.py`.
+
+## Aggiornamento 10/12/2026 – ricerche da AnswerThePublic (schermate di Eugenio)
+AnswerThePublic (versione gratuita) mostra le domande che le persone fanno, senza i volumi. Le ricerche che coprono pagine esistenti sono state aggiunte alle parole chiave secondarie di quelle pagine in `KEYWORD-MAP.csv` (Home, guida costi, bagno, facciata, cappotto, studio tecnico, interior design, finiture di pregio, case in legno).
+
+Contenuti nuovi, da inserire nel piano (ordine proposto):
+| Priorità | Contenuto | Pagina madre | Ricerche | Cosa serve |
+|---|---|---|---|---|
+| 1 | **Impianto di climatizzazione in casa a Roma: costi** (pagina della voce, `pagine_voci.py`) | Interni | costo impianto aria condizionata casa, climatizzatore canalizzato appartamento | prezzi già in `js/ristrutturazione.js` |
+| 2 | **Ristrutturazione chiavi in mano: cosa comprende** (già nel piano, sale di priorità) | Interni | cosa comprende una ristrutturazione chiavi in mano, ristrutturazione completa appartamento | `azienda.md` |
+| 3 | **CILA o SCIA: quali permessi servono per ristrutturare casa** | Studio tecnico / Interni | cila o scia ristrutturazione, permessi per ristrutturare casa, pratiche edilizie ristrutturazione | norme verificate su fonti ufficiali; conferma dell'architetta |
+| 4 | **Quanto dura la ristrutturazione di un appartamento** | Interni | quanto dura una ristrutturazione, tempi ristrutturazione casa | tempi veri dei cantieri di Eugenio |
+| 5 | **Quanto costa una casa in legno di 50 m²** (esempio dentro `/case-in-legno-difetti-costi-permessi-durata`, niente pagina nuova) | Case in legno | quanto costa una casa in legno 50 mq, casa in legno chiavi in mano costo | stime al m² già nella pagina |
+| 6 | **Ristrutturazione di ville a Roma** | Interni | ristrutturazione villa Roma, costo ristrutturazione villa, ristrutturare villa con giardino | foto della villa all'Olgiata e di altre ville |
+| 7 | **Casa in legno o in muratura: pro e contro** | Case in legno | casa in legno o muratura, vantaggi case in legno | catalogo tecnico già sul sito |
+| 8 | **Cappotto termico in condominio: costi** (sezione in `/cappotto-termico-roma`; detrazioni solo con fonti ufficiali) | Esterni | costo cappotto termico condominio, detrazioni cappotto termico | prezzi in `js/esterni.js` |
+| – | Infissi PVC o alluminio (già nel piano) | Infissi | infissi pvc o alluminio, vantaggi infissi pvc, infissi pvc rehau | schede Rehau |
+| – | Locali commerciali, negozi, uffici (già nel piano, serve materiale) | Interni | ristrutturazione negozio Roma, ristrutturazione ufficio Roma | foto e lavori veri |
