@@ -1,6 +1,6 @@
 # Reel – Articolo "Facciata ventilata in gres porcellanato all'EUR, a Roma"
 
-Stato: **da programmare – giovedì 18/2/2027** (10:30–12:00): l'articolo esce in Home martedì 16/2, ma quel giorno è già preso da una casa in legno → primo giovedì/sabato libero
+Stato: **programmato giovedì 18/2/2027 ore 11:22** (Metricool 457330995) + post scheda Google ore 11:25 (457331031): l'articolo esce in Home martedì 16/2, ma quel giorno è già preso da una casa in legno → primo giovedì/sabato libero
 Video: https://drive.google.com/file/d/1Fvr1yfUWNzFCAHPHZKjAYoQRa7xe87vg/view?usp=drivesdk (Drive, "chiunque abbia il link", cartella Esterni e facciate); sul sito https://mdedilgroup.it/video/facciata-ventilata-roma-eur-reel.mp4 dalla pubblicazione del 7/12
 Reti: Instagram TRIAL_REEL, Facebook reel, TikTok, YouTube short, Threads, LinkedIn. Mai Google Business (sulla scheda Google: post con foto, vedi sotto).
 Posizione: 📍 Roma, Lazio, Italia

@@ -6,6 +6,7 @@
 <meta name="business-profile-verification" content="rEsLyHjkhvPQwjNN6Hb7u-v4qs-A1ejheqY4ODpZ-mo">
 <title>Impresa edile a Roma: ristrutturazioni chiavi in mano | MD Edil Group</title>
 <meta name="description" content="Impresa edile a Roma e nel Lazio: ristrutturazione di appartamenti e ville chiavi in mano, facciate, infissi in PVC e case in legno in tutta Italia. Sopralluogo e preventivo.">
+<meta name="msvalidate.01" content="25FFB046188CBCC3353FE63B822FA748">
 <link rel="canonical" href="https://mdedilgroup.it/">
 <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="512x512" href="/favicon-512.png">
 <meta property="og:type" content="website">
@@ -604,7 +605,7 @@ footer{border-top:1px solid var(--line);padding-block:50px 110px;background:var(
     <p class="hint" style="margin-top:6px">Scorri col dito o con le frecce ←</p>
     </div>
     <p class="note" id="reelNota" style="margin-top:18px;font-size:12.5px;color:var(--mute)">Reel e numeri presi dal nostro profilo Instagram. Tocca un reel per guardarlo.</p>
-    <div class="cta" style="justify-content:flex-start;animation:none;margin-top:24px"><a class="btn" href="https://www.instagram.com/md_edil_group/">Seguici su Instagram</a><p class="igf"><b id="igFollower">54.292</b> persone ci seguono su Instagram</p></div>
+    <div class="cta" style="justify-content:flex-start;animation:none;margin-top:24px"><a class="btn" href="https://www.instagram.com/md_edil_group/">Seguici su Instagram</a><p class="igf"><b id="igFollower">54.779</b> persone ci seguono su Instagram</p></div>
   </div>
 </section>
 
@@ -837,7 +838,10 @@ function reelDaInstagram(){
     return [tit,resto];
   };
   const ctl=new AbortController();setTimeout(()=>ctl.abort(),6000);
-  return fetch(REEL_FEED,{signal:ctl.signal,credentials:'omit'}).then(r=>r.ok?r.json():Promise.reject()).then(d=>{
+  // Behold conta ogni lettura del feed (piano gratuito: 1.200 al mese): stessa visita = una sola lettura per 30 minuti
+  let mem=null;try{mem=JSON.parse(sessionStorage.getItem('mdReelFeed')||'null')}catch(e){}
+  const dati=mem&&Date.now()-mem.t<18e5?Promise.resolve(mem.d):fetch(REEL_FEED,{signal:ctl.signal,credentials:'omit'}).then(r=>r.ok?r.json():Promise.reject()).then(d=>{try{sessionStorage.setItem('mdReelFeed',JSON.stringify({t:Date.now(),d:d}))}catch(e){}return d});
+  return dati.then(d=>{
     // solo i reel che piacciono: almeno 50 mi piace oppure 5.000 visualizzazioni (se Behold le fornisce); se nessuno
     // supera il limite restano i reel scritti nella pagina
     const vis=p=>+(p.viewCount||p.videoViewCount||p.playCount||p.plays||p.views||0);
@@ -857,8 +861,15 @@ function reelDaInstagram(){
     const nota=document.getElementById('reelNota');if(nota)nota.textContent='Reel e numeri presi in diretta dal nostro profilo Instagram. Tocca un reel per guardarlo.';
   }).catch(()=>{});
 }
+// reel: il feed Behold si legge solo quando chi visita arriva vicino alla sezione dei reel (meno visualizzazioni consumate)
+function quandoVicinoAiReel(fn){
+  const sez=document.getElementById('reel');
+  if(!sez||!('IntersectionObserver' in window))return fn();
+  const io=new IntersectionObserver(e=>{if(e.some(x=>x.isIntersecting)){io.disconnect();fn()}},{rootMargin:'900px 0px'});
+  io.observe(sez);
+}
 // reel: i numeri contano da 1 fino al valore vero quando il reel è visibile sullo schermo
-reelDaInstagram().then(function(){
+quandoVicinoAiReel(()=>reelDaInstagram().then(function(){
   const fmt=n=>n.toLocaleString('it-IT');
   const reels=[...document.querySelectorAll('.reel')],box=document.getElementById('reels');
   reels.forEach(r=>r.querySelectorAll('.cnt').forEach(c=>{c.textContent=+c.dataset.n>0?'1':'0'}));
@@ -878,7 +889,7 @@ reelDaInstagram().then(function(){
     });
   }
   addEventListener('scroll',check,{passive:true});box.addEventListener('scroll',check,{passive:true});addEventListener('resize',check);check();
-});
+}));
 // reel: sul telefono si scorrono col dito; al computer si possono trascinare col mouse
 (function(){
   const r=document.getElementById('reels');let down=false,moved=false,sx=0,sl=0;
