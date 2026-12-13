@@ -93,7 +93,7 @@ C_COND_LR = esempio(700, capLRf)
 
 ZONE = ('Lavoriamo in tutte le zone di Roma e in provincia: a Roma Nord (Parioli, Salario, Trieste, Nomentana, Monte Sacro, Talenti, Vigna Clara, Cassia, Balduina), '
         'nel Centro e a Prati, a Roma Est (Tiburtino, Prenestino, Tuscolano, Appio Latino), a Roma Sud e Ovest (EUR, Ostiense, Monteverde, Aurelio) e sul litorale (Ostia, Infernetto, Casal Palocco). '
-        'Il sopralluogo è gratuito, la sede operativa è a Monterotondo.')
+        'Il sopralluogo è gratuito, le nostre sedi sono a Roma in Via Po e a Monterotondo.')
 
 VOCI = [
     dict(

@@ -30,8 +30,8 @@
 
 ## Sedi
 Decisione di Eugenio del 16/10/2026 (sera), per non confondere i clienti:
-- **Sede legale:** Via Po 22, 00198 Roma (anche indirizzo del profilo Google Business)
-- **Sede operativa:** Via Monti Lepini 9, 00015 Monterotondo (RM)
+- **Sedi:** Via Po 22, 00198 Roma (anche indirizzo del profilo Google Business e della scheda Apple) e Via Monti Lepini 9, 00015 Monterotondo (RM)
+- **Sul sito non si scrive mai quale sede è legale e quale operativa** (Eugenio, 13/12/2026): solo "Sede" / "Sedi" con i due indirizzi (footer: "Sedi: Via Po 22, 00198 Roma · Via Monti Lepini 9, 00015 Monterotondo (RM)").
 - **Assicurazione:** responsabilità civile verso terzi, sempre attiva (Eugenio, 26/10/2026). In Chi siamo: "Assicurazione di responsabilità civile verso terzi, sempre attiva".
 
 Scritte così nel fondo di tutte le pagine, nei contatti della Home e nell'informativa privacy.
