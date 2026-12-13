@@ -1,0 +1,232 @@
+{
+ "data": "2026-12-13",
+ "finestra": "ultime 24 ore fino al 13/12/2026 23:50 (Roma)",
+ "nota": "eventi dai contatori s?e= (filtro sulla funzione stat; primi 100, la coda con 1 evento può essere incompleta); città dai contatori s.txt (parziali, primi 40); comprendono anche le visite di Eugenio e di Claude (2 eventi dall'indirizzo di anteprima Netlify esclusi). Giornata record per le case in legno: 258 viste e 86 simulazioni. Arrivi da ChatGPT: 18 (8 dalla Lombardia). Contatti: 5 WhatsApp case in legno + 3 dal simulatore case in legno + 1 dalla Home, 1 stima su WhatsApp e 1 PDF stima case in legno, 21 clic 'vai al modulo' in Home, 0 moduli inviati. Molte visite Home/case in legno da Bologna (probabilmente una o due persone molto interessate). Pubblicazioni straordinarie del 13/12: codice ChatGPT e sedi senza 'legale/operativa'.",
+ "eventi": {
+  "vista-case-in-legno": 258,
+  "vista-home": 160,
+  "arrivo-diretto": 95,
+  "simulazione-case-in-legno": 86,
+  "arrivo-google": 70,
+  "arrivo-ig": 44,
+  "modello-montblanc": 35,
+  "scheda-casa-montblanc": 34,
+  "modello-fjord": 34,
+  "scheda-casa-fjord": 34,
+  "modello-a-frame-l": 34,
+  "scheda-casa-a-frame-l": 30,
+  "modello-flat-house-1-5": 28,
+  "scheda-casa-nord-house": 28,
+  "scheda-casa-flat-house-1-5": 27,
+  "modello-nord-house": 27,
+  "modello-barn-double": 26,
+  "scheda-casa-barn-double": 25,
+  "scheda-casa-flat-double": 24,
+  "scheda-casa-a-frame": 23,
+  "modello-olivia": 23,
+  "arrivo-instagram": 23,
+  "modello-flat-double": 23,
+  "modello-a-frame": 22,
+  "scheda-casa-siver": 21,
+  "scheda-casa-olivia": 21,
+  "modello-flat-house": 21,
+  "vai-al-modulo-home": 21,
+  "scheda-casa-flat-house": 20,
+  "scheda-casa-sherwood": 20,
+  "modello-sherwood": 20,
+  "modello-siver": 20,
+  "arrivo-chatgptcom": 18,
+  "modello-norway": 17,
+  "scheda-casa-norway": 17,
+  "modello-mini-barn-boutique": 16,
+  "scheda-casa-mini-barn-boutique": 15,
+  "vista-case-in-legno-difetti-costi-permessi-durata": 12,
+  "vista-simulatore-online-costi-case-in-legno": 11,
+  "scheda-casa-barn-mini": 10,
+  "modello-barn-mini": 9,
+  "modello-freya-smart": 8,
+  "scheda-casa-barn-house": 8,
+  "modello-barn-house": 8,
+  "scheda-casa-freya-smart": 7,
+  "vista-chi-siamo": 7,
+  "scheda-casa-barn-light": 7,
+  "modello-barn-light": 6,
+  "whatsapp-case-in-legno": 5,
+  "modello-barn-max-height": 5,
+  "vista-studio-tecnico": 4,
+  "scheda-casa-barn-max-height": 4,
+  "vista-ristrutturazioni-esterni": 4,
+  "vista-progettazione-case-in-legno-su-misura": 4,
+  "simulazione-simulatore-online-costi-case-in-legno": 4,
+  "arrivo-altro": 4,
+  "vista-ristrutturazioni-interni": 3,
+  "arrivo-facebook": 3,
+  "vista-ristrutturazione-bagno-roma": 3,
+  "whatsapp-simulatore-online-costi-case-in-legno": 3,
+  "vista-simulatore-online-costi-ristrutturazioni-interni": 3,
+  "vista-servizi": 2,
+  "vista-simulatore-online-costi-infissi-tapparelle-zanzariere": 2,
+  "simulazione-ristrutturazioni-interni": 2,
+  "vista-bonus-mobili-elettrodomestici-2026": 2,
+  "vista-infissi-serramenti": 2,
+  "vista-interior-design": 2,
+  "vista-case-in-legno-prefabbricate-come-sono-fatte": 2,
+  "vista-quanto-costa-ristrutturare-casa-roma": 2,
+  "vista-rifacimento-impianto-elettrico-roma": 1,
+  "vista-cappotto-termico-roma": 1,
+  "stima-pdf-case-in-legno": 1,
+  "vista-infissi-pvc-monte-sacro-roma": 1,
+  "vista-infissi-palazzina-superbonus-l-aquila": 1,
+  "vista-rifacimento-facciata-mosaico-roma-aventino": 1,
+  "stima-whatsapp-case-in-legno": 1,
+  "vista-contatti": 1,
+  "vista-impermeabilizzazione-terrazzo-roma": 1,
+  "vista-bonus-casa-50-pagare-entro-31-dicembre-2026": 1,
+  "simulazione-simulatore-online-costi-infissi-tapparelle-zanzariere": 1,
+  "vista-impianto-climatizzazione-casa-roma": 1,
+  "arrivo-bing": 1,
+  "vista-ristrutturazione-cucina-roma": 1,
+  "vista-iva-agevolata-10-ristrutturazione": 1,
+  "vista-rifacimento-facciata-roma": 1,
+  "vista-controsoffitti-cartongesso-roma": 1,
+  "vista-finiture-di-pregio-roma": 1,
+  "vista-simulatore-online-costi-ristrutturazioni-esterni": 1,
+  "vista-rifacimento-terrazzo-roma-vista-san-pietro": 1,
+  "whatsapp-home": 1,
+  "vista-infissi-pvc-finto-legno-corso-trieste": 1,
+  "vista-contact-us": 1,
+  "vista-infissi-scorrevoli-angolo-roma-eur": 1,
+  "vista-infissi-scorrevoli-vetrata-roma-nord": 1,
+  "vista-cila-o-scia-ristrutturazione-roma": 1,
+  "vista-privacy": 1,
+  "vista-ristrutturazione-chiavi-in-mano-cosa-comprende": 1,
+  "vista-tempi-ristrutturazione-appartamento-roma": 1
+ },
+ "citta_parziali": [
+  [
+   "Milano e Lombardia",
+   "case in legno 26 (+22 Lombardia senza città), 18 simulazioni case in legno, arrivo diretto 11 (+8), home 8 (+7), 8 arrivi da ChatGPT, Monza (A-Frame L), arrivo IG 5"
+  ],
+  [
+   "Bologna (Emilia-Romagna)",
+   "case in legno 21, home 19, arrivo diretto 12, A-Frame L, Barn Double, Nord House"
+  ],
+  [
+   "Roma (Lazio)",
+   "case in legno 13, home 9, arrivo diretto 8, arrivo Google 5"
+  ],
+  [
+   "Padova (Veneto)",
+   "case in legno 11"
+  ],
+  [
+   "Sicilia",
+   "case in legno 7, home 6, arrivo Google 5"
+  ],
+  [
+   "altre",
+   "Firenze 6, Torino 5, Fabriano (Marche) Barn Double 5; estero: Egitto 5"
+  ]
+ ],
+ "pagine_browser": [
+  [
+   "/case-in-legno",
+   150
+  ],
+  [
+   "/",
+   132
+  ],
+  [
+   "/simulatore-online-costi-case-in-legno",
+   10
+  ],
+  [
+   "/chi-siamo",
+   10
+  ],
+  [
+   "/ristrutturazioni-esterni",
+   5
+  ],
+  [
+   "/case-in-legno-difetti-costi-permessi-durata",
+   5
+  ],
+  [
+   "/studio-tecnico",
+   4
+  ],
+  [
+   "/privacy",
+   4
+  ],
+  [
+   "/interior-design",
+   4
+  ],
+  [
+   "/quanto-costa-ristrutturare-casa-roma",
+   4
+  ],
+  [
+   "/simulatore-online-costi-ristrutturazioni-interni",
+   4
+  ],
+  [
+   "/ristrutturazioni-interni",
+   4
+  ],
+  [
+   "/simulatore-online-costi-infissi-tapparelle-zanzariere",
+   3
+  ],
+  [
+   "/preventivo-infissi-pvc-rehau-synego",
+   3
+  ]
+ ],
+ "paesi_browser": [
+  [
+   "IT",
+   221
+  ],
+  [
+   "US",
+   66
+  ],
+  [
+   "IN",
+   50
+  ],
+  [
+   "CZ",
+   29
+  ],
+  [
+   "PL",
+   14
+  ],
+  [
+   "NL",
+   10
+  ],
+  [
+   "IE",
+   8
+  ],
+  [
+   "CH",
+   8
+  ],
+  [
+   "DE",
+   8
+  ],
+  [
+   "FR",
+   5
+  ]
+ ],
+ "errori": "nessun errore sulle pagine vere; 404 solo per indirizzi cercati da bot (.well-known/traffic-advice e simili)."
+}
