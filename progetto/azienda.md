@@ -4,6 +4,7 @@
 - **Esperienza (Eugenio, 23/10/2026):** "più di 10 anni" di lavoro; **non scrivere l'anno di nascita dell'impresa**. **Certificazioni:** nessuna (niente ISO 9001 né SOA): non scriverle mai. Eugenio vuole sapere in futuro cosa serve per la ISO 9001.
 - **Ragione sociale:** MD EDIL GROUP S.R.L.S.
 - **P.IVA:** 17112431006
+- **Registro Imprese** (visura del 25/11/2026, letta il 13/12/2026): codice fiscale e n. iscrizione 17112431006, REA RM-1696572, **sede legale registrata: Via Monti Lepini 9, 00015 Monterotondo (RM)**. Per verifiche ufficiali (Persona/ChatGPT, Apple, ecc.) usare questo indirizzo come sede legale. Sul sito resta solo "Sedi" senza dire quale è legale. La visura non va mai salvata nel repository (pubblico).
 - **Codice univoco (fatturazione elettronica SDI):** M5UXCR1 (dato da Eugenio il 16/10/2026)
 - **Dati per la fatturazione** (come li ha scritti Eugenio il 16/10/2026, prima di indicare Via Po 22 come sede legale): MD Edil Group S.R.L.S., Via Monti Lepini 9, 00015 Monterotondo (RM), P.IVA 17112431006, cod. univoco M5UXCR1, mdedilgroupsrls@gmail.com, 328 214 5266
 - **Titolare / referente:** Eugenio
