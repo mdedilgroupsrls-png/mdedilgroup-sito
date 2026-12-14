@@ -1,5 +1,8 @@
 # SEO-CHANGELOG
 
+## 14/12/2026 – Dati strutturati Video
+- `/facciata-ventilata-gres-porcellanato-roma-eur`: `uploadDate` da "2026-12-07" a "2026-12-07T08:00:00+01:00" (segnalazione di Search Console: valore datetime non valido, manca il fuso orario).
+
 ## 10/12/2026 – Risposte alle domande di AnswerThePublic
 - Nuove pagine: `/ristrutturazione-chiavi-in-mano-cosa-comprende`, `/impianto-climatizzazione-casa-roma`, `/cila-o-scia-ristrutturazione-roma` (Service, BreadcrumbList, FAQPage).
 - `/case-in-legno-difetti-costi-permessi-durata`: nuova voce e FAQ "Quanto costa una casa in legno di 50 m²?".
