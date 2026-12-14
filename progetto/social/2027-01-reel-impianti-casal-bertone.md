@@ -1,6 +1,6 @@
 # Reel – Impianti progettati prima: ristrutturazione a Casal Bertone, Roma
 
-Stato: **pronto – da programmare martedì 12/1/2027** (10:30–12:00), primo giorno LIBERO dopo il reel case in legno di sabato 9/1
+Stato: **programmato sabato 27/2/2027 ore 10:46** (14/12/2026, Metricool 467231362: Facebook reel, Instagram TRIAL_REEL, TikTok, YouTube short, Threads, LinkedIn). Primo martedì/giovedì/sabato con un contenuto non di interni prima e dopo e senza reel nei giorni vicini (12/1 era tra legno e interni del 14/1)
 Video: https://drive.google.com/file/d/1yb_kPocr0HoD4RrhpahGOsgF0nShgZIG/view?usp=drivesdk (Drive, "chiunque abbia il link", cartella Interni; versione social 720p, 7,2 MB, 52,6 s). Originale 1080p nello spazio di lavoro di Claude (non sul sito).
 Reti: Instagram TRIAL_REEL, Facebook reel, TikTok, YouTube short, Threads, LinkedIn. Mai Google Business.
 Posizione: 📍 Roma, Lazio, Italia

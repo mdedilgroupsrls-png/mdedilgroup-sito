@@ -47,13 +47,13 @@ Ogni lunedì: i contenuti "pronti" della lista (con il video online) si programm
 | mar 5/1 | legno | A-Frame L casa vacanze |
 | gio 7/1 | esterni | **reel cappotto termico** (#13, programmato 7/12: ore 11:37, Metricool 457330930 + scheda Google 11:40, 457330954) |
 | sab 9/1 | legno | villaggio intero da vivere |
-| mar 12/1 | interni | **reel impianti Casal Bertone** (#16, pronto 10/12 su Drive, da programmare; testo in `2027-01-reel-impianti-casal-bertone.md`) |
+| mar 12/1 | — | LIBERO (il reel #16 è andato al 27/2: qui sarebbe stato attaccato agli interni del 14/1) |
 | gio 14/1 | legno | cosa c'è dentro una casa in legno |
 | sab 16/1 | — | **LIBERO** |
 | mar 19/1 | legno | villaggio A-Frame L con piscina |
 | gio 21/1 | — | **LIBERO** |
 | sab 23/1 | legno | dal terreno alla struttura finita |
-| mar 26/1 | detrazioni | **reel articolo bonifico parlante** (#17, pronto 10/12 su Drive, da programmare; testo in `2027-01-articolo-bonifico-parlante.md`) |
+| mar 26/1 | esterni | reel terrazzo San Pietro (su Metricool dal 29/11, ore 11:24); **reel bonifico parlante #17 programmato sab 23/1 ore 11:19** (467231285) |
 | gio 28/1 | legno | come si costruisce un'A-frame |
 | sab 30/1 | — | **LIBERO** |
 | mar 2/2 | legno | terreno di un ettaro, cosa può diventare |
@@ -68,7 +68,9 @@ Ogni lunedì: i contenuti "pronti" della lista (con il video online) si programm
 | mar 23/2 | — | **LIBERO** |
 | gio 25/2 | legno | Vivresti in una casa così? A-Frame L |
 
-**Contenuti pronti non programmati: 2 / 26** (10/12/2026: #16 reel impianti Casal Bertone per mar 12/1, #17 reel articolo bonifico parlante per mar 26/1; giorni LIBERI rimasti: 7 – sab 16/1, gio 21/1, sab 30/1, gio 4/2, mar 9/2, sab 13/2, mar 23/2)
+**Contenuti pronti non programmati: 0 / 26** (14/12/2026: #17 bonifico parlante programmato sab 23/1 ore 11:19, Metricool 467231285; #16 impianti Casal Bertone programmato sab 27/2 ore 10:46, Metricool 467231362).
+
+**Attenzione (controllo del 14/12/2026):** il calendario vero su Metricool NON coincide più con questa tabella: il 29/11 (ore 10:00–10:05) molti contenuti sono stati spostati, alcuni anche di lunedì, mercoledì, venerdì e domenica. Calendario reale fino a metà marzo: gio 17/12 bonus mobili (detrazioni) · dom 20/12 villaggio A-frame (legno) · sab 26/12 ristrutturazione completa (interni, + scheda Google) · gio 31/12 bonus 2027 (BOZZA, non pubblicare) · sab 2/1 IVA 10% (detrazioni) · mar 5/1 carosello bagno Piazza Fiume (interni, + scheda Google) · gio 7/1 cappotto termico (esterni) · sab 9/1 A-Frame L (legno) · gio 14/1 quanto costa ristrutturare casa (interni, + scheda Google) · dom 17/1 case prefabbricate alta efficienza (legno) · gio 21/1 camera da letto (interni) · sab 23/1 bonifico parlante (detrazioni, #17) · mar 26/1 terrazzo San Pietro (esterni, + scheda Google) · ven 29/1 casa prefabbricata e terreno (legno) · lun 1/2 posa onice (interni) · gio 4/2 progettazione → consegna (legno) · dom 7/2 impianto elettrico (interni, + scheda Google) · mer 10/2 POV futura casa (interni) · sab 13/2 struttura ricettiva (legno) · mar 16/2 A-Frame L casa vacanze (legno) · gio 18/2 facciata ventilata EUR (esterni) · ven 19/2 bagno Roma 3 lavori (interni) · lun 22/2 villaggio (legno) · gio 25/2 dentro una casa in legno (legno) · sab 27/2 impianti Casal Bertone (interni, #16) · mar 2/3, sab 6/3, mer 10/3, dom 14/3 case in legno. Non spostati (regola: non toccare i contenuti già programmati); da chiedere a Eugenio se vuole riportarli a martedì/giovedì/sabato. Giorni liberi nelle prossime 4 settimane: mar 15/12, sab 19/12, mar 22/12, gio 24/12, mar 29/12, gio 31/12 (solo la bozza bonus 2027).
 
 | # | Reel | File | Stato |
 |---|---|---|---|

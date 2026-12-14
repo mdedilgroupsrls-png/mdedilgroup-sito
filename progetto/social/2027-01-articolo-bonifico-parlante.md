@@ -1,6 +1,6 @@
 # Reel – Articolo "Bonifico parlante per la ristrutturazione"
 
-Stato: **pronto – da programmare martedì 26/1/2027** (10:30–12:00), giorno dell'articolo in Home
+Stato: **programmato sabato 23/1/2027 ore 11:19** (14/12/2026, Metricool 467231285: Facebook reel, Instagram TRIAL_REEL, TikTok, YouTube short, Threads, LinkedIn). Martedì 26/1 su Metricool è occupato dal reel del terrazzo San Pietro (spostato lì il 29/11)
 Video: https://drive.google.com/file/d/18WDP_KY9dmEjq6yzfqkVR9p6pyVr6vRu/view?usp=drivesdk (Drive, "chiunque abbia il link", cartella Interni); sul sito https://mdedilgroup.it/video/bonifico-parlante-ristrutturazione-reel.mp4 dalla pubblicazione del 21/12
 Reti: Instagram TRIAL_REEL, Facebook reel, TikTok, YouTube short, Threads, LinkedIn. **Mai Google Business** (detrazioni).
 Posizione: 📍 Roma, Lazio, Italia
