@@ -1,0 +1,373 @@
+{
+ "data": "2026-12-15",
+ "finestra": "ultime 24 ore fino al 15/12/2026 23:51 (Roma)",
+ "nota": "eventi dai contatori s?e= (filtro sulla funzione stat, 2 pagine unite); città dai contatori s.txt (parziali, primi 40, qui solo righe di eventi); comprendono anche le visite di Eugenio e di Claude. GIORNATA RECORD, circa 2,5 volte il 14/12: case in legno 805 viste e 315 simulazioni (+69 nella pagina del simulatore), Home 653. Fjord il modello più guardato (140 schede). Arrivi: Google 372 (record), diretto 195, Facebook 133, Instagram 33 (ig 21 + instagram 12), ChatGPT 16, Bing 9, TikTok 1. Contatti: 3 moduli preventivo inviati (2 dalla Home, 1 da infissi), 7 WhatsApp Home + 6 case in legno + 1 dal simulatore case in legno, 2 chiamate Home, 2 stime WhatsApp case in legno, 1 PDF infissi, 128 clic 'vai al modulo' in Home. Città: Milano/Lombardia e Roma in testa, poi Torino, Padova, Bologna, Venezia, Firenze, Vicenza. Giornata dell'agente ChatGPT Business pubblicato (sera).",
+ "eventi": {
+  "vista-case-in-legno": 805,
+  "vista-home": 653,
+  "arrivo-google": 372,
+  "simulazione-case-in-legno": 315,
+  "arrivo-diretto": 195,
+  "scheda-casa-fjord": 140,
+  "arrivo-facebook": 133,
+  "modello-fjord": 132,
+  "vai-al-modulo-home": 128,
+  "vista-simulatore-online-costi-case-in-legno": 117,
+  "scheda-casa-siver": 112,
+  "modello-siver": 111,
+  "scheda-casa-nord-house": 111,
+  "scheda-casa-flat-double": 108,
+  "scheda-casa-a-frame-l": 108,
+  "scheda-casa-montblanc": 106,
+  "modello-montblanc": 104,
+  "scheda-casa-olivia": 102,
+  "modello-nord-house": 102,
+  "modello-flat-double": 100,
+  "modello-a-frame-l": 99,
+  "modello-olivia": 96,
+  "scheda-casa-flat-house-1-5": 79,
+  "modello-flat-house-1-5": 72,
+  "modello-sherwood": 72,
+  "scheda-casa-sherwood": 71,
+  "simulazione-simulatore-online-costi-case-in-legno": 69,
+  "scheda-casa-a-frame": 68,
+  "scheda-casa-norway": 67,
+  "modello-norway": 66,
+  "modello-a-frame": 62,
+  "scheda-casa-flat-house": 59,
+  "modello-flat-house": 58,
+  "scheda-casa-barn-double": 57,
+  "scheda-casa-mini-barn-boutique": 53,
+  "modello-mini-barn-boutique": 50,
+  "modello-barn-double": 48,
+  "modello-barn-mini": 42,
+  "scheda-casa-barn-mini": 42,
+  "scheda-casa-barn-light": 28,
+  "modello-barn-light": 28,
+  "modello-barn-house": 27,
+  "modello-freya-smart": 26,
+  "scheda-casa-barn-house": 26,
+  "scheda-casa-freya-smart": 25,
+  "arrivo-ig": 21,
+  "vista-case-in-legno-difetti-costi-permessi-durata": 21,
+  "vista-chi-siamo": 20,
+  "vista-infissi-serramenti": 18,
+  "scheda-casa-barn-max-height": 18,
+  "vista-progettazione-case-in-legno-su-misura": 17,
+  "modello-barn-max-height": 17,
+  "vista-servizi": 16,
+  "arrivo-chatgptcom": 16,
+  "vista-studio-tecnico": 14,
+  "vista-interior-design": 13,
+  "arrivo-instagram": 12,
+  "vista-ristrutturazioni-interni": 12,
+  "vista-case-in-legno-prefabbricate-come-sono-fatte": 11,
+  "vista-simulatore-online-costi-ristrutturazioni-interni": 10,
+  "vista-ristrutturazioni-esterni": 9,
+  "arrivo-altro": 9,
+  "arrivo-bing": 9,
+  "whatsapp-home": 7,
+  "simulazione-ristrutturazioni-interni": 7,
+  "vista-infissi-villa-bifamiliare-trigoria": 6,
+  "whatsapp-case-in-legno": 6,
+  "vista-simulatore-online-costi-ristrutturazioni-esterni": 4,
+  "vista-grazie": 3,
+  "simulazione-infissi-serramenti": 3,
+  "vista-infissi-pvc-finto-legno-corso-trieste": 3,
+  "vista-iva-agevolata-10-ristrutturazione": 3,
+  "social-instagram": 3,
+  "modulo-preventivo-inviato": 3,
+  "vista-simulatore-online-costi-infissi-tapparelle-zanzariere": 3,
+  "simulazione-ristrutturazioni-esterni": 2,
+  "vista-impermeabilizzazione-terrazzo-roma": 2,
+  "vista-rifacimento-facciata-mosaico-roma-aventino": 2,
+  "vista-cappotto-termico-roma": 2,
+  "vista-infissi-scorrevoli-angolo-roma-eur": 2,
+  "modulo-da-home": 2,
+  "vista-bonus-mobili-elettrodomestici-2026": 2,
+  "chiama-home": 2,
+  "richiesta-preventivo": 2,
+  "vista-infissi-pvc-monte-sacro-roma": 2,
+  "vista-privacy": 2,
+  "vista-bonus-casa-50-pagare-entro-31-dicembre-2026": 2,
+  "vista-quanto-costa-ristrutturare-bagno-roma": 1,
+  "vai-al-modulo-infissi-serramenti": 1,
+  "vista-ristrutturazione-bagno-roma": 1,
+  "arrivo-tiktok": 1,
+  "vista-infissi-palazzina-superbonus-l-aquila": 1,
+  "vai-al-modulo-case-in-legno": 1,
+  "vista-infissi-scorrevoli-vetrata-roma-nord": 1,
+  "vista-ristrutturazione-villa-roma": 1,
+  "modulo-da-infissi-serramenti": 1,
+  "vista-facciata-ventilata-gres-porcellanato-roma-eur": 1,
+  "vista-rifacimento-facciata-roma": 1,
+  "stima-pdf-infissi-serramenti": 1,
+  "stima-whatsapp-case-in-legno": 1,
+  "vista-preventivo-infissi-pvc-rehau-synego": 1,
+  "stima-whatsapp-simulatore-online-costi-case-in-legno": 1,
+  "vista-ristrutturazione-chiavi-in-mano-cosa-comprende": 1,
+  "vista-tempi-ristrutturazione-appartamento-roma": 1,
+  "vista-cila-o-scia-ristrutturazione-roma": 1,
+  "vista-impianto-climatizzazione-casa-roma": 1,
+  "vista-quanto-costa-ristrutturare-casa-roma": 1,
+  "simulazione-simulatore-online-costi-infissi-tapparelle-zanzariere": 1,
+  "vista-rifacimento-terrazzo-roma-vista-san-pietro": 1,
+  "vista-detrazioni-ristrutturazione-infissi-2026": 1,
+  "whatsapp-simulatore-online-costi-case-in-legno": 1
+ },
+ "citta_parziali": [
+  {
+   "e": "vista-case-in-legno",
+   "c": "?",
+   "r": "?",
+   "n": "IT",
+   "count": 123
+  },
+  {
+   "e": "vista-home",
+   "c": "?",
+   "r": "?",
+   "n": "IT",
+   "count": 99
+  },
+  {
+   "e": "vista-case-in-legno",
+   "c": "Milan",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 82
+  },
+  {
+   "e": "vista-case-in-legno",
+   "c": "Rome",
+   "r": "Lazio",
+   "n": "IT",
+   "count": 61
+  },
+  {
+   "e": "vista-home",
+   "c": "Rome",
+   "r": "Lazio",
+   "n": "IT",
+   "count": 52
+  },
+  {
+   "e": "arrivo-google",
+   "c": "?",
+   "r": "?",
+   "n": "IT",
+   "count": 48
+  },
+  {
+   "e": "vista-home",
+   "c": "Milan",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 42
+  },
+  {
+   "e": "vista-case-in-legno",
+   "c": "?",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 39
+  },
+  {
+   "e": "simulazione-case-in-legno",
+   "c": "?",
+   "r": "?",
+   "n": "IT",
+   "count": 37
+  },
+  {
+   "e": "arrivo-google",
+   "c": "Milan",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 34
+  },
+  {
+   "e": "arrivo-diretto",
+   "c": "?",
+   "r": "?",
+   "n": "IT",
+   "count": 32
+  },
+  {
+   "e": "simulazione-case-in-legno",
+   "c": "Rome",
+   "r": "Lazio",
+   "n": "IT",
+   "count": 32
+  },
+  {
+   "e": "vista-home",
+   "c": "?",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 32
+  },
+  {
+   "e": "simulazione-case-in-legno",
+   "c": "Milan",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 31
+  },
+  {
+   "e": "vista-home",
+   "c": "Padua",
+   "r": "Veneto",
+   "n": "IT",
+   "count": 30
+  },
+  {
+   "e": "vista-case-in-legno",
+   "c": "Turin",
+   "r": "Piedmont",
+   "n": "IT",
+   "count": 29
+  },
+  {
+   "e": "arrivo-google",
+   "c": "Turin",
+   "r": "Piedmont",
+   "n": "IT",
+   "count": 26
+  },
+  {
+   "e": "arrivo-google",
+   "c": "Rome",
+   "r": "Lazio",
+   "n": "IT",
+   "count": 24
+  },
+  {
+   "e": "vista-case-in-legno",
+   "c": "Padua",
+   "r": "Veneto",
+   "n": "IT",
+   "count": 24
+  },
+  {
+   "e": "arrivo-google",
+   "c": "?",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 23
+  },
+  {
+   "e": "vista-case-in-legno",
+   "c": "Bologna",
+   "r": "Emilia-Romagna",
+   "n": "IT",
+   "count": 22
+  },
+  {
+   "e": "vista-home",
+   "c": "Florence",
+   "r": "Tuscany",
+   "n": "IT",
+   "count": 21
+  },
+  {
+   "e": "vista-case-in-legno",
+   "c": "Venice",
+   "r": "Veneto",
+   "n": "IT",
+   "count": 20
+  },
+  {
+   "e": "vista-home",
+   "c": "Bologna",
+   "r": "Emilia-Romagna",
+   "n": "IT",
+   "count": 19
+  },
+  {
+   "e": "vai-al-modulo-home",
+   "c": "?",
+   "r": "?",
+   "n": "IT",
+   "count": 19
+  },
+  {
+   "e": "vista-case-in-legno",
+   "c": "Florence",
+   "r": "Tuscany",
+   "n": "IT",
+   "count": 18
+  },
+  {
+   "e": "scheda-casa-a-frame-l",
+   "c": "Rome",
+   "r": "Lazio",
+   "n": "IT",
+   "count": 16
+  },
+  {
+   "e": "arrivo-diretto",
+   "c": "Milan",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 16
+  },
+  {
+   "e": "arrivo-facebook",
+   "c": "?",
+   "r": "?",
+   "n": "IT",
+   "count": 16
+  },
+  {
+   "e": "vista-home",
+   "c": "Turin",
+   "r": "Piedmont",
+   "n": "IT",
+   "count": 15
+  },
+  {
+   "e": "vista-home",
+   "c": "Vicenza",
+   "r": "Veneto",
+   "n": "IT",
+   "count": 15
+  }
+ ],
+ "pagine_browser": {
+  "/case-in-legno": 558,
+  "/": 555,
+  "/simulatore-online-costi-case-in-legno": 83,
+  "/case-in-legno-difetti-costi-permessi-durata": 19,
+  "/chi-siamo": 19,
+  "/infissi-serramenti": 19,
+  "/progettazione-case-in-legno-su-misura": 14,
+  "/studio-tecnico": 14,
+  "/servizi": 12,
+  "/interior-design": 11,
+  "/infissi-villa-bifamiliare-trigoria": 10,
+  "/ristrutturazioni-interni": 10,
+  "/case-in-legno-prefabbricate-come-sono-fatte": 9,
+  "/simulatore-online-costi-ristrutturazioni-interni": 8,
+  "/ristrutturazioni-esterni": 8,
+  "/grazie": 5,
+  "/iva-agevolata-10-ristrutturazione": 5,
+  "/bonus-casa-50-pagare-entro-31-dicembre-2026": 3,
+  "/infissi-pvc-finto-legno-corso-trieste": 3,
+  "/simulatore-online-costi-ristrutturazioni-esterni": 3,
+  "/impermeabilizzazione-terrazzo-roma": 3
+ },
+ "paesi_browser": {
+  "IT": 1168,
+  "US": 53,
+  "NL": 37,
+  "CH": 28,
+  "IE": 25,
+  "CN": 23,
+  "DE": 17,
+  "SG": 17,
+  "CA": 9,
+  "FR": 6
+ },
+ "errori": "nessun errore delle pagine per i visitatori; 404 attesi solo su sonde automatiche (wlwmanifest.xml, .well-known/traffic-advice); 1 errore sulla Home e 1 sui contatori vista-home e arrivo-diretto, senza effetti"
+}
