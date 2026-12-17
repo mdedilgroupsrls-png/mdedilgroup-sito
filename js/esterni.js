@@ -157,7 +157,7 @@
         return { rate: [['Primo saldo', 30], ['Secondo saldo', 30], ['Terzo saldo', 35], ['Alla fine dei lavori', 5]], banca: 'Intesa Sanpaolo S.p.A.', intestatario: 'MD EDIL GROUP S.R.L.S.',
           iban: atob('Mzc2NjEwMDAwMDAxMDQyOTM5NjAzMEk0M1RJ').split('').reverse().join('') };
       },
-      note: ['Preventivo indicativo calcolato con il listino MD Edil Group in base alle quantità indicate dal cliente. Prezzi IVA esclusa: l’IVA si applica con l’aliquota di legge.',
+      note: ['Preventivo indicativo calcolato con il listino prezzi 2027 di MD Edil Group in base alle quantità indicate dal cliente. Prezzi IVA esclusa: l’IVA si applica con l’aliquota di legge.',
         'Il prezzo definitivo viene confermato dopo il sopralluogo e la verifica tecnica, con le misure prese dai nostri tecnici, e con la firma del contratto. Sopralluogo e preventivo sono gratuiti.',
         'Gli oneri della sicurezza sono stimati all’8% dei lavori: l’importo effettivo si definisce con il piano di sicurezza del cantiere.',
         'Esclusa la fornitura delle piastrelle. Le voci lasciate vuote, come smaltimenti e trasporti dei materiali, si valutano al sopralluogo.']

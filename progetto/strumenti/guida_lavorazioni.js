@@ -14,7 +14,7 @@ const PAGINE = [
     prezzi: true, iva: ', IVA inclusa',
     pagine: { 'impianto-elettrico': ['/rifacimento-impianto-elettrico-roma', 'Rifacimento dell’impianto elettrico a Roma: quando serve e quanto costa'],
       'opere-in-cartongesso': ['/controsoffitti-cartongesso-roma', 'Controsoffitti e pareti in cartongesso a Roma: prezzi ed esempi'] },
-    notaPrezzi: 'Prezzi del nostro listino, IVA inclusa, per la sola manodopera dove la fornitura dei materiali è esclusa (lo trovi scritto in ogni paragrafo). Per i lavori in centro storico o in ZTL si aggiunge il 5%. Il prezzo definitivo si conferma dopo il sopralluogo gratuito.' },
+    notaPrezzi: 'Prezzi 2027 del nostro listino, IVA inclusa, per la sola manodopera dove la fornitura dei materiali è esclusa (lo trovi scritto in ogni paragrafo). Per i lavori in centro storico o in ZTL si aggiunge il 5%. Il prezzo definitivo si conferma dopo il sopralluogo gratuito.' },
   { js: 'js/esterni.js', html: 'ristrutturazioni-esterni.html', titolo: 'Guida alle lavorazioni su facciate, cappotti e terrazzi',
     intro: 'Le lavorazioni del simulatore per facciate, cappotto termico, terrazzi e balconi, spiegate una per una: cosa comprendono, quando servono, come si misurano e quanto costano. Lavoriamo a Roma e nel Lazio per condomini e case private.',
     prezzi: true, iva: ' + IVA',
@@ -22,7 +22,7 @@ const PAGINE = [
     pagine: { 'risanamento-e-ripristino-delle-facciate': ['/rifacimento-facciata-roma', 'Rifacimento della facciata a Roma: prezzi ed esempi'],
       'cappotto-termico-rasatura-e-finitura': ['/cappotto-termico-roma', 'Cappotto termico a Roma: prezzi, spessori ed esempi'],
       'terrazzi-e-balconi-impermeabilizzazione-e-pavimenti': ['/impermeabilizzazione-terrazzo-roma', 'Ristrutturazione e impermeabilizzazione di terrazzi e balconi a Roma: fasi e prezzi'] },
-    notaPrezzi: 'Prezzi del nostro listino per facciate e terrazzi, IVA esclusa. A questi importi si aggiungono gli oneri della sicurezza, calcolati all’8% dei lavori. Il prezzo definitivo si conferma dopo il sopralluogo gratuito e la verifica tecnica.' }
+    notaPrezzi: 'Prezzi 2027 del nostro listino per facciate e terrazzi, IVA esclusa. A questi importi si aggiungono gli oneri della sicurezza, calcolati all’8% dei lavori. Il prezzo definitivo si conferma dopo il sopralluogo gratuito e la verifica tecnica.' }
 ];
 
 const esc = t => String(t == null ? '' : t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -118,9 +118,9 @@ function listinoInfissi() {
   // ogni voce è un titolo che si apre, con il suo link (#prezzo-infissi-pvc…)
   const v = (id, dt, dd, da, iva) => '<details id="' + id + '">\n<summary><h3>' + esc(dt) + '</h3></summary>\n<p>' + esc(dd) + '</p>\n<dl><dd><span class="guida-prezzo">Prezzo da ' + esc(euro(da)) + (iva === false ? '' : ' + IVA') + '</span></dd></dl>\n</details>\n';
   return '<section class="guida" id="listino-infissi" aria-labelledby="listino-t">\n<div class="guida-in">\n' +
-    '<p class="guida-ey">LISTINO PREZZI</p>\n<h2 id="listino-t">Prezzi di infissi in PVC, tapparelle e zanzariere a Roma</h2>\n' +
+    '<p class="guida-ey">LISTINO PREZZI 2027</p>\n<h2 id="listino-t">Prezzi di infissi in PVC, tapparelle e zanzariere a Roma</h2>\n' +
     '<p class="guida-intro">Quanto costano infissi Rehau Synego con doppio vetro, tapparelle e zanzariere: i prezzi di partenza del nostro listino. Montiamo a Roma e in tutto il Lazio.</p>\n' +
-    '<p class="guida-nota">Imballaggio e trasporto inclusi. Il prezzo esatto dipende dalle misure, dal tipo di apertura e dal colore: calcolalo con il simulatore qui sopra. Il prezzo definitivo si conferma dopo il sopralluogo gratuito.</p>\n' +
+    '<p class="guida-nota">Prezzi 2027, imballaggio e trasporto inclusi. Il prezzo esatto dipende dalle misure, dal tipo di apertura e dal colore: calcolalo con il simulatore qui sopra. Il prezzo definitivo si conferma dopo il sopralluogo gratuito.</p>\n' +
     v('prezzo-infissi-pvc', 'Infissi in PVC Rehau Synego, doppio vetro', 'Finestre e porte-finestre a battente e scorrevoli, in bianco, nei colori Rehau o in un colore speciale. Coprifili e imbotti compresi.', DA_INFISSI, false) +
     v('prezzo-tapparelle', 'Tapparelle in alluminio coibentato', 'Tapparelle nuove, stesso prezzo per tutti i colori.', P.tap) +
     v('prezzo-zanzariere', 'Zanzariere in alluminio', 'Avvolgenti per le finestre e plissettate per le porte-finestre, stesso prezzo per tutti i modelli e i colori.', P.zan) +

@@ -128,7 +128,7 @@ VOCI = [
              ('Il controsoffitto abbassa molto il soffitto?', 'Di solito di pochi centimetri, quanto basta per far passare impianti e faretti: l’altezza si decide insieme durante il sopralluogo.'),
              ('Si possono mettere le luci LED nel cartongesso?', 'Sì: con velette e mensole sagomate le strisce LED restano nascoste e danno luce indiretta su soffitti e pareti, a %s al metro lineare.' % eur(I['velette']))],
         sim=('/simulatore-online-costi-ristrutturazioni-interni', 'CALCOLA IL COSTO DELLA TUA CASA'),
-        nota='Prezzi del listino MD Edil Group per gli interni, IVA inclusa, aggiornati al 12/11/2026: stime indicative, il prezzo definitivo si conferma dopo il sopralluogo gratuito. Tutti i lavori interni nella pagina <a href="/ristrutturazioni-interni">ristrutturazione di appartamenti a Roma</a>.',
+        nota='Prezzi 2027 del listino MD Edil Group per gli interni, IVA inclusa: stime indicative, il prezzo definitivo si conferma dopo il sopralluogo gratuito. Tutti i lavori interni nella pagina <a href="/ristrutturazioni-interni">ristrutturazione di appartamenti a Roma</a>.',
     ),
     dict(
         file='rifacimento-impianto-elettrico-roma', madre='ristrutturazioni-interni', nome_madre='Ristrutturazioni interni', briciola='IMPIANTO ELETTRICO',
@@ -173,7 +173,7 @@ VOCI = [
              ('Il nuovo impianto ha la dichiarazione di conformità?', 'Sì: lo realizzano tecnici abilitati e lo consegniamo con la dichiarazione di conformità prevista dal D.M. 37/2008.'),
              ('Si può rifare l’impianto senza rifare tutta la casa?', 'Sì, ma le tracce nei muri vanno poi chiuse, rasate e pitturate: per questo conviene farlo insieme agli altri lavori di ristrutturazione.')],
         sim=('/simulatore-online-costi-ristrutturazioni-interni', 'CALCOLA IL COSTO DELLA TUA CASA'),
-        nota='Prezzi del listino MD Edil Group per gli interni, IVA inclusa, aggiornati al 12/11/2026: stime indicative, il prezzo definitivo si conferma dopo il sopralluogo gratuito. Tutti i lavori interni nella pagina <a href="/ristrutturazioni-interni">ristrutturazione di appartamenti a Roma</a>.',
+        nota='Prezzi 2027 del listino MD Edil Group per gli interni, IVA inclusa: stime indicative, il prezzo definitivo si conferma dopo il sopralluogo gratuito. Tutti i lavori interni nella pagina <a href="/ristrutturazioni-interni">ristrutturazione di appartamenti a Roma</a>.',
     ),
     dict(
         file='rifacimento-facciata-roma', madre='ristrutturazioni-esterni', nome_madre='Ristrutturazioni esterni', briciola='FACCIATE',
@@ -358,7 +358,7 @@ VOCI = [
              ('Montate anche i mobili della cucina?', 'Prepariamo impianti e pareti secondo il progetto del mobiliere, così il montaggio della cucina su misura avviene senza modifiche dell’ultimo minuto.'),
              ('Si può aprire la cucina sul soggiorno?', 'Sì: un tramezzo si demolisce, un muro portante richiede una cerchiatura calcolata dal nostro ingegnere e una pratica edilizia, che prepariamo noi.')],
         sim=('/simulatore-online-costi-ristrutturazioni-interni', 'CALCOLA IL COSTO DELLA TUA CUCINA'),
-        nota='Prezzi del listino MD Edil Group per gli interni, IVA inclusa, aggiornati al 19/11/2026: stime indicative, il prezzo definitivo si conferma dopo il sopralluogo gratuito. Tutti i lavori interni nella pagina <a href="/ristrutturazioni-interni">ristrutturazione di appartamenti a Roma</a>.',
+        nota='Prezzi 2027 del listino MD Edil Group per gli interni, IVA inclusa: stime indicative, il prezzo definitivo si conferma dopo il sopralluogo gratuito. Tutti i lavori interni nella pagina <a href="/ristrutturazioni-interni">ristrutturazione di appartamenti a Roma</a>.',
     ),
     dict(
         file='cappotto-termico-roma', madre='ristrutturazioni-esterni', nome_madre='Ristrutturazioni esterni', briciola='CAPPOTTO TERMICO',
@@ -431,7 +431,7 @@ VOCI = [
              ('Il cappotto va pitturato?', 'No: con l’intonachino colorato la facciata è già finita. Si può scegliere anche un’altra finitura, che trovi nel simulatore.'),
              ('Si può fare il cappotto solo su una parte del condominio?', 'Di solito si fa su tutta la facciata e si decide in assemblea: un cappotto a pezzi lascia ponti termici e cambia l’aspetto dell’edificio.')],
         sim=('/simulatore-online-costi-ristrutturazioni-esterni', 'CALCOLA IL COSTO DEL TUO CAPPOTTO'),
-        nota='Prezzi del listino MD Edil Group per gli esterni, IVA esclusa, aggiornati al 19/11/2026: stime indicative, il prezzo definitivo si conferma dopo il sopralluogo gratuito. Tutti i lavori esterni nella pagina <a href="/ristrutturazioni-esterni">ristrutturazione di facciate e terrazzi a Roma</a>.',
+        nota='Prezzi 2027 del listino MD Edil Group per gli esterni, IVA esclusa: stime indicative, il prezzo definitivo si conferma dopo il sopralluogo gratuito. Tutti i lavori esterni nella pagina <a href="/ristrutturazioni-esterni">ristrutturazione di facciate e terrazzi a Roma</a>.',
     ),
 ]
 
@@ -486,7 +486,7 @@ def costruisci(v):
            '<div class="faq">%s</div>\n'
            '<p style="margin: 24px 0 0; font-size: 14px; color: #8A8478">%s</p>\n'
            '</div>\n</article>') % (v['madre'], e(v['nome_madre'].upper()), e(v['briciola']), e(v['ey']), e(v['h1']), v['breve'], e(v['intro']), foto,
-                                    sezioni, v['sim'][0], e(v['sim'][1]), faq, v.get('nota', 'Prezzi del listino MD Edil Group per gli esterni, IVA esclusa, aggiornati al 25/10/2026: stime indicative, il prezzo definitivo si conferma dopo il sopralluogo gratuito. Tutti i lavori esterni nella pagina <a href="/%s">ristrutturazione di facciate e terrazzi a Roma</a>.' % v['madre']))
+                                    sezioni, v['sim'][0], e(v['sim'][1]), faq, v.get('nota', 'Prezzi 2027 del listino MD Edil Group per gli esterni, IVA esclusa: stime indicative, il prezzo definitivo si conferma dopo il sopralluogo gratuito. Tutti i lavori esterni nella pagina <a href="/%s">ristrutturazione di facciate e terrazzi a Roma</a>.' % v['madre']))
     i = t.index('<section style="padding: 230px')
     j = t.index('</article>') + len('</article>')
     t = t[:i] + art + t[j:]

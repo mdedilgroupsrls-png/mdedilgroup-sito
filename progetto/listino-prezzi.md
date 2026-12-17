@@ -1,5 +1,7 @@
 # Listino prezzi MD Edil Group (ristrutturazioni interni)
 
+> **Anno dei prezzi (Eugenio, 17/12/2026):** su tutte le pagine con i prezzi è scritto l’anno del listino, oggi **2027** (prezzi invariati rispetto al 2026). Ogni anno, alla prima pubblicazione di dicembre, si cambia con `python3 progetto/strumenti/anno_prezzi.py 2028` (prima `--prova`), poi si rilanciano guida_lavorazioni.js, pagine_voci.py e pagine_simulatori.py. Restano invariati gli articoli delle detrazioni (cambiano solo con la legge pubblicata) e i costi dei lavori veri già fatti (bagni Porta Pia e Piazza Fiume, terrazzo San Pietro, mosaico Aventino, infissi Monte Sacro…). Nelle pagine generate la nota dice “Prezzi 2027 del listino…”, senza più la data “aggiornati al …”.
+
 > **Regola di Eugenio (17/10/2026): ogni simulatore usa SOLO il suo listino.** Le stesse lavorazioni (es. demolizione pavimento, massetto, posa gres, smaltimenti) hanno prezzi diversi tra interni ed esterni: non copiare mai un prezzo da un listino all'altro. Interni = `js/ristrutturazione.js` (IVA inclusa); esterni e facciate = `js/esterni.js` (**+ IVA**, IVA esclusa); infissi = `js/infissi.js` (+ IVA); case in legno (IVA inclusa).
 
 

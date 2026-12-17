@@ -249,7 +249,7 @@ a{color:#C9A24A;text-decoration:none}a:hover{color:#E2C373}
 <p class="ey">LA TUA STIMA</p>
 <div id="riep"></div>
 <p class="big">Totale stimato <b id="totale">0,00 €</b></p>
-<p class="iva">+ IVA · imballaggio e trasporto inclusi</p>
+<p class="iva">+ IVA · prezzi 2027 · imballaggio e trasporto inclusi</p>
 <p class="fm" id="fuori" hidden></p>
 <p class="avviso"><b>Stima indicativa, non vincolante.</b> Il preventivo definitivo si ottiene solo dopo il sopralluogo, con le misure prese dai nostri tecnici. Le lavorazioni non presenti nel simulatore saranno quotate a parte.</p>
 <p class="fine">Servizio per Roma e Regione Lazio.</p>
@@ -300,7 +300,7 @@ a{color:#C9A24A;text-decoration:none}a:hover{color:#E2C373}
 <script>MDInvio({ btn: 'waSim', togli: '.inf-sim .cta .b2', titolo: 'Sopralluogo e preventivo gratuiti', sotto: 'Inviaci la richiesta e il preventivo in PDF su WhatsApp: ti richiamiamo noi per prendere le misure e prepararti il preventivo definitivo, senza impegno.', indirizzo: 'Indirizzo dell’immobile', pulsante: 'INVIA LA STIMA E RICHIEDI IL SOPRALLUOGO', dopo: 'Ti richiamiamo noi per fissare il sopralluogo.', richiesta: 'Vorrei richiedere un sopralluogo: potete ricontattarmi?', pronta: function () { return /[1-9]/.test(document.getElementById('totale').textContent) ? '' : 'le misure di almeno un infisso'; },
   breve: function () { return 'Buongiorno, ho fatto la stima di infissi e serramenti sul vostro sito.\nTotale stimato: ' + document.getElementById('totale').textContent + ' + IVA, imballaggio e trasporto inclusi. Vi invio qui il preventivo in PDF.'; },
   pdf: function () { var d = window.MDInfissiPdf; return { tipo: 'Fornitura e posa di infissi e serramenti', info: d.info, sezioni: d.sezioni, totale: d.totale, note: [
-    'Preventivo indicativo calcolato con il listino MD Edil Group in base alle misure indicate dal cliente. Prezzi IVA esclusa (l’IVA si applica con l’aliquota di legge), imballaggio e trasporto inclusi.',
+    'Preventivo indicativo calcolato con il listino prezzi 2027 di MD Edil Group in base alle misure indicate dal cliente. Prezzi IVA esclusa (l’IVA si applica con l’aliquota di legge), imballaggio e trasporto inclusi.',
     'Infissi Rehau Synego e Synego Slide con doppio vetro. Il prezzo definitivo viene confermato dopo il sopralluogo, con le misure prese dai nostri tecnici, e con la firma del contratto. Sopralluogo e preventivo sono gratuiti.',
     'Le voci indicate "al sopralluogo" riguardano pezzi fuori misura e si valutano in cantiere.'] }; } });</script>
 <script>if(location.hash==="#simulatore"){addEventListener("load",function(){var e=document.getElementById("simulatore");if(e)e.scrollIntoView()})}</script>
