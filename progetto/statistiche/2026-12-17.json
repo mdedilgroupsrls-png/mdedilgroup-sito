@@ -1,0 +1,523 @@
+{
+ "data": "2026-12-17",
+ "finestra": "ultime 24 ore fino al 17/12/2026 23:50 (Roma)",
+ "nota": "eventi dai contatori s?e= delle prime 3 pagine (300 voci, conteggi da 3 in su); città parziali da s.txt (solo voci con almeno 3 richieste); comprendono anche le visite di Eugenio e di Claude. Giornata più tranquilla: case in legno 197 viste e 47 simulazioni (+5 nella pagina del simulatore), Home 81. Modelli più guardati Olivia e Flat House, poi Fjord e Siver. Arrivi: diretto 77, Google 39, Instagram 36 (ig 20 + instagram 16), ChatGPT 15, Facebook 12, Bing 4. Contatti: 12 clic 'vai al modulo' in Home; nessun WhatsApp, chiamata o modulo inviato nelle voci lette. Città: Milano/Lombardia (anche Brescia), Roma, Bologna, Venezia, Bari, Lucca.",
+ "eventi": {
+  "vista-case-in-legno": 197,
+  "vista-home": 81,
+  "arrivo-diretto": 77,
+  "simulazione-case-in-legno": 47,
+  "arrivo-google": 39,
+  "scheda-casa-olivia": 22,
+  "modello-olivia": 22,
+  "arrivo-ig": 20,
+  "modello-flat-house": 20,
+  "scheda-casa-flat-house": 20,
+  "scheda-casa-fjord": 18,
+  "scheda-casa-siver": 18,
+  "modello-siver": 18,
+  "modello-fjord": 17,
+  "modello-norway": 16,
+  "arrivo-instagram": 16,
+  "modello-nord-house": 16,
+  "modello-mini-barn-boutique": 16,
+  "scheda-casa-nord-house": 15,
+  "arrivo-chatgptcom": 15,
+  "scheda-casa-flat-double": 14,
+  "scheda-casa-montblanc": 14,
+  "modello-flat-double": 14,
+  "modello-montblanc": 14,
+  "scheda-casa-norway": 14,
+  "scheda-casa-mini-barn-boutique": 13,
+  "arrivo-facebook": 12,
+  "vai-al-modulo-home": 12,
+  "scheda-casa-flat-house-1-5": 11,
+  "scheda-casa-a-frame-l": 11,
+  "modello-flat-house-1-5": 11,
+  "vista-progettazione-case-in-legno-su-misura": 11,
+  "modello-a-frame-l": 11,
+  "vista-simulatore-online-costi-case-in-legno": 10,
+  "modello-sherwood": 8,
+  "scheda-casa-sherwood": 8,
+  "scheda-casa-a-frame": 7,
+  "modello-barn-double": 7,
+  "scheda-casa-barn-double": 7,
+  "modello-a-frame": 7,
+  "scheda-casa-barn-house": 6,
+  "vista-bonus-mobili-elettrodomestici-2026": 6,
+  "modello-barn-mini": 6,
+  "modello-barn-house": 6,
+  "arrivo-altro": 5,
+  "scheda-casa-freya-smart": 5,
+  "simulazione-simulatore-online-costi-case-in-legno": 5,
+  "scheda-casa-barn-mini": 5,
+  "modello-freya-smart": 5,
+  "modello-barn-light": 4,
+  "scheda-casa-barn-light": 4,
+  "vista-case-in-legno-prefabbricate-come-sono-fatte": 4,
+  "modello-barn-max-height": 4,
+  "arrivo-bing": 4,
+  "vista-simulatore-online-costi-infissi-tapparelle-zanzariere": 3
+ },
+ "citta_parziali": [
+  {
+   "e": "vista-case-in-legno",
+   "c": "Milan",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 22
+  },
+  {
+   "e": "vista-case-in-legno",
+   "c": "?",
+   "r": "?",
+   "n": "IT",
+   "count": 17
+  },
+  {
+   "e": "vista-case-in-legno",
+   "c": "Rome",
+   "r": "Lazio",
+   "n": "IT",
+   "count": 16
+  },
+  {
+   "e": "vista-home",
+   "c": "?",
+   "r": "?",
+   "n": "IT",
+   "count": 16
+  },
+  {
+   "e": "vista-progettazione-case-in-legno-su-misura",
+   "c": "Milan",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 10
+  },
+  {
+   "e": "vista-case-in-legno",
+   "c": "?",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 9
+  },
+  {
+   "e": "vista-case-in-legno",
+   "c": "Brescia",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 9
+  },
+  {
+   "e": "arrivo-diretto",
+   "c": "Brescia",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 9
+  },
+  {
+   "e": "arrivo-diretto",
+   "c": "?",
+   "r": "?",
+   "n": "IT",
+   "count": 8
+  },
+  {
+   "e": "vista-case-in-legno",
+   "c": "Bologna",
+   "r": "Emilia-Romagna",
+   "n": "IT",
+   "count": 8
+  },
+  {
+   "e": "vista-case-in-legno",
+   "c": "Venice",
+   "r": "Veneto",
+   "n": "IT",
+   "count": 6
+  },
+  {
+   "e": "modello-nord-house",
+   "c": "Milan",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 6
+  },
+  {
+   "e": "vista-case-in-legno",
+   "c": "Bari",
+   "r": "Apulia",
+   "n": "IT",
+   "count": 6
+  },
+  {
+   "e": "simulazione-case-in-legno",
+   "c": "Milan",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 6
+  },
+  {
+   "e": "scheda-casa-nord-house",
+   "c": "Milan",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 5
+  },
+  {
+   "e": "simulazione-case-in-legno",
+   "c": "?",
+   "r": "?",
+   "n": "IT",
+   "count": 5
+  },
+  {
+   "e": "vista-home",
+   "c": "Milan",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 4
+  },
+  {
+   "e": "arrivo-google",
+   "c": "Bologna",
+   "r": "Emilia-Romagna",
+   "n": "IT",
+   "count": 4
+  },
+  {
+   "e": "modello-flat-double",
+   "c": "Lucca",
+   "r": "Tuscany",
+   "n": "IT",
+   "count": 4
+  },
+  {
+   "e": "vista-case-in-legno",
+   "c": "Padua",
+   "r": "Veneto",
+   "n": "IT",
+   "count": 4
+  },
+  {
+   "e": "arrivo-google",
+   "c": "Rome",
+   "r": "Lazio",
+   "n": "IT",
+   "count": 4
+  },
+  {
+   "e": "modello-flat-double",
+   "c": "Milan",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 4
+  },
+  {
+   "e": "arrivo-diretto",
+   "c": "Rome",
+   "r": "Lazio",
+   "n": "IT",
+   "count": 4
+  },
+  {
+   "e": "arrivo-chatgptcom",
+   "c": "Bari",
+   "r": "Apulia",
+   "n": "IT",
+   "count": 4
+  },
+  {
+   "e": "arrivo-instagram",
+   "c": "Rome",
+   "r": "Lazio",
+   "n": "IT",
+   "count": 4
+  },
+  {
+   "e": "vista-case-in-legno",
+   "c": "Cagliari",
+   "r": "Sardinia",
+   "n": "IT",
+   "count": 4
+  },
+  {
+   "e": "scheda-casa-flat-double",
+   "c": "Milan",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 4
+  },
+  {
+   "e": "arrivo-diretto",
+   "c": "?",
+   "r": "?",
+   "n": "US",
+   "count": 4
+  },
+  {
+   "e": "arrivo-google",
+   "c": "?",
+   "r": "?",
+   "n": "IT",
+   "count": 4
+  },
+  {
+   "e": "vista-case-in-legno",
+   "c": "Samarate",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 4
+  },
+  {
+   "e": "modello-olivia",
+   "c": "Rome",
+   "r": "Lazio",
+   "n": "IT",
+   "count": 4
+  },
+  {
+   "e": "scheda-casa-olivia",
+   "c": "Rome",
+   "r": "Lazio",
+   "n": "IT",
+   "count": 4
+  },
+  {
+   "e": "scheda-casa-flat-double",
+   "c": "Lucca",
+   "r": "Tuscany",
+   "n": "IT",
+   "count": 4
+  },
+  {
+   "e": "arrivo-diretto",
+   "c": "?",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 4
+  },
+  {
+   "e": "scheda-casa-norway",
+   "c": "?",
+   "r": "?",
+   "n": "IT",
+   "count": 3
+  },
+  {
+   "e": "scheda-casa-montblanc",
+   "c": "Venice",
+   "r": "Veneto",
+   "n": "IT",
+   "count": 3
+  },
+  {
+   "e": "vista-home",
+   "c": "Pescara",
+   "r": "Abruzzo",
+   "n": "IT",
+   "count": 3
+  },
+  {
+   "e": "modello-siver",
+   "c": "Bologna",
+   "r": "Emilia-Romagna",
+   "n": "IT",
+   "count": 3
+  },
+  {
+   "e": "vista-home",
+   "c": "Rome",
+   "r": "Lazio",
+   "n": "IT",
+   "count": 3
+  },
+  {
+   "e": "vista-home",
+   "c": "Verona",
+   "r": "Veneto",
+   "n": "IT",
+   "count": 3
+  },
+  {
+   "e": "scheda-casa-norway",
+   "c": "Rome",
+   "r": "Lazio",
+   "n": "IT",
+   "count": 3
+  },
+  {
+   "e": "vista-case-in-legno",
+   "c": "?",
+   "r": "Lazio",
+   "n": "IT",
+   "count": 3
+  },
+  {
+   "e": "modello-montblanc",
+   "c": "Venice",
+   "r": "Veneto",
+   "n": "IT",
+   "count": 3
+  },
+  {
+   "e": "vista-case-in-legno",
+   "c": "Cabiate",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 3
+  },
+  {
+   "e": "simulazione-case-in-legno",
+   "c": "Rome",
+   "r": "Lazio",
+   "n": "IT",
+   "count": 3
+  },
+  {
+   "e": "scheda-casa-flat-house",
+   "c": "Bari",
+   "r": "Apulia",
+   "n": "IT",
+   "count": 3
+  },
+  {
+   "e": "modello-norway",
+   "c": "?",
+   "r": "?",
+   "n": "IT",
+   "count": 3
+  },
+  {
+   "e": "vista-home",
+   "c": "?",
+   "r": "?",
+   "n": "US",
+   "count": 3
+  },
+  {
+   "e": "scheda-casa-sherwood",
+   "c": "Milan",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 3
+  },
+  {
+   "e": "vista-case-in-legno",
+   "c": "Berkel en Rodenrijs",
+   "r": "South Holland",
+   "n": "NL",
+   "count": 3
+  },
+  {
+   "e": "modello-mini-barn-boutique",
+   "c": "Berkel en Rodenrijs",
+   "r": "South Holland",
+   "n": "NL",
+   "count": 3
+  },
+  {
+   "e": "vista-case-in-legno",
+   "c": "Reggio Calabria",
+   "r": "Calabria",
+   "n": "IT",
+   "count": 3
+  },
+  {
+   "e": "scheda-casa-siver",
+   "c": "Venice",
+   "r": "Veneto",
+   "n": "IT",
+   "count": 3
+  },
+  {
+   "e": "modello-fjord",
+   "c": "?",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 3
+  },
+  {
+   "e": "vista-case-in-legno",
+   "c": "Naples",
+   "r": "Campania",
+   "n": "IT",
+   "count": 3
+  }
+ ],
+ "pagine_browser": {
+  "/case-in-legno": 103,
+  "/": 93,
+  "/simulatore-online-costi-case-in-legno": 13,
+  "/ristrutturazioni-esterni": 10,
+  "/bonus-mobili-elettrodomestici-2026": 8,
+  "/case-in-legno-difetti-costi-permessi-durata": 7,
+  "/chi-siamo": 5,
+  "/servizi": 5,
+  "/ristrutturazioni-interni": 5,
+  "/simulatore-online-costi-infissi-tapparelle-zanzariere": 4,
+  "/studio-tecnico": 4,
+  "/infissi-pvc-finto-legno-corso-trieste": 4,
+  "/case-in-legno-prefabbricate-come-sono-fatte": 4,
+  "/infissi-serramenti": 4,
+  "/ristrutturazione-cucina-roma": 4,
+  "/interior-design": 3,
+  "/infissi-scorrevoli-vetrata-roma-nord": 3,
+  "/bonus-casa-50-pagare-entro-31-dicembre-2026": 3,
+  "/preventivo-infissi-pvc-rehau-synego": 3,
+  "/iva-agevolata-10-ristrutturazione": 3,
+  "/simulatore-online-costi-ristrutturazioni-interni": 3,
+  "/quanto-costa-ristrutturare-casa-roma": 3,
+  "/simulatore-online-costi-ristrutturazioni-esterni": 3,
+  "/infissi-pvc-monte-sacro-roma": 2,
+  "/facciata-ventilata-gres-porcellanato-roma-eur": 2,
+  "/progettazione-case-in-legno-su-misura": 2,
+  "/infissi-villa-bifamiliare-trigoria": 2,
+  "/rifacimento-impianto-elettrico-roma": 2,
+  "/quanto-costa-ristrutturare-bagno-roma": 2,
+  "/privacy": 2,
+  "/grazie": 2,
+  "/infissi-scorrevoli-angolo-roma-eur": 2,
+  "/infissi-palazzina-superbonus-l-aquila": 2,
+  "/rifacimento-terrazzo-roma-vista-san-pietro": 2,
+  "/detrazioni-ristrutturazione-infissi-2026": 2,
+  "/rifacimento-facciata-mosaico-roma-aventino": 2,
+  "/rifacimento-facciata-roma": 1,
+  "/ristrutturazione-chiavi-in-mano-cosa-comprende": 1,
+  "/finiture-di-pregio-roma": 1,
+  "/controsoffitti-cartongesso-roma": 1,
+  "/cila-o-scia-ristrutturazione-roma": 1,
+  "/tempi-ristrutturazione-appartamento-roma": 1,
+  "/impermeabilizzazione-terrazzo-roma": 1,
+  "/cappotto-termico-roma": 1,
+  "/impianto-climatizzazione-casa-roma": 1,
+  "/ristrutturazione-bagno-roma": 1,
+  "/ristrutturazione-villa-roma": 1
+ },
+ "paesi_browser": {
+  "IT": 154,
+  "US": 89,
+  "IN": 53,
+  "DE": 12,
+  "SG": 11,
+  "FR": 6,
+  "BR": 3,
+  "JP": 3,
+  "VE": 3,
+  "NL": 3,
+  "GB": 2,
+  "CN": 2,
+  "TH": 2,
+  "RO": 1,
+  "ES": 1,
+  "ID": 1,
+  "KR": 1,
+  "IE": 1,
+  "BE": 1,
+  "CH": 1,
+  "MU": 1,
+  "CZ": 1
+ },
+ "errori": "meta.json 25 errori (file inesistente), .well-known/traffic-advice 7, apple-touch-icon 120/240 8: richieste automatiche, nessun errore sulle pagine."
+}
