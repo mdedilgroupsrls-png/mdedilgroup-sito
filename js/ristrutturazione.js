@@ -1,5 +1,5 @@
 /* Simulatore della ristrutturazione di interni (pagina /ristrutturazioni-interni), motore in js/simulatore.js.
-   Prezzi dal listino MD Edil Group del 16/10/2026, IVA inclusa (decisione di Eugenio del 16/10/2026; vedi progetto/listino-prezzi.md).
+   Prezzi dal listino MD Edil Group del 16/10/2026, prezzi + IVA (decisione di Eugenio del 20/12/2026, prima IVA inclusa; vedi progetto/listino-prezzi.md).
    Ogni paragrafo si apre con Sì; il cliente indica la quantità di ogni voce che gli serve: le voci lasciate vuote non si calcolano.
    Nel simulatore si vede l'importo di ogni voce; i prezzi unitari compaiono nella Guida alle lavorazioni sotto il simulatore
    (Eugenio, 23/10/2026), scritta da progetto/strumenti/guida_lavorazioni.js: dopo ogni cambio di prezzo rilanciare lo script. */
@@ -140,7 +140,7 @@
   window.MDSimulatore({
     id: 'ristrutturazioni-interni',
     oggetto: 'della ristrutturazione',
-    iva: 'IVA inclusa',
+    iva: '+ IVA',
     perMq: 'al m²',
     superficie: { label: 'Superficie interna (m²)', es: 'es. 70', pdf: 'Superficie interna', obbligatoria: true },
     manca: 'la superficie e almeno una lavorazione',
@@ -155,13 +155,13 @@
     },
     pdf: {
       tipo: 'Ristrutturazione di interni',
-      iva: 'IVA inclusa',
+      iva: 'IVA di legge esclusa',
       // modalità di pagamento: solo nel PDF, mai sulle pagine del sito; IBAN scritto al contrario e codificato, come l'email
       pagamento: function () {
         return { rate: [['Primo saldo', 30], ['Secondo saldo', 30], ['Terzo saldo', 35], ['Alla fine dei lavori', 5]], banca: 'Intesa Sanpaolo S.p.A.', intestatario: 'MD EDIL GROUP S.R.L.S.',
           iban: atob('Mzc2NjEwMDAwMDAxMDQyOTM5NjAzMEk0M1RJ').split('').reverse().join('') };
       },
-      note: ['Preventivo indicativo calcolato con il listino prezzi 2027 di MD Edil Group in base alle quantità indicate dal cliente. Prezzi IVA inclusa.',
+      note: ['Preventivo indicativo calcolato con il listino prezzi 2027 di MD Edil Group in base alle quantità indicate dal cliente. Prezzi IVA esclusa: l’IVA si applica con l’aliquota di legge.',
         'Il prezzo definitivo viene confermato dopo il sopralluogo, con le misure prese dai nostri tecnici, e con la firma del contratto. Sopralluogo e preventivo sono gratuiti.',
         'Esclusa la fornitura di pavimenti, rivestimenti, sanitari, rubinetteria, porte, termosifoni, caldaie, condizionatori e accessori, che sceglierai con noi (nel bagno chiavi in mano sono compresi i materiali che restano murati). Infissi esclusi.',
         'Tutti i lavori sono eseguiti dai nostri tecnici abilitati e gli impianti sono consegnati con la dichiarazione di conformità prevista dal D.M. 37/08.']

@@ -30,7 +30,7 @@ def prezzi_esterni():
 X = prezzi_esterni()
 
 
-# prezzi del simulatore interni (js/ristrutturazione.js), IVA inclusa
+# prezzi del simulatore interni (js/ristrutturazione.js), IVA esclusa
 def prezzi_interni():
     src = open(os.path.join(RADICE, 'js/ristrutturazione.js'), encoding='utf-8').read()
     return {m.group(1): float(m.group(2)) for m in re.finditer(r"id: '(\w+)'[^{}]*?\bp: ([\d.]+)", src)}
@@ -77,7 +77,7 @@ T_MQ, T_PER = 30, 22
 T_SENZA = (T_MQ * senza_mq + T_PER * X['ten2']) * (1 + X['sicurezza'])
 T_COMPL = (T_MQ * completo_mq + T_PER * X['battisc'] + X['bocch']) * (1 + X['sicurezza'])
 
-# --- cucina (interni, IVA inclusa) ---
+# --- cucina (interni, IVA esclusa) ---
 RAS = I['raschi'] + I['rasat'] + I['levig'] + I['pitChi']  # rasatura e pittura chiara al m²
 CUC_BASE = 4 * I['pavCer'] + 10 * I['punti'] + I['pAcqua'] + I['gasCuc'] + 4 * I['posRiv'] + 10 * RAS
 CUC_PAV = CUC_BASE + 12 * (I['pavCer'] + I['posPav'])
@@ -99,10 +99,10 @@ VOCI = [
     dict(
         file='controsoffitti-cartongesso-roma', madre='ristrutturazioni-interni', nome_madre='Ristrutturazioni interni', briciola='CARTONGESSO',
         title='Controsoffitti e pareti in cartongesso a Roma: prezzi | MD Edil Group',
-        desc='Controsoffitto in cartongesso a Roma a %s al m², pareti divisorie a %s al m² e velette per luci LED a %s al metro, IVA inclusa. Esempi e domande.' % (eur(I['ctrSof']), eur(I['divCar']), eur(I['velette'])),
+        desc='Controsoffitto in cartongesso a Roma a %s al m², pareti divisorie a %s al m² e velette per luci LED a %s al metro, IVA esclusa. Esempi e domande.' % (eur(I['ctrSof']), eur(I['divCar']), eur(I['velette'])),
         ey='RISTRUTTURAZIONI INTERNI · CARTONGESSO',
         h1='Controsoffitti e pareti in cartongesso a Roma: prezzi, usi ed esempi',
-        breve=('Con i prezzi del nostro simulatore, a Roma il <b style="color: #E2C373">controsoffitto in cartongesso costa %s al m²</b>, la parete divisoria %s al m² e le velette per le luci LED %s al metro lineare, <b>IVA inclusa</b>. Rasatura e pittura a parte.') % (eur(I['ctrSof']), eur(I['divCar']), eur(I['velette'])),
+        breve=('Con i prezzi del nostro simulatore, a Roma il <b style="color: #E2C373">controsoffitto in cartongesso costa %s al m²</b>, la parete divisoria %s al m² e le velette per le luci LED %s al metro lineare, <b>+ IVA</b>. Rasatura e pittura a parte.') % (eur(I['ctrSof']), eur(I['divCar']), eur(I['velette'])),
         intro='Il cartongesso è il modo più rapido per cambiare un ambiente senza opere pesanti: abbassa un soffitto per nascondere impianti e tubazioni, crea luce indiretta con strisce LED, divide una stanza in due in pochi giorni. Lo usiamo in quasi tutte le nostre ristrutturazioni di appartamenti e ville a Roma.',
         foto=('/img/dettaglio-led.webp', 'Corridoio con controsoffitto in cartongesso e profili LED a scomparsa in un appartamento a Roma', 'Controsoffitto in cartongesso con profili LED a scomparsa, in un nostro cantiere.'),
         sezioni=[
@@ -110,7 +110,7 @@ VOCI = [
              TAB([('Controsoffitto: struttura metallica, lastre da 13 mm, giunti stuccati in due mani', eur(I['ctrSof']) + ' al m²'),
                   ('Parete divisoria spessa 10 cm, lastre sui due lati', eur(I['divCar']) + ' al m²'),
                   ('Velette e mensole sagomate per strisce LED', eur(I['velette']) + ' al metro')]) +
-             P('Prezzi IVA inclusa dal listino del nostro simulatore per gli interni. Rasatura e pittura si aggiungono a parte, come per le altre pareti.')),
+             P('Prezzi IVA esclusa dal listino del nostro simulatore per gli interni. Rasatura e pittura si aggiungono a parte, come per le altre pareti.')),
             ('controsoffitto-cartongesso-a-cosa-serve', 'Controsoffitto: a cosa serve',
              P('Il controsoffitto abbassa il soffitto di qualche centimetro e crea uno spazio dove passano impianti elettrici, tubazioni del clima e ventilazione. Permette di inserire faretti incassati e profili LED senza tracce nel solaio, e migliora l’acustica degli ambienti.') +
              P('Si usa spesso in corridoi, bagni e cucine, dove nasconde le tubazioni, e nei soggiorni per disegnare la luce.')),
@@ -120,23 +120,23 @@ VOCI = [
              TAB([('Soggiorno di 30 m²: controsoffitto e 12 m di velette LED', eur(30 * I['ctrSof'] + 12 * I['velette'])),
                   ('Parete divisoria lunga 3 m e alta 2,70 m (8,1 m²)', eur(8.1 * I['divCar'])),
                   ('Corridoio di 8 m²: controsoffitto', eur(8 * I['ctrSof']))]) +
-             P('Esempi calcolati con i prezzi del simulatore, IVA inclusa. Non comprendono rasatura, pittura, faretti e strisce LED.')),
+             P('Esempi calcolati con i prezzi del simulatore, IVA esclusa. Non comprendono rasatura, pittura, faretti e strisce LED.')),
             ('zone-roma-cartongesso', 'Dove lavoriamo a Roma', P(ZONE)),
         ],
-        faq=[('Quanto costa un controsoffitto in cartongesso al m²?', 'Con i prezzi del nostro simulatore, %s al m² IVA inclusa: struttura metallica, lastre da 13 mm e giunti stuccati in due mani. Rasatura e pittura a parte.' % eur(I['ctrSof'])),
-             ('Quanto costa una parete in cartongesso?', '%s al m² IVA inclusa: una parete lunga 3 m e alta 2,70 m costa circa %s.' % (eur(I['divCar']), eur(8.1 * I['divCar']))),
+        faq=[('Quanto costa un controsoffitto in cartongesso al m²?', 'Con i prezzi del nostro simulatore, %s al m² + IVA: struttura metallica, lastre da 13 mm e giunti stuccati in due mani. Rasatura e pittura a parte.' % eur(I['ctrSof'])),
+             ('Quanto costa una parete in cartongesso?', '%s al m² + IVA: una parete lunga 3 m e alta 2,70 m costa circa %s.' % (eur(I['divCar']), eur(8.1 * I['divCar']))),
              ('Il controsoffitto abbassa molto il soffitto?', 'Di solito di pochi centimetri, quanto basta per far passare impianti e faretti: l’altezza si decide insieme durante il sopralluogo.'),
              ('Si possono mettere le luci LED nel cartongesso?', 'Sì: con velette e mensole sagomate le strisce LED restano nascoste e danno luce indiretta su soffitti e pareti, a %s al metro lineare.' % eur(I['velette']))],
         sim=('/simulatore-online-costi-ristrutturazioni-interni', 'CALCOLA IL COSTO DELLA TUA CASA'),
-        nota='Prezzi 2027 del listino MD Edil Group per gli interni, IVA inclusa: stime indicative, il prezzo definitivo si conferma dopo il sopralluogo gratuito. Tutti i lavori interni nella pagina <a href="/ristrutturazioni-interni">ristrutturazione di appartamenti a Roma</a>.',
+        nota='Prezzi 2027 del listino MD Edil Group per gli interni, IVA esclusa: stime indicative, il prezzo definitivo si conferma dopo il sopralluogo gratuito. Tutti i lavori interni nella pagina <a href="/ristrutturazioni-interni">ristrutturazione di appartamenti a Roma</a>.',
     ),
     dict(
         file='rifacimento-impianto-elettrico-roma', madre='ristrutturazioni-interni', nome_madre='Ristrutturazioni interni', briciola='IMPIANTO ELETTRICO',
         title='Rifacimento impianto elettrico a Roma: costi e segnali | MD Edil Group',
-        desc='Rifacimento dell’impianto elettrico di casa a Roma: %s a punto luce, quadro da %s, esempi per 50, 70 e 100 m² IVA inclusa e i segnali che l’impianto va rifatto.' % (eur(I['punti']), eur(750)),
+        desc='Rifacimento dell’impianto elettrico di casa a Roma: %s a punto luce, quadro da %s, esempi per 50, 70 e 100 m² + IVA e i segnali che l’impianto va rifatto.' % (eur(I['punti']), eur(750)),
         ey='RISTRUTTURAZIONI INTERNI · IMPIANTO ELETTRICO',
         h1='Rifacimento dell’impianto elettrico a Roma: quando serve e quanto costa',
-        breve=('Con i prezzi del nostro simulatore, rifare l’impianto elettrico di un appartamento a Roma costa <b style="color: #E2C373">%s per ogni punto luce o presa</b>, più il nuovo quadro (da %s) e lo smontaggio del vecchio impianto (da %s), <b>IVA inclusa</b>. '
+        breve=('Con i prezzi del nostro simulatore, rifare l’impianto elettrico di un appartamento a Roma costa <b style="color: #E2C373">%s per ogni punto luce o presa</b>, più il nuovo quadro (da %s) e lo smontaggio del vecchio impianto (da %s), <b>+ IVA</b>. '
                'Per una casa di 70 m² si arriva a circa <b>%s</b>.') % (eur(I['punti']), eur(750), eur(I['disEl']), eur(sum(EL[70]))),
         intro='Un impianto elettrico vecchio non si vede, ma si sente: il salvavita che scatta, le prese che non bastano mai, le ciabatte ovunque. Quando si ristruttura casa è il momento giusto per rifarlo, perché le tracce nei muri si chiudono insieme alle altre opere. Lo realizziamo con tecnici abilitati e lo consegniamo con la dichiarazione di conformità.',
         foto=('/img/soggiorno-cantiere.webp', 'Cantiere di ristrutturazione di un appartamento a Roma con impianto elettrico in corso', 'Un nostro cantiere: impianti in corso prima dei controsoffitti.'),
@@ -154,7 +154,7 @@ VOCI = [
                   ('Nuovo quadro elettrico fino a 70 m² di casa', eur(750)),
                   ('Nuovo quadro elettrico fino a 100 m², poi 250 € ogni 20 m² in più', eur(1000)),
                   ('Smontaggio del vecchio impianto fino a 70 m², poi 250 € ogni 30 m² in più', eur(I['disEl']))]) +
-             P('Prezzi IVA inclusa dal listino del nostro simulatore per gli interni. Per orientarti, in una casa serve circa un punto luce o presa per ogni metro quadro.')),
+             P('Prezzi + IVA dal listino del nostro simulatore per gli interni. Per orientarti, in una casa serve circa un punto luce o presa per ogni metro quadro.')),
             ('esempi-costo-impianto-elettrico', 'Esempi: casa da 50, 70 e 100 m²',
              TAB([('%d m² · %d punti, quadro e smontaggio' % (mq, mq), eur(sum(EL[mq]))) for mq in (50, 70, 100)]) +
              P('Calcolo con un punto per ogni m² di casa, il quadro e lo smontaggio del vecchio impianto. Non comprende rasature e pitture dopo le tracce, che trovi a parte nel simulatore, né lampadari e corpi illuminanti.')),
@@ -168,12 +168,12 @@ VOCI = [
              '<video controls playsinline preload="none" poster="/img/social-impianto-elettrico-copertina.jpg" width="1080" height="1920" aria-label="Video: impianto elettrico da rifare, segnali e costi a Roma" style="display: block; width: 100%; max-width: 420px; height: auto; margin: 0 0 18px; background: #000"><source src="/video/rifacimento-impianto-elettrico-roma-reel.mp4" type="video/mp4">Il tuo browser non riproduce il video.</video>'),
             ('zone-roma-impianto-elettrico', 'Dove lavoriamo a Roma', P(ZONE)),
         ],
-        faq=[('Quanto costa rifare l’impianto elettrico di una casa di 70 m²?', 'Con i prezzi del nostro simulatore, circa %s IVA inclusa: 70 punti luce e prese a %s l’uno, il nuovo quadro e lo smontaggio del vecchio impianto. Rasature e pitture a parte.' % (eur(sum(EL[70])), eur(I['punti']))),
+        faq=[('Quanto costa rifare l’impianto elettrico di una casa di 70 m²?', 'Con i prezzi del nostro simulatore, circa %s + IVA: 70 punti luce e prese a %s l’uno, il nuovo quadro e lo smontaggio del vecchio impianto. Rasature e pitture a parte.' % (eur(sum(EL[70])), eur(I['punti']))),
              ('Come capisco se l’impianto elettrico va rifatto?', 'I segnali più comuni sono il salvavita che scatta spesso o assente, prese senza messa a terra, fili in stoffa o tubi esterni, poche prese e nessuna dichiarazione di conformità. Con il sopralluogo gratuito lo verifichiamo noi.'),
              ('Il nuovo impianto ha la dichiarazione di conformità?', 'Sì: lo realizzano tecnici abilitati e lo consegniamo con la dichiarazione di conformità prevista dal D.M. 37/2008.'),
              ('Si può rifare l’impianto senza rifare tutta la casa?', 'Sì, ma le tracce nei muri vanno poi chiuse, rasate e pitturate: per questo conviene farlo insieme agli altri lavori di ristrutturazione.')],
         sim=('/simulatore-online-costi-ristrutturazioni-interni', 'CALCOLA IL COSTO DELLA TUA CASA'),
-        nota='Prezzi 2027 del listino MD Edil Group per gli interni, IVA inclusa: stime indicative, il prezzo definitivo si conferma dopo il sopralluogo gratuito. Tutti i lavori interni nella pagina <a href="/ristrutturazioni-interni">ristrutturazione di appartamenti a Roma</a>.',
+        nota='Prezzi 2027 del listino MD Edil Group per gli interni, IVA esclusa: stime indicative, il prezzo definitivo si conferma dopo il sopralluogo gratuito. Tutti i lavori interni nella pagina <a href="/ristrutturazioni-interni">ristrutturazione di appartamenti a Roma</a>.',
     ),
     dict(
         file='rifacimento-facciata-roma', madre='ristrutturazioni-esterni', nome_madre='Ristrutturazioni esterni', briciola='FACCIATE',
@@ -310,10 +310,10 @@ VOCI = [
     dict(
         file='ristrutturazione-cucina-roma', madre='ristrutturazioni-interni', nome_madre='Ristrutturazioni interni', briciola='CUCINA',
         title='Ristrutturazione cucina a Roma: costi di impianti e opere | MD Edil Group',
-        desc='Quanto costa ristrutturare la cucina a Roma: impianti, gas, punto acqua e posa da %s IVA inclusa, con tre esempi calcolati dal nostro simulatore e le cucine che abbiamo fatto.' % eur(CUC_BASE),
+        desc='Quanto costa ristrutturare la cucina a Roma: impianti, gas, punto acqua e posa da %s + IVA, con tre esempi calcolati dal nostro simulatore e le cucine che abbiamo fatto.' % eur(CUC_BASE),
         ey='RISTRUTTURAZIONI INTERNI · CUCINA',
         h1='Ristrutturazione della cucina a Roma: impianti, opere e costi',
-        breve=('Con i prezzi del nostro simulatore, le opere per rifare una cucina a Roma partono da <b style="color: #E2C373">%s IVA inclusa</b>: impianto elettrico con prese dedicate, punto acqua con scarico, linea del gas, posa del rivestimento tra base e pensili, rasatura e pittura. '
+        breve=('Con i prezzi del nostro simulatore, le opere per rifare una cucina a Roma partono da <b style="color: #E2C373">%s + IVA</b>: impianto elettrico con prese dedicate, punto acqua con scarico, linea del gas, posa del rivestimento tra base e pensili, rasatura e pittura. '
                'Mobili, elettrodomestici e piastrelle si scelgono a parte.') % eur(CUC_BASE),
         intro='Una cucina su misura dura vent’anni, ma funziona bene solo se sotto ci sono gli impianti giusti: prese dove servono gli elettrodomestici, l’acqua e lo scarico nel punto esatto del lavello, il gas o la linea per il piano a induzione. Per questo la progettiamo insieme all’impianto, prima che arrivi il mobiliere, e consegniamo le pareti pronte per il montaggio.',
         foto=('/img/lavoro-14.webp', 'Cucina a U con colonne a filo e mensole in rovere ristrutturata a Roma Corso Francia', 'Ristrutturazione di una cucina a U a Corso Francia, Roma.'),
@@ -336,12 +336,12 @@ VOCI = [
                   ('Posa del pavimento in ceramica o gres', eur(I['posPav']) + ' al m²'),
                   ('Controsoffitto in cartongesso', eur(I['ctrSof']) + ' al m²'),
                   ('Raschiatura, rasatura, fondo e pittura chiara', eur(RAS) + ' al m²')]) +
-             P('Prezzi IVA inclusa dal listino del nostro simulatore per gli interni, solo manodopera e materiali di posa: piastrelle, mobili ed elettrodomestici sono esclusi.')),
+             P('Prezzi IVA esclusa dal listino del nostro simulatore per gli interni, solo manodopera e materiali di posa: piastrelle, mobili ed elettrodomestici sono esclusi.')),
             ('esempi-costo-ristrutturazione-cucina', 'Tre esempi: dalla cucina base a quella con faretti',
              TAB([('Cucina completa: 10 prese e punti luce, acqua, gas, 4 m² di rivestimento, 10 m² di pareti', eur(CUC_BASE)),
                   ('La stessa, con il pavimento di 12 m² rimosso e posato di nuovo', eur(CUC_PAV)),
                   ('La stessa, con controsoffitto in cartongesso di 12 m² e 4 faretti in più', eur(CUC_LED))]) +
-             P('Calcoli fatti con i prezzi del simulatore, IVA inclusa. Servono come ordine di grandezza: il prezzo vero si conferma dopo il sopralluogo gratuito, quando misuriamo la tua cucina.')),
+             P('Calcoli fatti con i prezzi del simulatore, IVA esclusa. Servono come ordine di grandezza: il prezzo vero si conferma dopo il sopralluogo gratuito, quando misuriamo la tua cucina.')),
             ('cucina-aperta-sul-soggiorno', 'Aprire la cucina sul soggiorno',
              P('Molte delle cucine che rifacciamo a Roma diventano una zona giorno unica con il soggiorno. Se il muro da togliere è un tramezzo, si demolisce e si sistemano pavimento e impianti; se è un muro portante serve una <b>cerchiatura</b> calcolata dal nostro ingegnere e una pratica edilizia, che prepariamo noi.') +
              P('In questi casi il costo dipende dal muro e dal progetto: per questo non lo trovi nel simulatore e lo calcoliamo dopo il sopralluogo.')),
@@ -353,12 +353,12 @@ VOCI = [
              P('Dentro una ristrutturazione, le opere della cucina rientrano nel bonus ristrutturazioni e possono aprire la strada al bonus mobili: trovi le regole nella <a href="/bonus-mobili-elettrodomestici-2026">guida al bonus mobili 2026</a>.')),
             ('zone-roma-ristrutturazione-cucina', 'Dove lavoriamo a Roma', P(ZONE)),
         ],
-        faq=[('Quanto costa ristrutturare una cucina a Roma?', 'Con i prezzi del nostro simulatore le opere per una cucina completa (prese dedicate, punto acqua, gas, rivestimento e pareti) partono da circa %s IVA inclusa. Mobili, elettrodomestici e piastrelle sono a parte.' % eur(CUC_BASE)),
+        faq=[('Quanto costa ristrutturare una cucina a Roma?', 'Con i prezzi del nostro simulatore le opere per una cucina completa (prese dedicate, punto acqua, gas, rivestimento e pareti) partono da circa %s + IVA. Mobili, elettrodomestici e piastrelle sono a parte.' % eur(CUC_BASE)),
              ('Conviene il piano a induzione o il gas?', 'Con il piano a induzione non serve la linea del gas, ma una linea elettrica dedicata e una potenza del contatore adeguata. Lo valutiamo insieme durante il sopralluogo.'),
              ('Montate anche i mobili della cucina?', 'Prepariamo impianti e pareti secondo il progetto del mobiliere, così il montaggio della cucina su misura avviene senza modifiche dell’ultimo minuto.'),
              ('Si può aprire la cucina sul soggiorno?', 'Sì: un tramezzo si demolisce, un muro portante richiede una cerchiatura calcolata dal nostro ingegnere e una pratica edilizia, che prepariamo noi.')],
         sim=('/simulatore-online-costi-ristrutturazioni-interni', 'CALCOLA IL COSTO DELLA TUA CUCINA'),
-        nota='Prezzi 2027 del listino MD Edil Group per gli interni, IVA inclusa: stime indicative, il prezzo definitivo si conferma dopo il sopralluogo gratuito. Tutti i lavori interni nella pagina <a href="/ristrutturazioni-interni">ristrutturazione di appartamenti a Roma</a>.',
+        nota='Prezzi 2027 del listino MD Edil Group per gli interni, IVA esclusa: stime indicative, il prezzo definitivo si conferma dopo il sopralluogo gratuito. Tutti i lavori interni nella pagina <a href="/ristrutturazioni-interni">ristrutturazione di appartamenti a Roma</a>.',
     ),
     dict(
         file='cappotto-termico-roma', madre='ristrutturazioni-esterni', nome_madre='Ristrutturazioni esterni', briciola='CAPPOTTO TERMICO',

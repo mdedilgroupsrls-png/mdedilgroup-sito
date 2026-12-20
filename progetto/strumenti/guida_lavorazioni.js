@@ -2,7 +2,7 @@
 // delle voci dei simulatori, presi dagli stessi file del simulatore. Da rilanciare dopo ogni modifica alle voci:
 //   node progetto/strumenti/guida_lavorazioni.js
 // Riscrive il blocco tra <!-- GUIDA:INIZIO --> e <!-- GUIDA:FINE --> delle pagine indicate qui sotto.
-// prezzi: true = sotto ogni voce il prezzo del listino dello stesso simulatore (Eugenio, 23/10/2026): interni IVA inclusa,
+// prezzi: true = sotto ogni voce il prezzo del listino dello stesso simulatore (Eugenio, 23/10/2026): interni IVA esclusa,
 // esterni + IVA. Per infissi e serramenti solo i prezzi "da" con listinoInfissi(); case in legno: nessun prezzo nella pagina.
 const fs = require('fs');
 const path = require('path');
@@ -11,10 +11,10 @@ const radice = path.resolve(__dirname, '..', '..');
 const PAGINE = [
   { js: 'js/ristrutturazione.js', html: 'ristrutturazioni-interni.html', titolo: 'Guida alle lavorazioni di ristrutturazione',
     intro: 'Tutte le lavorazioni del nostro simulatore, spiegate una per una: cosa comprendono, quando servono, come si misurano e quanto costano. Le eseguiamo a Roma e in tutto il Lazio, con tecnici abilitati e impianti certificati.',
-    prezzi: true, iva: ', IVA inclusa',
+    prezzi: true, iva: ' + IVA',
     pagine: { 'impianto-elettrico': ['/rifacimento-impianto-elettrico-roma', 'Rifacimento dell’impianto elettrico a Roma: quando serve e quanto costa'],
       'opere-in-cartongesso': ['/controsoffitti-cartongesso-roma', 'Controsoffitti e pareti in cartongesso a Roma: prezzi ed esempi'] },
-    notaPrezzi: 'Prezzi 2027 del nostro listino, IVA inclusa, per la sola manodopera dove la fornitura dei materiali è esclusa (lo trovi scritto in ogni paragrafo). Per i lavori in centro storico o in ZTL si aggiunge il 5%. Il prezzo definitivo si conferma dopo il sopralluogo gratuito.' },
+    notaPrezzi: 'Prezzi 2027 del nostro listino + IVA, per la sola manodopera dove la fornitura dei materiali è esclusa (lo trovi scritto in ogni paragrafo). Per i lavori in centro storico o in ZTL si aggiunge il 5%. Il prezzo definitivo si conferma dopo il sopralluogo gratuito.' },
   { js: 'js/esterni.js', html: 'ristrutturazioni-esterni.html', titolo: 'Guida alle lavorazioni su facciate, cappotti e terrazzi',
     intro: 'Le lavorazioni del simulatore per facciate, cappotto termico, terrazzi e balconi, spiegate una per una: cosa comprendono, quando servono, come si misurano e quanto costano. Lavoriamo a Roma e nel Lazio per condomini e case private.',
     prezzi: true, iva: ' + IVA',
