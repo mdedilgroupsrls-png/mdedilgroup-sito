@@ -164,7 +164,7 @@
       font('bold', 8.5); col(NERO); doc.text('NOTE', M, y); y += 5;
       font('normal', 8.5); col(TESTO);
       d.note.forEach(function (n) {
-        var l = doc.splitTextToSize('• ' + n, W - 2 * M); spazio(l.length * 4 + 2); doc.text(l, M, y); y += l.length * 4 + 1.5;
+        var l = doc.splitTextToSize('• ' + n, W - 2 * M); spazio(l.length * 4 + 2); font('normal', 8.5); col(TESTO); doc.text(l, M, y); y += l.length * 4 + 1.5;
       });
       piede();
       var nome = 'Preventivo-MD-Edil-Group-' + (d.file || 'simulazione').replace(/[^\w-]+/g, '-').replace(/-+/g, '-') + '-' + numero + '.pdf';
