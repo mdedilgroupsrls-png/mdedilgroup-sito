@@ -59,7 +59,7 @@ PAGINE = [
                ('Preventivo e sopralluogo', 'Scarica il PDF e mandacelo: le misure definitive le prendono i nostri tecnici al sopralluogo.')],
         guida=('#listino-infissi', 'Prezzi di partenza di infissi, tapparelle e zanzariere: il listino'),
         breve='Configura le tue finestre: scrivi le misure, scegli apertura e colore, e il prezzo di ogni pezzo compare subito, + IVA, imballaggio e trasporto inclusi.',
-        faq=[('Da dove vengono i prezzi?', 'Sono i prezzi del listino MD Edil Group per infissi in PVC Rehau Synego e Synego Slide con doppio vetro, IVA esclusa, imballaggio e trasporto inclusi.'),
+        faq=[('Da dove vengono i prezzi?', 'Sono i prezzi del listino MD Edil Group per infissi in PVC Rehau Synego e scorrevoli Rehau Slinova con doppio vetro, IVA esclusa, imballaggio e trasporto inclusi.'),
              ('Ci sono misure che il simulatore non calcola?', 'Gli infissi a battente oltre 5 m² e gli scorrevoli oltre 6 m² a pezzo: per questi il prezzo si definisce al sopralluogo. Dal 4° piano demolizioni e pose costano il 10% in più.'),
              ('Il simulatore è gratuito?', 'Sì, è gratuito e non serve registrarsi. La stima resta sul tuo dispositivo finché non decidi tu di mandarcela.'),
              ('Il prezzo è definitivo?', 'No, è una stima indicativa. Le misure definitive le prendono i nostri tecnici al sopralluogo gratuito.')],
