@@ -155,6 +155,8 @@
     // l'avviso cookie compare quando i caratteri sono caricati: così non si sposta mentre cambia il carattere
     var fatto = false, mostra = function () { if (!fatto) { fatto = true; banner(); } };
     if (document.fonts && document.fonts.ready) { document.fonts.ready.then(mostra); setTimeout(mostra, 1500); } else mostra();
+    // Sofia, l'assistente: su ogni pagina (Eugenio, 24/12/2026)
+    var so = document.createElement('script'); so.src = '/js/assistente.js'; so.async = true; document.body.appendChild(so);
     var b = document.getElementById('ckCambia'); if (b) b.onclick = cambiaScelta;
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', avvia); else avvia();
