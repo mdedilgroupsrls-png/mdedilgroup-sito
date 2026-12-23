@@ -40,8 +40,10 @@ I = prezzi_interni()
 quadro_el = lambda mq: 750 if mq <= 70 else 1000 if mq <= 100 else 1000 + -(-(mq - 100) // 20) * 250
 smont_el = lambda mq: I['disEl'] + (0 if mq <= 70 else -(-(mq - 70) // 30) * 250)
 EL = {mq: (mq * I['punti'], quadro_el(mq), smont_el(mq)) for mq in (50, 70, 100)}
+# ogni prezzo in tabella dice + IVA (Eugenio, 24/12/2026)
+PIVA = lambda b: b if '€' not in b or 'IVA' in b else b + ' + IVA'
 TAB = lambda righe: ('<div style="overflow-x: auto; margin: 0 0 18px"><table style="width: 100%; border-collapse: collapse; font-size: 15px">' +
-                     ''.join('<tr><td style="padding: 10px 8px; border-bottom: 1px solid #2A2722">' + a + '</td><td style="padding: 10px 8px; border-bottom: 1px solid #2A2722; text-align: right; white-space: nowrap">' + b + '</td></tr>' for a, b in righe) +
+                     ''.join('<tr><td style="padding: 10px 8px; border-bottom: 1px solid #2A2722">' + a + '</td><td style="padding: 10px 8px; border-bottom: 1px solid #2A2722; text-align: right' + ('; white-space: nowrap' if len(PIVA(b)) < 24 else '') + '">' + PIVA(b) + '</td></tr>' for a, b in righe) +
                      '</table></div>')
 P = lambda t: '<p>' + t + '</p>'
 
@@ -355,7 +357,7 @@ VOCI = [
         ],
         faq=[('Quanto costa ristrutturare una cucina a Roma?', 'Con i prezzi del nostro simulatore le opere per una cucina completa (prese dedicate, punto acqua, gas, rivestimento e pareti) partono da circa %s + IVA. Mobili, elettrodomestici e piastrelle sono a parte.' % eur(CUC_BASE)),
              ('Conviene il piano a induzione o il gas?', 'Con il piano a induzione non serve la linea del gas, ma una linea elettrica dedicata e una potenza del contatore adeguata. Lo valutiamo insieme durante il sopralluogo.'),
-             ('Quanto costa il progetto della cucina su misura?', 'Con il nostro interior design la progettazione della cucina su misura costa 550 €, con la cucina disegnata insieme agli impianti.'),
+             ('Quanto costa il progetto della cucina su misura?', 'Con il nostro interior design la progettazione della cucina su misura costa 550 € + IVA, con la cucina disegnata insieme agli impianti.'),
              ('Montate anche i mobili della cucina?', 'Prepariamo impianti e pareti secondo il progetto del mobiliere, così il montaggio della cucina su misura avviene senza modifiche dell’ultimo minuto.'),
              ('Si può aprire la cucina sul soggiorno?', 'Sì: un tramezzo si demolisce, un muro portante richiede una cerchiatura calcolata dal nostro ingegnere e una pratica edilizia, che prepariamo noi.')],
         sim=('/simulatore-online-costi-ristrutturazioni-interni', 'CALCOLA IL COSTO DELLA TUA CUCINA'),
@@ -471,7 +473,7 @@ VOCI = [
              ('I condizionatori sono compresi nel prezzo?', 'No: il prezzo comprende posa, tubazioni, scarico della condensa, opere murarie e installazione. I condizionatori li scegliamo insieme e si pagano a parte.'),
              ('Si può mettere il motore esterno sulla facciata?', 'Dipende dal regolamento del condominio e dai vincoli della zona: in centro storico spesso va nascosto su balconi, terrazzi o cavedi. Lo verifichiamo prima di iniziare.')],
         sim=('/simulatore-online-costi-ristrutturazioni-interni', 'CALCOLA IL COSTO DELLA TUA CASA'),
-        nota='Prezzi del listino MD Edil Group per gli interni, IVA esclusa, aggiornati al 10/12/2026: stime indicative, il prezzo definitivo si conferma dopo il sopralluogo gratuito. Tutti i lavori interni nella pagina <a href="/ristrutturazioni-interni">ristrutturazione di appartamenti a Roma</a>.',
+        nota='Prezzi 2027 del listino MD Edil Group per gli interni, IVA esclusa: stime indicative, il prezzo definitivo si conferma dopo il sopralluogo gratuito. Tutti i lavori interni nella pagina <a href="/ristrutturazioni-interni">ristrutturazione di appartamenti a Roma</a>.',
     ),
     dict(
         file='ristrutturazione-chiavi-in-mano-cosa-comprende', madre='ristrutturazioni-interni', nome_madre='Ristrutturazioni interni', briciola='CHIAVI IN MANO',
@@ -514,7 +516,7 @@ VOCI = [
              ('Quanto dura una ristrutturazione chiavi in mano?', 'Da 3 a 4 mesi per un appartamento da 70 a 100 m², da 7 a 10 giorni per un bagno.'),
              ('Il sopralluogo si paga?', 'No: sopralluogo e preventivo sono gratuiti.')],
         sim=('/simulatore-online-costi-ristrutturazioni-interni', 'CALCOLA IL COSTO DELLA TUA CASA'),
-        nota='Prezzi del listino MD Edil Group per gli interni, IVA esclusa, aggiornati al 10/12/2026: stime indicative, il prezzo definitivo si conferma dopo il sopralluogo gratuito. Tutti i lavori interni nella pagina <a href="/ristrutturazioni-interni">ristrutturazione di appartamenti a Roma</a>.',
+        nota='Prezzi 2027 del listino MD Edil Group per gli interni, IVA esclusa: stime indicative, il prezzo definitivo si conferma dopo il sopralluogo gratuito. Tutti i lavori interni nella pagina <a href="/ristrutturazioni-interni">ristrutturazione di appartamenti a Roma</a>.',
     ),
     dict(
         file='cila-o-scia-ristrutturazione-roma', madre='ristrutturazioni-interni', nome_madre='Ristrutturazioni interni', briciola='CILA O SCIA',
@@ -555,7 +557,7 @@ VOCI = [
              ('Quanto tempo ci vuole per la CILA?', 'La CILA si presenta online e i lavori possono iniziare lo stesso giorno; il tempo è quello del rilievo e del progetto. Con la SCIA i lavori partono alla presentazione, ma il Comune ha 30 giorni per i controlli.'),
              ('Cosa succede se ristrutturo senza CILA?', 'La sanzione è di 1.000 €, ridotta a un terzo se la CILA si presenta mentre i lavori sono in corso. Senza pratica si rischia anche di perdere le detrazioni fiscali e di avere problemi alla vendita.')],
         sim=('/simulatore-online-costi-ristrutturazioni-interni', 'CALCOLA IL COSTO DELLA TUA CASA'),
-        nota='Prezzi del listino MD Edil Group per gli interni, IVA esclusa, aggiornati al 10/12/2026. Le regole sono un riassunto del D.P.R. 380/2001 aggiornato al 10/12/2026: la pratica giusta per la tua casa la indica il nostro tecnico dopo il sopralluogo gratuito.',
+        nota='Prezzi 2027 del listino MD Edil Group per gli interni, IVA esclusa. Le regole sono un riassunto del D.P.R. 380/2001 aggiornato al 10/12/2026: la pratica giusta per la tua casa la indica il nostro tecnico dopo il sopralluogo gratuito.',
     ),
     dict(
         file='tempi-ristrutturazione-appartamento-roma', madre='ristrutturazioni-interni', nome_madre='Ristrutturazioni interni', briciola='TEMPI',
@@ -578,7 +580,7 @@ VOCI = [
             ('cosa-allunga-i-tempi-ristrutturazione', 'Cosa allunga i tempi',
              P('Le cause più comuni sono la scelta tardiva di piastrelle, sanitari e porte (alcuni materiali hanno settimane di consegna), le varianti decise a lavori iniziati, gli orari e i divieti del regolamento di condominio, i permessi per il centro storico e le ZTL, e le pratiche con la Soprintendenza o le opere strutturali con la SCIA. Per questo definiamo le finiture prima di aprire il cantiere.')),
             ('tempi-rifacimento-bagno', 'Il bagno: da 7 a 10 giorni',
-             P('In 7–10 giorni smontiamo i sanitari, demoliamo pavimenti e rivestimenti, rifacciamo gli impianti, impermeabilizziamo la doccia, posiamo piastrelle e sanitari. Il bagno chiavi in mano costa da 6.000 € + IVA: <a href="/ristrutturazione-bagno-roma">ristrutturazione del bagno a Roma</a>.')),
+             P('In 7–10 giorni smontiamo i sanitari, demoliamo pavimenti e rivestimenti, rifacciamo gli impianti, impermeabilizziamo la doccia, posiamo piastrelle e sanitari. Con i prezzi 2027, il bagno chiavi in mano costa da 6.000 € + IVA: <a href="/ristrutturazione-bagno-roma">ristrutturazione del bagno a Roma</a>.')),
             ('zone-roma-tempi', 'Dove lavoriamo a Roma', P(ZONE)),
         ],
         faq=[('Quanto dura la ristrutturazione di un appartamento di 70 m²?', 'Nei nostri cantieri da 3 a 4 mesi per una ristrutturazione completa, dalla demolizione alla pulizia finale.'),
@@ -629,7 +631,7 @@ VOCI = [
              ('Che permessi servono per ristrutturare una villa?', 'La CILA per i lavori interni non strutturali; SCIA o permesso di costruire per strutture, ampliamenti e modifiche esterne, più l’autorizzazione paesaggistica nelle zone vincolate.'),
              ('Il sopralluogo è gratuito?', 'Sì: sopralluogo e preventivo sono gratuiti.')],
         sim=('/simulatore-online-costi-ristrutturazioni-interni', 'CALCOLA IL COSTO DELLA TUA VILLA'),
-        nota='Prezzi dei listini MD Edil Group aggiornati al 10/12/2026: interni, esterni e infissi + IVA. Stime indicative, il prezzo definitivo si conferma dopo il sopralluogo gratuito. Tutti i lavori interni nella pagina <a href="/ristrutturazioni-interni">ristrutturazione di appartamenti e ville a Roma</a>.',
+        nota='Prezzi 2027 dei listini MD Edil Group: interni, esterni e infissi + IVA. Stime indicative, il prezzo definitivo si conferma dopo il sopralluogo gratuito. Tutti i lavori interni nella pagina <a href="/ristrutturazioni-interni">ristrutturazione di appartamenti e ville a Roma</a>.',
     ),
 ]
 
