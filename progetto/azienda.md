@@ -1,6 +1,7 @@
 # MD Edil Group – dati dell'azienda
 
 ## Identità
+- **"INFiX"** (Eugenio, 8/12/2026): **non usare mai questa parola sul sito**.
 - **Esperienza (Eugenio, 23/10/2026):** "più di 10 anni" di lavoro; **non scrivere l'anno di nascita dell'impresa**. **Certificazioni:** nessuna (niente ISO 9001 né SOA): non scriverle mai. Eugenio vuole sapere in futuro cosa serve per la ISO 9001.
 - **Ragione sociale:** MD EDIL GROUP S.R.L.S.
 - **P.IVA:** 17112431006
@@ -26,6 +27,8 @@
 - **LinkedIn:** https://www.linkedin.com/in/md-edil-group-345b263b6
 - **Threads:** https://www.threads.com/@md_edil_group (aggiunto il 16/10/2026)
 - Tutti i link social sono nelle icone in fondo a ogni pagina e nei dati strutturati della Home (`sameAs`), aggiornati il 15/10/2026. Profilo Instapro (26/10/2026): https://www.instapro.it/ditta/md-edil-group-s-r-l-s (solo nei dati strutturati, non tra le icone). Profilo Houzz: https://www.houzz.it/hznb/professionisti/imprese-edili/md-edil-group-pfvwit-pf~1867816412.
+- **ChatGPT Business Hub** (chatgpt.com/business-hub, 10/12/2026): profilo "Md Edil Group", categoria "Impresa di ristrutturazioni"; verifica del sito con il tag `<meta name="business-profile-verification">` nel `<head>` di `index.html` (non toglierlo). Da verificare in ChatGPT dopo la pubblicazione.
+- **Edilizia.com:** profilo in compilazione da Eugenio (10/12/2026), testi in `progetto/seo/PROFILI-ESTERNI.md`; aggiungere il link quando è online.
 
 - **Richieste dal modulo `preventivo`:** salvate su Netlify (progetto mdedilgroup → Forms) e inviate per email a mdedilgroupsrls@gmail.com, oggetto "Nuova richiesta di preventivo dal sito – MD Edil Group" (impostato da Eugenio il 16/10/2026 in Forms → Submission notifications). Dal 02/11/2026 il campo **Email** (`name="email"`) è obbligatorio: Netlify lo usa come "Rispondi a", quindi premendo Rispondi su Gmail la risposta va direttamente al cliente (Eugenio, 02/11/2026). Non rinominare il campo.
 
@@ -39,6 +42,7 @@ Scritte così nel fondo di tutte le pagine, nei contatti della Home e nell'infor
 - **Preventivi PDF** (Eugenio, 23/10/2026): nell'intestazione **solo l'indirizzo "Via Monti Lepini 9, 00015 Monterotondo (RM)"**, senza scritte "sede legale" o "sede operativa" e mai Via Po (sia il PDF creato dai simulatori, `js/preventivo-pdf.js`, sia i PDF di esempio in `preventivi/`). Nei dati strutturati (JSON-LD) restano tutti e due gli indirizzi, prima Via Po.
 
 ## Zone di lavoro
+- **Zone servite (Eugenio, 8/12/2026):** si possono scrivere anche le zone di Roma **dove non abbiamo ancora avuto cantieri** (Roma Nord, Centro, Est, Sud, Ovest, Litorale, Parioli, Talenti, Balduina, Cassia, Infernetto…) e in provincia **Monterotondo e Fonte Nuova**; elenco completo in `/servizi#zone-servite-roma-e-provincia`. Le pagine di quartiere restano solo dove c'è un lavoro vero.
 - Riquadro "Dove lavoriamo a Roma" di /ristrutturazioni-interni (Eugenio, 23/10/2026: "puoi aggiungere tutte le zone di Roma"): zone di Roma divise in Roma Nord, Centro, Roma Est, Roma Sud e Ovest, Litorale; le zone dei cantieri veri hanno il link al lavoro (Porta Pia, Piazza Fiume, Olgiata, Monte Sacro, EUR, Corso Trieste, Trigoria). Cantieri di interni anche a Prati, Manzoni, San Giovanni, Corso Francia, Via Cassia.
 - Ristrutturazioni: **Roma e Milano** (sul sito vanno citate entrambe), con Roma e Lazio come zona principale. **Milano solo per ristrutturazioni complete** (cantieri interi), non per bagni o lavori piccoli (Eugenio, 20/10/2026)
 - Case in legno: **tutta Italia**

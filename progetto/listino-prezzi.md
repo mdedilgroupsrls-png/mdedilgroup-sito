@@ -34,6 +34,7 @@ Regole del documento: la posa della ceramica è in due sezioni (02.13 e 08.01) m
 | Muratura | Massetto tradizionale sabbia-cemento | m² | 34,50 |
 | Muratura | (Posa ceramica fino a 60×60: uguale a "Pavimenti", non si conta due volte) | m² | 44,50 |
 | Aria condizionata | Predisposizione e installazione 1 motore + 2 split, fornitura esclusa | a corpo | 1.170,00 |
+| Climatizzatore canalizzato (solo sul sito, Eugenio 10/12/2026) | Predisposizione; controsoffitto e macchina a parte | a corpo | da 1.000,00 |
 | Elettrico | Punto elettrico (luce o presa), frutti tipo BTicino e assistenza muraria | punto | 95,00 |
 | Elettrico | Centralino elettrico fino a 70 m² | cad. | 750,00 |
 | Idrico | Centralina distributiva con raccordo alla caldaia | cad. | 679,00 |
@@ -116,6 +117,10 @@ Regole del simulatore (17/10/2026): ogni paragrafo si apre con Sì; le alternati
 
 ## Case in legno
 I prezzi delle case in legno sono **IVA inclusa**.
+
+**Fondazioni sul sito: da 1.800 € a 26.450 €** (Eugenio, 23/12/2026; prima 15.000 €): il massimo è la platea di Montblanc, il modello più caro, 115 m² coperti × 230 €/m² = 26.450 €, IVA inclusa.
+
+**Mini Barn Boutique 29.900 € chiavi in mano: terrazza ESCLUSA** in tutte le pagine (Eugenio, 23/12/2026).
 
 **Progetto strutturale della casa in legno: da 60 € al m² + IVA** di superficie (Eugenio, 8/11/2026; "+ IVA" confermato da Eugenio l'8/11, diversamente dal simulatore case in legno che è IVA inclusa). Scritto solo nella pagina `/progettazione-case-in-legno-su-misura` (in /case-in-legno c'è solo il titolo che porta lì).
 
@@ -200,6 +205,10 @@ Regole decise da Eugenio:
 - I colori di tapparelle e zanzariere nelle strisce sono indicativi (ricostruiti dalle tabelle dei cataloghi).
 
 - Case in legno, voce "pareti" (16/10/2026): si chiama **"Montaggio delle pareti divisorie e rivestimento interno"**; rivestimento in legno di abete o cartongesso compreso nel prezzo, altri rivestimenti su preventivo. Prezzi invariati.
+- **CILA** (Eugenio, 10/12/2026): per la ristrutturazione di un appartamento parte indicativamente **da 1.500 € + IVA** (Eugenio: "più IVA"; sul sito come prezzo "da", pagina `/cila-o-scia-ristrutturazione-roma`). Il simulatore resta a 40 €/m² per progetto, pratica e direzione lavori.
+- **Ristrutturazione della cucina** (Eugenio, 10/12/2026): proposto "da 2.200 € + IVA", poi Eugenio ha deciso di **lasciare il prezzo del simulatore, da 2.880 € IVA inclusa** (con 12 m² di pavimento 3.624 €). Non scrivere 2.200 € sul sito.
+- **Interior design, progettazione della cucina su misura** (Eugenio, 10/12/2026): **550 €** (IVA da confermare). Sul sito in `/interior-design#quanto-costa-progettare-una-cucina-su-misura` e nelle FAQ di `/ristrutturazione-cucina-roma`.
+- **Tempi** (Eugenio, 10/12/2026): ristrutturazione completa di un appartamento da 70 a 100 m² da 3 a 4 mesi; bagno da 7 a 10 giorni.
 - Case in legno, **predisposizione climatizzazione** (16/10/2026): **1.950 € per unità** (1 motore + 2 split), uguale per tutti i modelli; il cliente sceglie il numero di unità (2 unità = 3.900 €). Sostituisce i vecchi prezzi per modello (colonna "clima" in `case-in-legno.html`, non più usata).
 - Case in legno, **trasporto** (16/10/2026): nella descrizione c'è scritto che il costo è indicativo e viene verificato e confermato nel preventivo, prima della firma del contratto.
 
