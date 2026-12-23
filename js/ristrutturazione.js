@@ -33,7 +33,7 @@
         x: 'Rimozione delle vecchie tubazioni di carico e scarico in tutta la casa, prima di realizzare l’impianto nuovo.' }
     ] },
     { id: 'bagno', t: 'Bagno chiavi in mano', s: 'Un solo importo per tutte le lavorazioni del bagno. Non indicare di nuovo queste lavorazioni nelle altre voci.', v: [
-      { id: 'bagno', d: 'Rifacimento completo del bagno', um: 'n° bagni', p: 6500, extraMq: 350, bagno: true,
+      { id: 'bagno', d: 'Rifacimento completo del bagno', um: 'n° bagni', p: 6000, extraMq: 350, bagno: true,
         x: 'Dal vecchio bagno al nuovo, senza pensieri: smontaggio dei sanitari, demolizione di pavimenti, rivestimenti e sottofondi con smaltimento, nuovo massetto, nuovi impianti idrico ed elettrico con le opere murarie, impermeabilizzazione della doccia, posa di pavimento e rivestimenti, rasatura e pittura, montaggio di sanitari, rubinetteria, piatto e box doccia, scaldasalviette e accessori, collaudo con dichiarazioni di conformità e pulizia finale. Il prezzo vale per un bagno fino a 5 m²: per un bagno più grande indica la sua superficie. Sono compresi tutti i materiali che restano murati (tubazioni, massetto, impermeabilizzazione…); restano esclusi piastrelle di pavimento e rivestimenti, sanitari, rubinetteria, piatto e box doccia e accessori, che sceglierai con noi.' }
     ] },
     { id: 'murarie', t: 'Opere murarie', s: 'Nuove pareti, sottofondi e intonaci per ridisegnare gli spazi.', v: [

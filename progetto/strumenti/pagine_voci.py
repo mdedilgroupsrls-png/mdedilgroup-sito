@@ -480,7 +480,7 @@ VOCI = [
         ey='RISTRUTTURAZIONI INTERNI · CHIAVI IN MANO',
         h1='Ristrutturazione chiavi in mano a Roma: cosa comprende e cosa no',
         breve=('Una ristrutturazione chiavi in mano comprende <b style="color: #E2C373">tutto il lavoro, dal progetto alla pulizia finale</b>: pratiche edilizie, demolizioni e smaltimento, opere murarie, impianti elettrico, idrico, gas e clima, bagni completi, posa di pavimenti, rivestimenti e porte, cartongesso, rasature e pitture. '
-               'Con il nostro simulatore costa <b>da 600 a 1.000 € al m², + IVA</b>: per 70 m² con un bagno circa 44.100 €. Sono esclusi i materiali di finitura che scegli tu: piastrelle, parquet, sanitari, porte e condizionatori.'),
+               'Con il nostro simulatore costa <b>da 600 a 1.000 € al m², + IVA</b>: per 70 m² con un bagno circa 43.600 €. Sono esclusi i materiali di finitura che scegli tu: piastrelle, parquet, sanitari, porte e condizionatori.'),
         intro='“Chiavi in mano” vuol dire che hai un solo interlocutore e un solo contratto: noi coordiniamo il progetto, le pratiche, le squadre e le consegne, e tu ritrovi la casa finita e pulita. Qui sotto trovi, voce per voce, cosa comprende il nostro prezzo e cosa resta da scegliere e acquistare.',
         foto=('/img/9419b5a7175f12a79d6468286ff2d8a0.webp', 'Interno di un appartamento ristrutturato chiavi in mano da MD Edil Group a Roma', 'Un nostro appartamento ristrutturato chiavi in mano.'),
         sezioni=[
@@ -490,7 +490,7 @@ VOCI = [
                   ('Demolizioni, rimozioni e smaltimento delle macerie', 'voce per voce'),
                   ('Nuove pareti in lastre, massetti e intonaci', 'voce per voce'),
                   ('Impianto elettrico: punto luce o presa con frutto tipo BTicino', eur(I['punti']) + ' a punto'),
-                  ('Bagno completo fino a 5 m², impermeabilizzazione compresa', 'da 5.500 €'),
+                  ('Bagno completo fino a 5 m², impermeabilizzazione compresa', 'da 6.000 €'),
                   ('Impianto di climatizzazione con due split (posa)', eur(I['clima'])),
                   ('Posa di pavimenti in gres fino a 60 × 60 cm', eur(I['posPav']) + ' al m²'),
                   ('Rasatura e pittura chiara delle pareti', eur(I['raschi'] + I['rasat'] + I['levig'] + I['pitChi']) + ' al m²'),
@@ -500,7 +500,7 @@ VOCI = [
              P('Nel nostro prezzo è compreso tutto il materiale che resta murato (tubazioni, cavi, massetti, impermeabilizzazioni, lastre e stucchi). Sono esclusi i <b>materiali di finitura</b>, che scegli con noi e acquisti dal tuo fornitore o tramite noi: piastrelle e rivestimenti, parquet, sanitari e rubinetteria, box doccia, porte interne, condizionatori, corpi illuminanti, cucina e arredi.') +
              P('Così il preventivo resta trasparente: paghi la manodopera e le opere a prezzo fisso e scegli le finiture al prezzo che vuoi.')),
             ('costo-ristrutturazione-chiavi-in-mano-esempi', 'Quanto costa: gli esempi da 50, 70 e 100 m²',
-             P('Con il simulatore, per una ristrutturazione completa con progetto e CILA abbiamo calcolato circa 34.300 € per 50 m² e circa 44.100 € per 70 m² con un bagno, + IVA. Il calcolo voce per voce e l’esempio da 100 m² sono nella guida <a href="/quanto-costa-ristrutturare-casa-roma">quanto costa ristrutturare casa a Roma</a>.') +
+             P('Con il simulatore, per una ristrutturazione completa con progetto e CILA abbiamo calcolato circa 33.800 € per 50 m² e circa 43.600 € per 70 m² con un bagno, + IVA. Il calcolo voce per voce e l’esempio da 100 m² sono nella guida <a href="/quanto-costa-ristrutturare-casa-roma">quanto costa ristrutturare casa a Roma</a>.') +
              P('In centro storico e nelle ZTL si aggiunge il 5% per accessi e permessi.')),
             ('come-lavoriamo-chiavi-in-mano', 'Come lavoriamo: un solo referente',
              P('1. Sopralluogo gratuito e misure. 2. Preventivo voce per voce, con i prezzi del listino. 3. Progetto e pratica in Comune con il nostro studio tecnico. 4. Lavori con squadre specializzate per ogni lavorazione e un referente che ti aggiorna. 5. Consegna con le dichiarazioni di conformità e la casa pulita.') +
@@ -509,7 +509,7 @@ VOCI = [
         ],
         faq=[('Cosa comprende una ristrutturazione chiavi in mano?', 'Progetto e pratiche, sicurezza del cantiere, demolizioni e smaltimento, opere murarie, impianti elettrico, idrico, gas e clima, bagni, posa di pavimenti, rivestimenti e porte, cartongesso, rasature, pitture e pulizia finale.'),
              ('Cosa è escluso dal prezzo chiavi in mano?', 'I materiali di finitura che scegli tu: piastrelle, parquet, sanitari e rubinetteria, box doccia, porte, condizionatori, luci, cucina e arredi.'),
-             ('Quanto costa una ristrutturazione chiavi in mano al m² a Roma?', 'Con il nostro simulatore da 600 a 1.000 € al m² + IVA, secondo i lavori: circa 44.100 € per 70 m² con un bagno, progetto e CILA compresi.'),
+             ('Quanto costa una ristrutturazione chiavi in mano al m² a Roma?', 'Con il nostro simulatore da 600 a 1.000 € al m² + IVA, secondo i lavori: circa 43.600 € per 70 m² con un bagno, progetto e CILA compresi.'),
              ('Le pratiche edilizie sono comprese?', 'Sì, se le scegli nel preventivo: progetto, CILA o SCIA e direzione lavori costano %s al m² + IVA con il nostro studio tecnico.' % eur(I['proget'])),
              ('Quanto dura una ristrutturazione chiavi in mano?', 'Da 3 a 4 mesi per un appartamento da 70 a 100 m², da 7 a 10 giorni per un bagno.'),
              ('Il sopralluogo si paga?', 'No: sopralluogo e preventivo sono gratuiti.')],
@@ -578,7 +578,7 @@ VOCI = [
             ('cosa-allunga-i-tempi-ristrutturazione', 'Cosa allunga i tempi',
              P('Le cause più comuni sono la scelta tardiva di piastrelle, sanitari e porte (alcuni materiali hanno settimane di consegna), le varianti decise a lavori iniziati, gli orari e i divieti del regolamento di condominio, i permessi per il centro storico e le ZTL, e le pratiche con la Soprintendenza o le opere strutturali con la SCIA. Per questo definiamo le finiture prima di aprire il cantiere.')),
             ('tempi-rifacimento-bagno', 'Il bagno: da 7 a 10 giorni',
-             P('In 7–10 giorni smontiamo i sanitari, demoliamo pavimenti e rivestimenti, rifacciamo gli impianti, impermeabilizziamo la doccia, posiamo piastrelle e sanitari. Il bagno chiavi in mano costa da 5.500 € + IVA: <a href="/ristrutturazione-bagno-roma">ristrutturazione del bagno a Roma</a>.')),
+             P('In 7–10 giorni smontiamo i sanitari, demoliamo pavimenti e rivestimenti, rifacciamo gli impianti, impermeabilizziamo la doccia, posiamo piastrelle e sanitari. Il bagno chiavi in mano costa da 6.000 € + IVA: <a href="/ristrutturazione-bagno-roma">ristrutturazione del bagno a Roma</a>.')),
             ('zone-roma-tempi', 'Dove lavoriamo a Roma', P(ZONE)),
         ],
         faq=[('Quanto dura la ristrutturazione di un appartamento di 70 m²?', 'Nei nostri cantieri da 3 a 4 mesi per una ristrutturazione completa, dalla demolizione alla pulizia finale.'),
@@ -597,13 +597,13 @@ VOCI = [
         h1='Ristrutturazione di ville a Roma: costi, lavori e pratiche',
         breve=('Con i prezzi dei nostri simulatori, ristrutturare gli interni di una villa a Roma costa <b style="color: #E2C373">da 600 a 1.000 € al m², + IVA</b>: per 150 m² da circa 90.000 a 150.000 €. '
                'Fuori, il rifacimento di una <b style="color: #E2C373">facciata di 250 m²</b> parte da circa %s + IVA con ripristino e pittura, circa %s + IVA con il cappotto termico. '
-               'Bagno completo da 5.500 € + IVA, infissi in PVC Rehau Synego da 149 € + IVA.') % (eur(round(F_VILLA[0], -2)), eur(round(F_VILLA[1], -2))),
+               'Bagno completo da 6.000 € + IVA, infissi in PVC Rehau Synego da 149 € + IVA.') % (eur(round(F_VILLA[0], -2)), eur(round(F_VILLA[1], -2))),
         intro='Una villa si ristruttura dentro e fuori: impianti, bagni e finiture insieme a facciate, terrazzi, infissi e spazi esterni. Spesso servono interventi sulle strutture e pratiche paesaggistiche. Il nostro studio tecnico coordina progetto e permessi, le nostre squadre seguono ogni lavorazione: un solo referente per tutta la casa, compreso il giardino.',
         foto=('/img/bagno-villa-olgiata-finito.webp', 'Bagno di una villa ristrutturata da MD Edil Group all’Olgiata, Roma, con lastre in gres a tutta altezza', 'Olgiata, Roma: il bagno della villa a lavori finiti.'),
         sezioni=[
             ('costo-ristrutturazione-villa', 'Quanto costa ristrutturare una villa',
              TAB([('Interni chiavi in mano (impianti, bagni, posa, pitture)', 'da 600 a 1.000 € al m² + IVA'),
-                  ('Bagno completo fino a 5 m²', 'da 5.500 € + IVA'),
+                  ('Bagno completo fino a 5 m²', 'da 6.000 € + IVA'),
                   ('Facciata di 250 m²: ripristino e pittura, con ponteggio e sicurezza', 'circa ' + eur(round(F_VILLA[0], -2)) + ' + IVA'),
                   ('Facciata di 250 m² con cappotto termico da 12 cm', 'circa ' + eur(round(F_VILLA[1], -2)) + ' + IVA'),
                   ('Impermeabilizzazione del terrazzo senza demolire', 'da ' + eur(senza_mq) + ' al m² + IVA'),
