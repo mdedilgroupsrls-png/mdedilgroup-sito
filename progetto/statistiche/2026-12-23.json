@@ -1,0 +1,186 @@
+{
+ "data": "2026-12-23",
+ "finestra": "ultime 24 ore fino al 23/12/2026 23:50 (Roma)",
+ "nota": "eventi dai contatori s?e= delle prime 2 pagine (200 voci, conteggi da 6 in su); città parziali da s.txt (voci con almeno 5 richieste); comprendono anche le visite di Eugenio e di Claude. Giornata in crescita: case in legno 110 viste e 28 simulazioni, pagina del simulatore case in legno 17 viste, Home 76. Modelli più guardati A-Frame L, Flat House, A-Frame, Barn Double, Nord House. Arrivi: diretto 53, Google 52, Instagram 6 (ig), altro 6; visite a /case-in-legno da un link Facebook. Città: Roma, Milano, Castelfidardo (Marche), Verona, Grigioni (CH). Paesi esteri (JP, US, SG) in buona parte controlli automatici su file inesistenti (404).",
+ "eventi": {
+  "vista-case-in-legno": 110,
+  "vista-home": 76,
+  "arrivo-diretto": 53,
+  "arrivo-google": 52,
+  "simulazione-case-in-legno": 28,
+  "modello-a-frame-l": 19,
+  "scheda-casa-a-frame-l": 18,
+  "vista-simulatore-online-costi-case-in-legno": 17,
+  "modello-flat-house": 14,
+  "scheda-casa-flat-house": 12,
+  "modello-barn-double": 11,
+  "modello-nord-house": 11,
+  "modello-a-frame": 11,
+  "scheda-casa-a-frame": 10,
+  "modello-flat-house-1-5": 9,
+  "scheda-casa-flat-house-1-5": 9,
+  "scheda-casa-barn-double": 9,
+  "scheda-casa-nord-house": 9,
+  "modello-olivia": 8,
+  "vista-studio-tecnico": 8,
+  "vista-chi-siamo": 8,
+  "modello-siver": 8,
+  "vista-interior-design": 7,
+  "scheda-casa-olivia": 7,
+  "modello-norway": 7,
+  "scheda-casa-barn-mini": 7,
+  "modello-barn-house": 7,
+  "arrivo-altro": 6,
+  "scheda-casa-montblanc": 6,
+  "modello-barn-light": 6,
+  "scheda-casa-siver": 6,
+  "arrivo-ig": 6,
+  "scheda-casa-barn-house": 6,
+  "modello-barn-mini": 6,
+  "modello-fjord": 6,
+  "scheda-casa-norway": 6,
+  "modello-montblanc": 6
+ },
+ "citta_parziali": [
+  {
+   "e": "vista-case-in-legno",
+   "c": "Rome",
+   "r": "Lazio",
+   "n": "IT",
+   "count": 19
+  },
+  {
+   "e": "vista-case-in-legno",
+   "c": "?",
+   "r": "?",
+   "n": "IT",
+   "count": 13
+  },
+  {
+   "e": "arrivo-google",
+   "c": "?",
+   "r": "?",
+   "n": "IT",
+   "count": 10
+  },
+  {
+   "e": "vista-case-in-legno",
+   "c": "Milan",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 10
+  },
+  {
+   "e": "arrivo-google",
+   "c": "Rome",
+   "r": "Lazio",
+   "n": "IT",
+   "count": 9
+  },
+  {
+   "e": "vista-home",
+   "c": "Milan",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 8
+  },
+  {
+   "e": "vista-home",
+   "c": "?",
+   "r": "?",
+   "n": "IT",
+   "count": 8
+  },
+  {
+   "e": "vista-home",
+   "c": "Rome",
+   "r": "Lazio",
+   "n": "IT",
+   "count": 7
+  },
+  {
+   "e": "arrivo-google",
+   "c": "Milan",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 6
+  },
+  {
+   "e": "scheda-casa-a-frame",
+   "c": "Castelfidardo",
+   "r": "The Marches",
+   "n": "IT",
+   "count": 6
+  },
+  {
+   "e": "vista-case-in-legno",
+   "c": "Li Curt",
+   "r": "Grisons",
+   "n": "CH",
+   "count": 6
+  },
+  {
+   "e": "modello-a-frame",
+   "c": "Castelfidardo",
+   "r": "The Marches",
+   "n": "IT",
+   "count": 6
+  },
+  {
+   "e": "arrivo-diretto",
+   "c": "Milan",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 6
+  },
+  {
+   "e": "modello-a-frame-l",
+   "c": "Verona",
+   "r": "Veneto",
+   "n": "IT",
+   "count": 5
+  }
+ ],
+ "pagine_browser": {
+  "/case-in-legno": 121,
+  "/": 90,
+  "/simulatore-online-costi-case-in-legno": 13,
+  "/studio-tecnico": 11,
+  "/chi-siamo": 9,
+  "/interior-design": 7,
+  "/iva-agevolata-10-ristrutturazione": 7,
+  "/progettazione-case-in-legno-su-misura": 6,
+  "/infissi-serramenti": 6,
+  "/case-in-legno-difetti-costi-permessi-durata": 6,
+  "/servizi": 5,
+  "/simulatore-online-costi-ristrutturazioni-esterni": 5,
+  "/ristrutturazione-cucina-roma": 5,
+  "/simulatore-online-costi-infissi-tapparelle-zanzariere": 4,
+  "/ristrutturazioni-esterni": 4,
+  "/infissi-pvc-finto-legno-corso-trieste": 4,
+  "/bonus-casa-50-pagare-entro-31-dicembre-2026": 4,
+  "/ristrutturazioni-interni": 4,
+  "/facciata-ventilata-gres-porcellanato-roma-eur": 3,
+  "/case-in-legno-prefabbricate-come-sono-fatte": 3,
+  "/cappotto-termico-roma": 3,
+  "/ristrutturazione-bagno-roma": 3,
+  "/detrazioni-ristrutturazione-infissi-2026": 3,
+  "/simulatore-online-costi-ristrutturazioni-interni": 2
+ },
+ "paesi_browser": {
+  "IT": 231,
+  "JP": 92,
+  "US": 48,
+  "SG": 12,
+  "CN": 12,
+  "GB": 9,
+  "CH": 8,
+  "DE": 6,
+  "EG": 5,
+  "AR": 4,
+  "LT": 4,
+  "HK": 4,
+  "PK": 3
+ },
+ "errori": "richieste automatiche a file inesistenti (traffic-advice 7, swagger.json, env.json, runtime-config.json, .map, img/scheda- 2 ciascuno): tutte 404; nessun errore sulle pagine."
+}
