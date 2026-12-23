@@ -162,7 +162,7 @@
           iban: atob('Mzc2NjEwMDAwMDAxMDQyOTM5NjAzMEk0M1RJ').split('').reverse().join('') };
       },
       note: ['Preventivo indicativo calcolato con il listino prezzi 2027 di MD Edil Group in base alle quantità indicate dal cliente. Prezzi IVA esclusa: l’IVA si applica con l’aliquota di legge.',
-        'Il prezzo definitivo viene confermato dopo il sopralluogo, con le misure prese dai nostri tecnici, e con la firma del contratto. Sopralluogo e preventivo sono gratuiti.',
+        'Il prezzo può variare in base a rivestimenti, accessori, livello delle rifiniture e stato della casa. Il prezzo definitivo viene confermato dopo il sopralluogo, con le misure prese dai nostri tecnici, e con la firma del contratto. Sopralluogo e preventivo sono gratuiti.',
         'Esclusa la fornitura di pavimenti, rivestimenti, sanitari, rubinetteria, porte, termosifoni, caldaie, condizionatori e accessori, che sceglierai con noi (nel bagno chiavi in mano sono compresi i materiali che restano murati). Infissi esclusi.',
         'Tutti i lavori sono eseguiti dai nostri tecnici abilitati e gli impianti sono consegnati con la dichiarazione di conformità prevista dal D.M. 37/08.']
     }
