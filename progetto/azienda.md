@@ -76,3 +76,8 @@ MD Edil Group vende ristrutturazioni di classe **premium / lusso** e cerca clien
 - **Case in legno – sopralluogo** (Eugenio, 27/10/2026): per le case in legno il preventivo (simulato e definitivo) è gratuito, il **sopralluogo non è gratuito**. Mai scrivere "sopralluogo gratuito" per le case in legno.
 - **Case in legno – materiali e norme** (Eugenio, 29/10/2026): tutti i materiali usati hanno la marcatura CE europea; le strutture sono progettate come abitazioni residenziali secondo le norme europee e italiane (NTC 2018, Eurocodici) per essere presentate al Genio Civile. Non è una certificazione dell'impresa (niente ISO/SOA).
 - **Case in legno – tutela decennale** (Eugenio, 29/10/2026): per le abitazioni in legno a uso permanente vale la responsabilità decennale del costruttore (art. 1669 Codice Civile); garanzie di materiali, impianti e finiture nel contratto. Testo approvato nella sezione `#tutela-decennale-casa-in-legno`.
+
+## Cosa facciamo e cosa no (Eugenio, 24/12/2026)
+- **Sì**: ristrutturazioni complete; bagno o cucina completi; ristrutturazioni parziali (rasatura e pittura, posa dei pavimenti, impermeabilizzazione del terrazzo anche senza demolizione).
+- **No**: manutenzione, riparazioni e piccoli interventi singoli di idraulica, elettricità o altre piccole lavorazioni.
+- L'assistente del sito (Sofia, ancora in prova) segue questa regola e, 10 secondi dopo una risposta, propone una volta sola il sopralluogo gratuito con il link WhatsApp.
