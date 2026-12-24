@@ -67,14 +67,20 @@
     pronto.catch(function () { pronto = null; });
     return pronto;
   }
-  // invito al sopralluogo 10 secondi dopo l'ultima risposta, se il cliente è fermo: una volta sola (Eugenio, 24/12/2026)
+  // invito 10 secondi dopo l'ultima risposta, se il cliente è fermo: una volta sola (Eugenio, 24/12/2026)
   var timer = 0, invitato = false, ultima = '';
   function invita() {
     if (invitato || chat.hidden) return;
     if (inp.value.trim()) return aspetta();
     invitato = true; var fondo = msg.scrollHeight - msg.scrollTop - msg.clientHeight < 40;
+    // case in legno: niente sopralluogo, si passa allo studio tecnico (Eugenio, 24/12/2026)
+    if (window.Sofia.eLegno()) {
+      add('lei', 'Ti serve altro? Per sapere come si gestisce il tuo caso, puoi chiedere al nostro studio tecnico.');
+      link(window.Sofia.WAL + encodeURIComponent('\nLa mia domanda sul sito: ' + ultima), 'Scrivi allo studio tecnico');
+    } else {
     add('lei', 'Ti serve altro? Se vuoi, puoi fissare un sopralluogo gratuito: scrivici su WhatsApp e ci accordiamo su giorno e ora.');
     link(WA + '?text=' + encodeURIComponent('Buongiorno, vorrei fissare un sopralluogo.\nLa mia domanda sul sito: ' + ultima), 'Fissa un sopralluogo su WhatsApp');
+    }
     if (fondo) msg.scrollTo({ top: msg.scrollHeight, behavior: 'smooth' });
   }
   function aspetta() { clearTimeout(timer); if (ultima && !invitato) timer = setTimeout(invita, ATTESA); }
@@ -84,7 +90,7 @@
       var x = window.Sofia.rispondi(testo);
       // nel contatore va solo l'argomento della risposta, mai il testo scritto dal cliente
       stat(!x ? 'senza-risposta' : x.q ? 'su-' + x.q.toLowerCase().normalize('NFD').replace(/[^a-z0-9]+/g, '-').slice(0, 44) : 'risposta');
-      x = x || { a: 'Non ho trovato questa risposta nelle nostre pagine. Prova a scriverlo in un altro modo, oppure chiedi al nostro team su WhatsApp.', u: WA, t: 'Scrivi su WhatsApp' };
+      x = x || (window.Sofia.eLegno() ? window.Sofia.INFO_L : null) || { a: 'Non ho trovato questa risposta nelle nostre pagine. Prova a scriverlo in un altro modo, oppure chiedi al nostro team su WhatsApp.', u: WA, t: 'Scrivi su WhatsApp' };
       add('lei', x.a); if (x.u) link(x.u, x.t);
       msg.scrollTop = mio.offsetTop - 12;
       if (x.q && !/wa\.me/.test(x.u || '')) { ultima = testo; aspetta(); }
