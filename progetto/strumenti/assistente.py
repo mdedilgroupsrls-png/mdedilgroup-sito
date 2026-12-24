@@ -48,7 +48,7 @@ for m in re.finditer(r'href="(/case-in-legno\?modello=[^"]+)".*?<h3>(.*?)</h3><d
 # risposte approvate da Eugenio (documento "Assistente del sito")
 WA='https://wa.me/393282145266'
 def x(k,q,a,u='',t='',**e): K.append(dict(k=k,q=q,a=a,u=u,t=t,s='',**e))
-x('sopralluogo appuntamento visita richiedere prenotare vorrei fissare','Vorrei un sopralluogo','Volentieri: sopralluogo e preventivo sono gratuiti. Scrivici su WhatsApp indicando zona, tipo di lavoro e metri quadrati: ti risponderà una persona del nostro team.',WA,'Scrivi su WhatsApp')
+x('sopralluogo appuntamento visita richiedere prenotare vorrei fissare','Vorrei un sopralluogo','Volentieri. Per ristrutturazioni di interni ed esterni, infissi e serramenti sopralluogo e preventivo sono gratuiti: scrivici su WhatsApp indicando zona, tipo di lavoro e metri quadrati.\n\nPer le case in legno, invece, ti dà tutte le informazioni il nostro studio tecnico.',WA,'Scrivi su WhatsApp')
 x('preventivo richiedere fare ricevere','Vorrei un preventivo','Il preventivo è gratuito. Scrivici su WhatsApp indicando zona, tipo di lavoro e metri quadrati, oppure calcola una prima stima con i simulatori del sito.',WA,'Scrivi su WhatsApp')
 x('persona parlare operatore telefono numero contatto contattare chiamare whatsapp email','Come vi contatto?','Puoi chiamarci o scriverci su WhatsApp al +39 328 214 5266.',WA,'Scrivi su WhatsApp')
 x('dove sede indirizzo ufficio trovate siete','Dove siete?','Siamo a Roma in Via Po 22 e a Monterotondo in Via Monti Lepini 9.',S+'chi-siamo','Chi siamo')
@@ -96,6 +96,8 @@ pe('dura durata vale validita scadenza scade permesso costruire valido anni iniz
 pe('muro portante aprire apertura abbattere porta vano','Posso aprire un muro portante?','Sì, ma è un lavoro strutturale: servono il progetto di un tecnico abilitato, la SCIA e la pratica sismica prevista dalla Regione. Di solito si inserisce una cerchiatura in acciaio.',N('22'),T+'art. 22')
 # niente condizioni che cambiano il prezzo, niente rimandi "in questa pagina" (richiesta di Eugenio)
 for k in K:
+    if k['q'] in ('Il sopralluogo si paga?','Il sopralluogo è gratuito?'): # case in legno escluse (Eugenio, 24/12/2026)
+        k['a']='Per ristrutturazioni di interni ed esterni, infissi e serramenti no: sopralluogo e preventivo sono gratuiti.\n\nPer le case in legno il sopralluogo non è gratuito e si concorda con il nostro studio tecnico.'
     if k['q']=='Quanto costa ristrutturare un bagno a Roma?':
         # REGOLA di Eugenio 24/12/2026: 6.000 € + IVA, come simulatore e pagine
         k['a']='Il rifacimento completo del bagno costa da 6.000 € + IVA, per un bagno fino a 5 m². Per un bagno più grande si aggiungono 350 € + IVA per ogni m² in più.\n\nSono compresi tutti i lavori e i materiali che restano murati, come tubazioni, massetto e impermeabilizzazione. Piastrelle, sanitari, rubinetteria, piatto e box doccia e accessori li scegli tu e sono a parte.'

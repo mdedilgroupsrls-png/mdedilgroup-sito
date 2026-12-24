@@ -73,13 +73,13 @@ PAGINE = [
                'Quando hai finito scarichi la stima in PDF o ce la mandi su WhatsApp: verifichiamo il terreno e prepariamo il preventivo definitivo. Realizziamo case in legno in tutta Italia.'],
         passi=[('Il modello', 'Scegli la casa dal catalogo: per ognuna vedi metri quadri, planimetria e prezzo di partenza.'),
                ('Gli optional', 'Aggiungi o togli le voci che ti servono e tocca il nome di ognuna per leggere cosa comprende.'),
-               ('Preventivo e terreno', 'Mandaci la stima: il prezzo definitivo arriva dopo il sopralluogo, la verifica del terreno e il progetto.')],
+               ('Preventivo e terreno', 'Mandaci la stima: il prezzo definitivo arriva dopo la verifica del terreno e il progetto con il nostro studio tecnico.')],
         guida=('#la-casa', 'Come sono fatte le nostre case in legno: materiali, isolamento e modelli'),
         breve='Configura la tua casa: scegli il modello e gli optional, il totale si aggiorna subito, IVA inclusa.',
         faq=[('Da dove vengono i prezzi?', 'Sono i prezzi del listino delle nostre case in legno chiavi in mano, IVA inclusa, aggiornati per ogni modello e per ogni optional.'),
              ('Dove costruite le case in legno?', 'In tutta Italia: nel simulatore scegli anche la provincia del terreno.'),
              ('Il simulatore è gratuito?', 'Sì, è gratuito e non serve registrarsi. La stima resta sul tuo dispositivo finché non decidi tu di mandarcela.'),
-             ('Il prezzo è definitivo?', 'No, è una stima indicativa. Il preventivo definitivo si ottiene dopo il sopralluogo, la verifica del terreno e il progetto.')],
+             ('Il prezzo è definitivo?', 'No, è una stima indicativa. Il preventivo definitivo si ottiene dopo il sopralluogo, la verifica del terreno e il progetto. Il sopralluogo per le case in legno non è gratuito: si concorda con lo studio tecnico.')],
         servizio='Simulatore dei prezzi di case in legno prefabbricate chiavi in mano in tutta Italia', zona=['Italia']),
 ]
 

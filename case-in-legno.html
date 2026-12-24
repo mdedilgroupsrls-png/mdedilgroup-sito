@@ -169,7 +169,7 @@ h2{font-size:clamp(26px,2.6vw,38px);line-height:1.12}
 <p class="eyebrow">Simulatore case in legno</p>
 <h1>Catalogo case in legno e case prefabbricate: componi la tua, voce per voce</h1>
 </div>
-<p>Il catalogo completo delle nostre case in legno: scegli il modello e guarda la sua planimetria, poi aggiungi o togli gli optional. Tocca il nome di ogni voce per leggere cosa comprende. Il totale si aggiorna subito; il preventivo definitivo arriva dopo il sopralluogo. <a href="#la-casa">Scopri come sono fatte le nostre case ↓</a> · <a href="#villaggi">Campeggi e villaggi in legno: guarda i video ↓</a></p>
+<p>Il catalogo completo delle nostre case in legno: scegli il modello e guarda la sua planimetria, poi aggiungi o togli gli optional. Tocca il nome di ogni voce per leggere cosa comprende. Il totale si aggiorna subito; il preventivo definitivo arriva dopo la verifica del terreno e il progetto. <a href="#la-casa">Scopri come sono fatte le nostre case ↓</a> · <a href="#villaggi">Campeggi e villaggi in legno: guarda i video ↓</a></p>
 </section>
 
 <div class="m3d" style="margin-top: 8px; margin-bottom: 56px">
@@ -213,7 +213,7 @@ h2{font-size:clamp(26px,2.6vw,38px);line-height:1.12}
 <div class="mm" id="sMq"></div>
 <ul id="sList"></ul>
 <div class="tot"><span>Totale indicativo</span><b id="sTot">–</b></div>
-<p class="note">Prezzi 2027, IVA inclusa. <b>Stima indicativa, non vincolante.</b> Il preventivo definitivo si ottiene solo dopo il sopralluogo, la verifica del terreno e il progetto. Le lavorazioni non presenti nel simulatore saranno quotate a parte.</p>
+<p class="note">Prezzi 2027, IVA inclusa. <b>Stima indicativa, non vincolante.</b> Il preventivo definitivo si ottiene solo dopo il sopralluogo, la verifica del terreno e il progetto. Per le case in legno il sopralluogo non è gratuito e si concorda con il nostro studio tecnico. Le lavorazioni non presenti nel simulatore saranno quotate a parte.</p>
 <a class="cta" id="sWa" href="https://wa.me/393282145266" target="_blank" rel="noopener">INVIA LA STIMA SU WHATSAPP</a>
 <a class="cta alt" href="/#contatti">RICHIEDI IL PREVENTIVO</a>
 </aside>
@@ -380,7 +380,7 @@ kit:`<p>Struttura della casa scelta nel catalogo, comprende:</p><ul>
 <li>sottofondo del pavimento in pannelli OSB da 22 mm</li></ul>
 <p>I materiali delle pareti interne e delle finiture interne non sono inclusi nel kit della casa. La scala non è inclusa nell’offerta base. La vernice per la facciata esterna è fornita dal committente. Il costo della verniciatura della facciata non è incluso nell’offerta base: viene pagata separatamente in base alla superficie effettivamente verniciata, al prezzo di 4,5 € al metro quadrato.</p>`,
 mont:`<p>Si paga inoltre l’alloggio della squadra di montatori composta da 3–4 persone.</p><p>Incluso: montaggio del telaio portante, montaggio dell’impermeabilizzazione, montaggio della facciata esterna (metallo + legno), montaggio delle finestre, montaggio delle porte, montaggio dell’isolamento termico e della barriera al vapore, montaggio della rete di protezione contro i roditori.</p><p>Il montaggio delle pareti interne si paga separatamente in base alla superficie; il costo per il montaggio di 1 m² di pareti è di 35 € al metro quadrato.</p>`,
-fond:m=>`<p>Platea di fondazione in cemento armato, altezza 30 cm, calcolata sulla superficie coperta della casa: ${fmtN(copTot(m))} m² × ${FOND} €/m².</p>${st.aum&&m.p[9]!=null&&m.lw?`<p>Comprende i m² in più dell’aumento della lunghezza: ${st.aum} ${st.aum>1?'moduli':'modulo'} × 1,30 m × ${m.lw.toLocaleString('it-IT')} m di larghezza = ${fmtN(st.aum*m.lw*1.3)} m².</p>`:''}<p>Costo stimato: la cifra finale si conferma dopo il sopralluogo e la verifica del terreno.</p>`,
+fond:m=>`<p>Platea di fondazione in cemento armato, altezza 30 cm, calcolata sulla superficie coperta della casa: ${fmtN(copTot(m))} m² × ${FOND} €/m².</p>${st.aum&&m.p[9]!=null&&m.lw?`<p>Comprende i m² in più dell’aumento della lunghezza: ${st.aum} ${st.aum>1?'moduli':'modulo'} × 1,30 m × ${m.lw.toLocaleString('it-IT')} m di larghezza = ${fmtN(st.aum*m.lw*1.3)} m².</p>`:''}<p>Costo stimato: la cifra finale si conferma dopo la verifica del terreno e il progetto.</p>`,
 lam:`<p>Laminazione delle finestre color antracite (è possibile la laminazione in altri colori).</p>`,
 sol:`<p>Tonalizzazione del vetro “Solar”.</p>`,
 par:`<p>Montaggio delle pareti divisorie secondo il progetto di base, posa dell’isolante e rivestimento interno di tutte le pareti. Il rivestimento può essere in <b>legno di abete</b> (perline, profilo tatranský), in <b>cartongesso</b> oppure in altri materiali, in base alle tue esigenze. Il prezzo include la manodopera e tutti i materiali necessari: travi in legno, isolante spessore 100 mm, membrana barriera al vapore e il rivestimento scelto tra abete e cartongesso; per altri tipi di rivestimento ti prepariamo un preventivo dedicato. Nel bagno viene effettuata la preparazione delle pareti e del pavimento ed è <b>inclusa la posa delle piastrelle</b> a pavimento e a parete.</p><p>Esclusioni dal prezzo: il costo delle piastrelle non è incluso; le piastrelle sono fornite dal cliente. La posa di piastrelle negli altri ambienti può essere effettuata previo accordo supplementare, a 39 €/m². La tinteggiatura delle pareti e i materiali per la pittura non sono inclusi. La vernice è fornita dal cliente. La tinteggiatura viene pagata separatamente in base alla superficie effettivamente verniciata, alla tariffa di 10 €/m². Qualsiasi modifica al tipo di finitura sarà concordata separatamente.</p>`,
@@ -687,7 +687,7 @@ addEventListener('hashchange',apriCasa);
   breve: function () { var d = window.MDCasaPdf; return 'Buongiorno, ho fatto la simulazione per ' + (d.n > 1 ? d.n + ' case in legno ' : 'la casa in legno ') + d.modello + ' sul vostro sito.\nTotale indicativo: ' + document.getElementById('sTot').textContent + ' (IVA inclusa). Vi invio qui il preventivo in PDF.'; },
   pdf: function () { var d = window.MDCasaPdf; return { tipo: 'Casa in legno prefabbricata', iva: 'IVA inclusa', info: d.info, sezioni: [{ t: 'Casa in legno e lavorazioni scelte', righe: d.righe }], totale: d.totale, note: [
     'Preventivo indicativo calcolato con il listino prezzi 2027 di MD Edil Group per le case in legno, in base al modello e alle lavorazioni scelte dal cliente. Prezzi IVA inclusa.',
-    'Il prezzo definitivo viene confermato dopo il sopralluogo, la verifica del terreno e il progetto, e con la firma del contratto. Il preventivo è gratuito.',
+    'Il prezzo definitivo viene confermato dopo il sopralluogo, la verifica del terreno e il progetto, e con la firma del contratto. Il preventivo è gratuito; il sopralluogo non è gratuito e si concorda con il nostro studio tecnico.',
     'Le voci indicate "da concordare" si definiscono insieme, in base al luogo del cantiere.'] }; } });</script>
 <script>if(location.hash==="#simulatore"){addEventListener("load",function(){var e=document.getElementById("simulatore");if(e)e.scrollIntoView()})}</script>
 <script src="/js/sicurezza.js" defer></script>

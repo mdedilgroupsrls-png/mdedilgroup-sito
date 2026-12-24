@@ -17,7 +17,7 @@
   const STUDIO = { a: 'Per questa domanda sulle pratiche edilizie è meglio il nostro studio tecnico: scrivici su WhatsApp con qualche dettaglio sulla casa e ti risponde una persona.', u: WA, t: 'Scrivi allo studio tecnico' };
   const STOP = new Set('a ad al allo alla ai agli alle da dal dalla dai dalle di del dello della dei degli delle in nel nella nei nelle con su sul sulla sui per tra fra il lo la i gli le un uno una e ed o od che chi cui non si ci vi mi ti ne se ma come anche piu molto poco questo questa quello quella mio mia tuo tua vostro vostra vostri vostre nostro nostra sono sei siete essere avere ho hai ha abbiamo avete hanno e\' puo posso puoi potete possono fare fate faccio fa fai vorrei voglio volevo sapere dirmi dire cosa cos quale quali buongiorno ciao salve grazie prego scusi quanto quanta quanti quante costa costano costo costi costerebbe viene prezzo prezzi spesa spendere pagare euro circa solo roma serve servono ogni unica singola lavorazione rifare rifacimento nuovo nuova nuovi nuove cambiare cambio sostituire comprare devo fatto fatti funziona bisogna occorre necessario italia legge regolamento avviene metro metri quadro quadri quadrato quadrati mq m2'.split(' '));
   const norm = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/m²/g, 'mq').replace(/[’'`]/g, ' ')
-    .replace(/\b(ingresso|in gres|gress?|gré?s) ?(porcellanato|porcelanato)\b/g, 'gres porcellanato').replace(/carton ?gesso/g, 'cartongesso').replace(/aria condizionata|condizionator\w*|climatizzator\w*|climatizzazion\w*|\bclima\b|\bsplit\b/g, 'clima')
+    .replace(/\b(ingresso|in gres|gress?|gré?s) ?(porcellanato|porcelanato)\b/g, 'gres porcellanato').replace(/\bsopral+u?ogh?[oi]\b/g, 'sopralluogo').replace(/carton ?gesso/g, 'cartongesso').replace(/aria condizionata|condizionator\w*|climatizzator\w*|climatizzazion\w*|\bclima\b|\bsplit\b/g, 'clima')
     .replace(/chiavi in mano/g, 'chiaviinmano').replace(/a[ -]?frame/g, 'aframe').replace(/corrimano|ringhier\w+/g, 'ringhiera').replace(/porte?[ -]?finestr\w+/g, 'infissi').replace(/[^a-z0-9]+/g, ' ').trim();
   const SIN = { pittura: 'pittur tinteggi imbianc vernic dipin tint', pavimento: 'paviment mattonell piastrell gres porcellanat ceramic', rivestimento: 'rivestiment', infissi: 'infiss finestr serrament', posa: 'posa posar posat mont install mett', demolizione: 'demoliz demolir rimozion rimuov smont togli abbatt butt smaltiment', elettrico: 'elettric corrent', punto: 'presa prese luc punt', caldaia: 'caldai', termosifone: 'termosifon radiator calorifer', bagno: 'bagn', cucina: 'cucin', tramezzo: 'tramezz divisor', parete: 'paret mur', battiscopa: 'battiscop zoccolin', terrazzo: 'terrazz balcon lastric', facciata: 'facciat condomin palazz', cappotto: 'cappott', ponteggio: 'ponteggi impalcatur', casa: 'cas appartament', legno: 'legn', prefabbricata: 'prefabbricat', parquet: 'parquet laminat', intonaco: 'intonac', rasatura: 'rasatur rasar stucc', massetto: 'massett sottofond', porta: 'port', permesso: 'permess autorizzazion', detrazione: 'detrazion bonus agevolazion sgrav', ristrutturazione: 'ristruttur', fondazione: 'fondazion plate', preventivo: 'preventiv', sopralluogo: 'sopralluog', impermeabilizzazione: 'impermeabil infiltraz', garanzia: 'garanz', isolamento: 'isolament isolant isolan coibent', villa: 'vill', tempo: 'temp dur giorn mes settiman', idraulico: 'idraulic idric acqu', gas: 'gas', scorrevole: 'scorrevol', zanzariera: 'zanzarier', tapparella: 'tapparell avvolgibil', pratica: 'pratic' };
   const ST = {}; for (const k in SIN) SIN[k].split(' ').forEach(r => ST[r] = k);
@@ -32,7 +32,7 @@
     for (const w in n) IDF[w] = Math.log(1 + D.length / n[w]);
   }
   const euro = n => n.toLocaleString('it-IT', { useGrouping: 'always', minimumFractionDigits: n % 1 ? 2 : 0, maximumFractionDigits: 2 }) + ' €';
-  function rispondi(testo) {
+  function cerca(testo) {
     const q = norm(testo), W = tok(testo);
     if (/^(ciao|salve|buon ?giorno|buona ?sera|hey|ehi)( sofia)?$/.test(q)) return { a: 'Ciao, sono Sofia. Chiedimi pure di prezzi, lavori, case in legno e infissi.' };
     if (/^(ok |va bene |perfetto )?(grazie|perfetto|ok|va bene)( mille| tante)?$/.test(q)) return { a: 'Grazie a te. Se vuoi un sopralluogo gratuito, scrivici su WhatsApp.', u: WA, t: 'Scrivi su WhatsApp' };
@@ -85,5 +85,25 @@
     const prezzo = /€/.test(k.a) && !k.fisco && !/sanzion/i.test(k.a);
     return { a: k.a + (prezzo ? '\n\n' + CONF : ''), u: k.u, t: k.t || 'Leggi la pagina', q: k.q };
   }
-  g.Sofia = { init, rispondi, CONF, WA };
+  // REGOLA di Eugenio 24/12/2026: case in legno = sopralluogo non gratuito e mai proposto da Sofia, si passa allo studio tecnico.
+  // Interni, esterni, infissi e serramenti: sopralluogo gratuito.
+  const WAL = WA + '?text=' + encodeURIComponent('Buongiorno, vorrei parlare con lo studio tecnico per una casa in legno.'), TL = 'Scrivi allo studio tecnico';
+  const CONF_L = 'È un prezzo generale, da verificare in base al progetto e al terreno. Per la conferma ti segue il nostro studio tecnico.';
+  const SOP_L = { a: 'Per le case in legno il sopralluogo non è gratuito e si concorda con il nostro studio tecnico.\n\nScrivi allo studio tecnico su WhatsApp, indicando il modello che ti interessa e dove si trova il terreno: ti spiega come si gestisce il tuo caso.', u: WAL, t: TL };
+  const INFO_L = { a: 'Per questa domanda sulle case in legno ti risponde il nostro studio tecnico: scrivici su WhatsApp con qualche dettaglio sulla casa e sul terreno.', u: WAL, t: TL };
+  const CASA_L = /\bcas(a|e|etta|ette) (prefabbricat[ae] )?(in |di )?legno\b|prefabbricat|\baframe\b|nordica|\bbarn\b/, ALTRO = /ristruttur|bagn[oi]|cucin|infiss|finestr|serrament|facciat|terrazz|balcon|cappott|appartament|condomin|pittur|tinteg|imbianc|tapparell|zanzarier|cartongess/;
+  let legno = false; // la conversazione riguarda una casa in legno
+  function rispondi(testo) {
+    const q = norm(testo), x = cerca(testo), k = x && x.q && D.map(d => d.k).find(k => k.q === x.q && k.u === x.u);
+    if (CASA_L.test(q)) legno = true; else if (ALTRO.test(q)) legno = false; else if (k && k.s && !/sopralluogo/.test(q)) legno = /^casa legno/.test(k.s);
+    if (!legno) {
+      if (!/sopralluogo/.test(q) || !/gratis|gratuit|\bpag|cost[aoi]|prezz|tariff/.test(q)) return x;
+      return { a: 'Per ristrutturazioni di interni ed esterni, infissi e serramenti sopralluogo e preventivo sono gratuiti: scrivici su WhatsApp e ci accordiamo.' + (ALTRO.test(q) ? '' : '\n\nPer le case in legno il sopralluogo non è gratuito e si concorda con il nostro studio tecnico.'), u: WA, t: 'Scrivi su WhatsApp', q: 'Il sopralluogo è gratuito?' };
+    }
+    if (/sopralluogo/.test(q) || x && /sopralluogo/i.test(x.q || '')) return SOP_L;
+    if (!x || x === NOPREZZO) return x ? INFO_L : null;
+    if (/^Grazie a te/.test(x.a)) return { a: 'Grazie a te. Per altre informazioni sulla tua casa in legno puoi scrivere al nostro studio tecnico.', u: WAL, t: TL };
+    return Object.assign({}, x, { a: x.a.replace(CONF, CONF_L) });
+  }
+  g.Sofia = { init, rispondi, CONF, WA, WAL, INFO_L, eLegno: () => legno };
 })(typeof window === 'undefined' ? globalThis : window);
