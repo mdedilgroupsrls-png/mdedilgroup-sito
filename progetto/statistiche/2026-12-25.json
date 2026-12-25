@@ -1,0 +1,174 @@
+{
+ "data": "2026-12-25",
+ "finestra": "ultime 24 ore fino al 25/12/2026 23:50 (Roma)",
+ "nota": "eventi dai contatori s?e= delle prime 2 pagine (200 voci, conteggi da 7 in su); città parziali da s.txt (voci con almeno 7 richieste); comprendono anche le visite di Eugenio e di Claude. Natale: case in legno 126 viste e 38 simulazioni (record recente), Home 96. Arrivi: Google 53, diretto 40, Instagram 16 (instagram 8 + ig 8), Facebook 9, ChatGPT 9. Modelli più guardati Olivia, Flat House, A-Frame L, Fjord, Flat House 1.5. Città: Roma, Milano, Catania, Vigonza (Veneto), Zurigo (Svizzera). Il traffico automatico da Hong Kong del 24/12 è sparito.",
+ "eventi": {
+  "vista-case-in-legno": 126,
+  "vista-home": 96,
+  "arrivo-google": 53,
+  "arrivo-diretto": 40,
+  "simulazione-case-in-legno": 38,
+  "modello-olivia": 25,
+  "scheda-casa-flat-house": 25,
+  "scheda-casa-olivia": 23,
+  "modello-flat-house": 21,
+  "modello-a-frame-l": 20,
+  "scheda-casa-a-frame-l": 19,
+  "scheda-casa-fjord": 18,
+  "modello-fjord": 17,
+  "scheda-casa-flat-house-1-5": 16,
+  "modello-flat-house-1-5": 16,
+  "modello-nord-house": 15,
+  "modello-barn-double": 14,
+  "scheda-casa-barn-double": 14,
+  "modello-montblanc": 12,
+  "vista-simulatore-online-costi-case-in-legno": 11,
+  "scheda-casa-montblanc": 11,
+  "modello-a-frame": 11,
+  "scheda-casa-a-frame": 9,
+  "modello-flat-double": 9,
+  "arrivo-facebook": 9,
+  "arrivo-chatgptcom": 9,
+  "modello-siver": 9,
+  "scheda-casa-flat-double": 8,
+  "modello-sherwood": 8,
+  "scheda-casa-siver": 8,
+  "arrivo-ig": 8,
+  "arrivo-instagram": 8,
+  "modello-barn-light": 7,
+  "scheda-casa-barn-light": 7,
+  "scheda-casa-sherwood": 7
+ },
+ "citta_parziali": [
+  {
+   "e": "vista-home",
+   "c": "Zurich",
+   "r": "Zurich",
+   "n": "CH",
+   "count": 14
+  },
+  {
+   "e": "vista-case-in-legno",
+   "c": "Rome",
+   "r": "Lazio",
+   "n": "IT",
+   "count": 11
+  },
+  {
+   "e": "vista-home",
+   "c": "?",
+   "r": "?",
+   "n": "IT",
+   "count": 10
+  },
+  {
+   "e": "vista-case-in-legno",
+   "c": "Milan",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 10
+  },
+  {
+   "e": "vista-case-in-legno",
+   "c": "Catania",
+   "r": "Sicily",
+   "n": "IT",
+   "count": 10
+  },
+  {
+   "e": "scheda-casa-flat-house",
+   "c": "Zurich",
+   "r": "Zurich",
+   "n": "CH",
+   "count": 9
+  },
+  {
+   "e": "vista-case-in-legno",
+   "c": "Zurich",
+   "r": "Zurich",
+   "n": "CH",
+   "count": 8
+  },
+  {
+   "e": "vista-case-in-legno",
+   "c": "?",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 8
+  },
+  {
+   "e": "vista-case-in-legno",
+   "c": "?",
+   "r": "?",
+   "n": "IT",
+   "count": 8
+  },
+  {
+   "e": "vista-home",
+   "c": "Milan",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 7
+  },
+  {
+   "e": "arrivo-diretto",
+   "c": "Milan",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 7
+  },
+  {
+   "e": "vista-case-in-legno",
+   "c": "Vigonza",
+   "r": "Veneto",
+   "n": "IT",
+   "count": 7
+  },
+  {
+   "e": "arrivo-google",
+   "c": "Vigonza",
+   "r": "Veneto",
+   "n": "IT",
+   "count": 7
+  },
+  {
+   "e": "arrivo-google",
+   "c": "?",
+   "r": "?",
+   "n": "IT",
+   "count": 7
+  }
+ ],
+ "pagine_browser": {
+  "/case-in-legno": 130,
+  "/": 99,
+  "/simulatore-online-costi-case-in-legno": 7,
+  "/chi-siamo": 7,
+  "/case-in-legno-prefabbricate-come-sono-fatte": 7,
+  "/preventivo-casa-in-legno-a-frame": 6,
+  "/ristrutturazioni-interni": 5,
+  "/servizi": 4,
+  "/case-in-legno-difetti-costi-permessi-durata": 4,
+  "/studio-tecnico": 4,
+  "/interior-design": 3,
+  "/quanto-costa-ristrutturare-casa-roma": 3,
+  "/progettazione-case-in-legno-su-misura": 3,
+  "/ristrutturazioni-esterni": 3,
+  "/infissi-serramenti": 3
+ },
+ "paesi_browser": {
+  "IT": 157,
+  "US": 58,
+  "CN": 22,
+  "CH": 10,
+  "KR": 10,
+  "FR": 8,
+  "SG": 8,
+  "JP": 7,
+  "DE": 6,
+  "ES": 5,
+  "BR": 5,
+  "IE": 3
+ },
+ "errori": "richieste automatiche a file inesistenti (meta.json 9, traffic-advice 4, security.txt 2, wp-admin 1): 404; nessun errore sulle pagine."
+}
