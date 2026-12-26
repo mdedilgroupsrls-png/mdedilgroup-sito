@@ -88,3 +88,5 @@ Ogni voce con prezzo (titolo che si apre) mostra in fondo il link visibile **"�
 - **Modulo `preventivo` (Home)** (Eugenio, 29/10/2026): campi obbligatori **nome, telefono ed email** (`name="email"`, `type="email"`: Netlify la usa anche come indirizzo di risposta nella notifica). Privacy aggiornata.
 
 - **Prezzo di ogni lavorazione con il suo link** (Eugenio, 24/11/2026): nella guida alle lavorazioni di interni ed esterni ogni voce ha il suo indirizzo (`#prezzo-<nome-voce>`, es. `/ristrutturazioni-interni#prezzo-punti-luce-e-prese`), il prezzo sotto il titolo, "🔗 Link a questa voce" e in cima a ogni gruppo l'elenco "Prezzi:" con i link; nel simulatore la descrizione di ogni voce mostra lo stesso prezzo e il link alla voce della guida. Lo fa `progetto/strumenti/guida_lavorazioni.js`.
+
+- **Home** (Eugenio, 26/12/2026): è già piena di informazioni; per ora non si aggiunge niente. Contenuti SEO nuovi nelle altre pagine e negli articoli.
