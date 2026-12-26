@@ -1,0 +1,210 @@
+{
+ "data": "2026-12-26",
+ "finestra": "ultime 24 ore fino al 26/12/2026 23:50 (Roma)",
+ "nota": "eventi dai contatori s?e= delle prime 2 pagine (200 voci, conteggi da 11 in su); città parziali da s.txt (voci con almeno 11 richieste); comprendono anche le visite di Eugenio e di Claude. Santo Stefano: giornata record, circa il triplo del 25/12: case in legno 359 viste e 138 simulazioni (+21 dalla pagina del simulatore), Home 300, 57 clic verso il modulo in Home, 6 pagine /grazie (moduli inviati). Arrivi: Google 152, diretto 94, Facebook 59, Instagram 35 (ig 21 + instagram 14). Modelli più guardati Fjord, Olivia, Nord House, Flat House 1.5, A-Frame L. Città: Milano, Roma, Bologna, Torino. Singapore 61 pagine da browser (probabile traffico automatico).",
+ "eventi": {
+  "vista-case-in-legno": 359,
+  "vista-home": 300,
+  "arrivo-google": 152,
+  "simulazione-case-in-legno": 138,
+  "arrivo-diretto": 94,
+  "arrivo-facebook": 59,
+  "vai-al-modulo-home": 57,
+  "modello-fjord": 54,
+  "scheda-casa-fjord": 53,
+  "scheda-casa-olivia": 50,
+  "modello-olivia": 49,
+  "scheda-casa-nord-house": 48,
+  "scheda-casa-flat-house-1-5": 47,
+  "modello-nord-house": 47,
+  "modello-flat-house-1-5": 43,
+  "scheda-casa-a-frame-l": 43,
+  "scheda-casa-flat-double": 43,
+  "modello-a-frame-l": 43,
+  "scheda-casa-montblanc": 42,
+  "modello-a-frame": 42,
+  "modello-flat-double": 42,
+  "modello-montblanc": 41,
+  "scheda-casa-flat-house": 40,
+  "vista-simulatore-online-costi-case-in-legno": 39,
+  "modello-flat-house": 39,
+  "scheda-casa-a-frame": 39,
+  "modello-barn-double": 38,
+  "scheda-casa-barn-double": 37,
+  "modello-siver": 36,
+  "scheda-casa-siver": 34,
+  "scheda-casa-norway": 28,
+  "modello-norway": 26,
+  "modello-sherwood": 22,
+  "scheda-casa-mini-barn-boutique": 21,
+  "arrivo-ig": 21,
+  "modello-mini-barn-boutique": 21,
+  "simulazione-simulatore-online-costi-case-in-legno": 21,
+  "scheda-casa-sherwood": 20,
+  "modello-barn-light": 17,
+  "vista-chi-siamo": 16,
+  "scheda-casa-barn-light": 16,
+  "arrivo-instagram": 14,
+  "vista-ristrutturazioni-interni": 12,
+  "vista-progettazione-case-in-legno-su-misura": 12,
+  "scheda-casa-barn-mini": 12
+ },
+ "citta_parziali": [
+  {
+   "e": "vista-case-in-legno",
+   "c": "?",
+   "r": "?",
+   "n": "IT",
+   "count": 44
+  },
+  {
+   "e": "vista-case-in-legno",
+   "c": "Milan",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 38
+  },
+  {
+   "e": "vista-home",
+   "c": "?",
+   "r": "?",
+   "n": "IT",
+   "count": 31
+  },
+  {
+   "e": "vista-home",
+   "c": "Rome",
+   "r": "Lazio",
+   "n": "IT",
+   "count": 29
+  },
+  {
+   "e": "vista-case-in-legno",
+   "c": "Rome",
+   "r": "Lazio",
+   "n": "IT",
+   "count": 29
+  },
+  {
+   "e": "vista-home",
+   "c": "Milan",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 20
+  },
+  {
+   "e": "vista-home",
+   "c": "?",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 19
+  },
+  {
+   "e": "simulazione-case-in-legno",
+   "c": "?",
+   "r": "?",
+   "n": "IT",
+   "count": 17
+  },
+  {
+   "e": "vista-case-in-legno",
+   "c": "?",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 16
+  },
+  {
+   "e": "vista-home",
+   "c": "Bologna",
+   "r": "Emilia-Romagna",
+   "n": "IT",
+   "count": 16
+  },
+  {
+   "e": "arrivo-google",
+   "c": "Milan",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 15
+  },
+  {
+   "e": "vista-case-in-legno",
+   "c": "Turin",
+   "r": "Piedmont",
+   "n": "IT",
+   "count": 15
+  },
+  {
+   "e": "vista-case-in-legno",
+   "c": "Bologna",
+   "r": "Emilia-Romagna",
+   "n": "IT",
+   "count": 14
+  },
+  {
+   "e": "simulazione-case-in-legno",
+   "c": "Milan",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 13
+  },
+  {
+   "e": "arrivo-diretto",
+   "c": "?",
+   "r": "?",
+   "n": "IT",
+   "count": 12
+  },
+  {
+   "e": "arrivo-google",
+   "c": "Rome",
+   "r": "Lazio",
+   "n": "IT",
+   "count": 12
+  },
+  {
+   "e": "simulazione-case-in-legno",
+   "c": "Rome",
+   "r": "Lazio",
+   "n": "IT",
+   "count": 11
+  }
+ ],
+ "pagine_browser": {
+  "/": 266,
+  "/case-in-legno": 252,
+  "/simulatore-online-costi-case-in-legno": 30,
+  "/chi-siamo": 15,
+  "/ristrutturazioni-interni": 10,
+  "/rifacimento-facciata-roma": 8,
+  "/studio-tecnico": 7,
+  "/case-in-legno-difetti-costi-permessi-durata": 7,
+  "/progettazione-case-in-legno-su-misura": 7,
+  "/interior-design": 6,
+  "/servizi": 6,
+  "/grazie": 6,
+  "/simulatore-online-costi-ristrutturazioni-interni": 6,
+  "/simulatore-online-costi-infissi-tapparelle-zanzariere": 4,
+  "/ristrutturazioni-esterni": 4,
+  "/preventivo-casa-in-legno-a-frame": 4,
+  "/serve-architetto-ristrutturare-casa": 2
+ },
+ "paesi_browser": {
+  "IT": 524,
+  "SG": 61,
+  "US": 50,
+  "NL": 23,
+  "CH": 13,
+  "IE": 9,
+  "DE": 6,
+  "BR": 4,
+  "ES": 3,
+  "GB": 3,
+  "CN": 3,
+  "FR": 2,
+  "AT": 2,
+  "PK": 2,
+  "RU": 2
+ },
+ "errori": "richieste automatiche a file inesistenti (meta.json 47, traffic-advice 12, /contact 2, apple-touch-icon-240x240 2): 404; nessun errore sulle pagine."
+}
