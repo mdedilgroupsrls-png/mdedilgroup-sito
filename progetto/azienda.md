@@ -53,7 +53,7 @@ MD Edil Group vende ristrutturazioni di classe **premium / lusso** e cerca clien
 ## Servizi
 - **Ristrutturazioni chiavi in mano** di appartamenti, ville, locali commerciali e strutture ricettive: demolizioni, opere murarie, impianti elettrici e idraulici, climatizzazione, rivestimenti, finiture.
 - **Ristrutturazioni esterne:** facciate, cappotto termico, coperture, balconi, lavori condominiali. Rivolte a **condomini** e **privati** (sul sito non si citano gli amministratori di condominio).
-- **Studio tecnico interno:** architetta abilitata per ogni tipo di pratica (rilievi, progetti, CILA/SCIA, direzione lavori); su richiesta anche un ingegnere esterno.
+- **Studio tecnico interno:** architetta abilitata per ogni tipo di pratica (rilievi, progetti, CILA/SCIA, direzione lavori); su richiesta anche un ingegnere esterno. Sul sito 4 sezioni (26/12/2026): Architetto e Interior Design, Ingegneria e progettazione strutturale, Pratiche edilizie e urbanistiche, Progettazione case prefabbricate in legno. Si può affidare anche solo la progettazione (prezzi al m² in `listino-prezzi.md`).
 - **Interior design** con progetto esecutivo completo e render 3D.
 - **Infissi e serramenti:** pagina `/infissi-serramenti` con simulatore (16/10/2026).
 - **Case in legno** (pagina da creare; esiste un configuratore separato, artifact "Case in Legno MD Edil Group").

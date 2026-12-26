@@ -242,3 +242,16 @@ Calcolati con i prezzi del simulatore esterni, + IVA, per m² di facciata; ponte
 - **Listino della pagina infissi, voci separate** (Eugenio, 24/11/2026): oltre a infissi, tapparelle e zanzariere, ogni lavorazione ha il suo titolo con link e prezzo "da" + IVA, senza misure: smontaggio vecchi infissi da 30 €, posa infissi da 140 €, smontaggio tapparelle da 25 €, posa tapparelle da 60 €, posa zanzariere da 50 €.
 - **Infissi: si scrive solo "da 149 €"** (Eugenio, 25/10/2026): senza IVA, senza "a pezzo", senza misure (mai "fino a 1 m²"). Nel listino della pagina infissi, nel title, nella descrizione per Google e nella domanda sul costo (`DA_INFISSI` in `progetto/strumenti/guida_lavorazioni.js`). Il simulatore **non si cambia**: la finestra più piccola resta 200 € (Eugenio). Coprifili e imbotti sono compresi nel prezzo.
 - **Bagno** (Eugenio, 24/12/2026): **6.000 € + IVA ovunque**, nel simulatore (fino a 5 m², poi 350 € al m²), nei testi e nelle descrizioni. I costi dei lavori veri (es. Porta Pia circa 6.500 €) restano quelli reali.
+
+## Progettazione dell’architetto (Eugenio, 26/12/2026) – prezzi 2027, + IVA, al m² della casa
+Sul sito in `/interior-design#listino-prezzi-progettazione-al-metro-quadro` (una voce con link per ogni livello) e nell’esempio per 80 m².
+
+| Livello | €/m² + IVA | 80 m² |
+|---|---|---|
+| Progettazione preliminare | 20 | 1.600 € |
+| Progettazione architettonica definitiva | 30 | 2.400 € |
+| Progettazione esecutiva completa | 50 | 4.000 € |
+| Interior design e render fotorealistici | 65 | 5.200 € |
+| Progettazione di lusso e arredi su misura | 100–150 | 8.000–12.000 € |
+
+Da confermare con Eugenio: se ogni livello comprende il precedente (sul sito l’esecutivo è "completo" e l’interior design comprende l’esecutivo); pratiche edilizie, direzione lavori e calcoli strutturali sono scritti come servizi a parte.
