@@ -1,0 +1,217 @@
+{
+ "data": "2026-12-27",
+ "finestra": "ultime 24 ore fino al 27/12/2026 23:50 (Roma)",
+ "nota": "eventi dai contatori s?e= delle prime 2 pagine (200 voci, conteggi da 9 in su); città parziali da s.txt (voci con almeno 9 richieste); comprendono anche le visite di Eugenio e di Claude. Domenica ancora alta: case in legno 329 viste e 129 simulazioni (100 + 29 dalla pagina del simulatore), Home 221. Arrivi: diretto 121, Google 114, Instagram 51 (instagram 29 + ig 22), Facebook 21, ChatGPT 15 (+11 aperture del simulatore con utm_source=chatgpt.com). Modelli più guardati Flat House 1.5, Fjord, Nord House, Montblanc, Flat Double. Città: Roma, Milano, Bologna, Torino, Venezia. 36 aperture di /case-in-legno con mcp_token (probabile link da newsletter o strumento esterno) e 20 dall'indirizzo mdedilgroup.netlify.app. US 134 e DE 81 pagine da browser con molti errori (probabili controlli automatici).",
+ "eventi": {
+  "vista-case-in-legno": 329,
+  "vista-home": 221,
+  "arrivo-diretto": 121,
+  "arrivo-google": 114,
+  "simulazione-case-in-legno": 100,
+  "vista-simulatore-online-costi-case-in-legno": 62,
+  "scheda-casa-flat-house-1-5": 45,
+  "modello-flat-house-1-5": 43,
+  "modello-fjord": 39,
+  "modello-nord-house": 39,
+  "scheda-casa-fjord": 38,
+  "scheda-casa-nord-house": 38,
+  "scheda-casa-montblanc": 37,
+  "scheda-casa-flat-double": 37,
+  "modello-montblanc": 37,
+  "modello-flat-double": 37,
+  "modello-flat-house": 30,
+  "scheda-casa-flat-house": 30,
+  "modello-a-frame-l": 30,
+  "arrivo-instagram": 29,
+  "simulazione-simulatore-online-costi-case-in-legno": 29,
+  "scheda-casa-a-frame-l": 28,
+  "scheda-casa-olivia": 27,
+  "modello-siver": 27,
+  "modello-olivia": 26,
+  "scheda-casa-mini-barn-boutique": 25,
+  "scheda-casa-siver": 25,
+  "modello-norway": 23,
+  "arrivo-ig": 22,
+  "modello-mini-barn-boutique": 22,
+  "scheda-casa-norway": 22,
+  "arrivo-facebook": 21,
+  "modello-barn-mini": 19,
+  "scheda-casa-sherwood": 19,
+  "modello-barn-double": 18,
+  "modello-sherwood": 18,
+  "scheda-casa-a-frame": 18,
+  "scheda-casa-barn-mini": 18,
+  "modello-a-frame": 17,
+  "scheda-casa-barn-double": 16,
+  "vai-al-modulo-home": 15,
+  "arrivo-chatgptcom": 15,
+  "vista-interior-design": 11,
+  "modello-barn-light": 9,
+  "vista-preventivo-casa-in-legno-a-frame": 9,
+  "scheda-casa-barn-max-height": 9
+ },
+ "citta_parziali": [
+  {
+   "e": "vista-case-in-legno",
+   "c": "Rome",
+   "r": "Lazio",
+   "n": "IT",
+   "count": 54
+  },
+  {
+   "e": "vista-home",
+   "c": "?",
+   "r": "?",
+   "n": "IT",
+   "count": 39
+  },
+  {
+   "e": "vista-case-in-legno",
+   "c": "?",
+   "r": "?",
+   "n": "IT",
+   "count": 36
+  },
+  {
+   "e": "vista-case-in-legno",
+   "c": "Milan",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 28
+  },
+  {
+   "e": "arrivo-diretto",
+   "c": "Rome",
+   "r": "Lazio",
+   "n": "IT",
+   "count": 25
+  },
+  {
+   "e": "vista-case-in-legno",
+   "c": "?",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 23
+  },
+  {
+   "e": "vista-simulatore-online-costi-case-in-legno",
+   "c": "Milan",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 18
+  },
+  {
+   "e": "simulazione-case-in-legno",
+   "c": "?",
+   "r": "?",
+   "n": "IT",
+   "count": 18
+  },
+  {
+   "e": "vista-home",
+   "c": "Rome",
+   "r": "Lazio",
+   "n": "IT",
+   "count": 17
+  },
+  {
+   "e": "arrivo-google",
+   "c": "?",
+   "r": "?",
+   "n": "IT",
+   "count": 17
+  },
+  {
+   "e": "vista-home",
+   "c": "?",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 16
+  },
+  {
+   "e": "arrivo-diretto",
+   "c": "?",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 14
+  },
+  {
+   "e": "vista-home",
+   "c": "Bologna",
+   "r": "Emilia-Romagna",
+   "n": "IT",
+   "count": 13
+  },
+  {
+   "e": "arrivo-diretto",
+   "c": "Milan",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 13
+  },
+  {
+   "e": "vista-case-in-legno",
+   "c": "Turin",
+   "r": "Piedmont",
+   "n": "IT",
+   "count": 13
+  },
+  {
+   "e": "vista-home",
+   "c": "Milan",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 12
+  },
+  {
+   "e": "arrivo-chatgptcom",
+   "c": "Milan",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 9
+  },
+  {
+   "e": "vista-case-in-legno",
+   "c": "Venice",
+   "r": "Veneto",
+   "n": "IT",
+   "count": 9
+  }
+ ],
+ "pagine_browser": {
+  "/": 199,
+  "/case-in-legno": 190,
+  "/simulatore-online-costi-case-in-legno": 42,
+  "/cappotto-termico-roma": 12,
+  "/ristrutturazioni-esterni": 9,
+  "/interior-design": 8,
+  "/studio-tecnico": 7,
+  "/chi-siamo": 7,
+  "/facciata-ventilata-gres-porcellanato-roma-eur": 6,
+  "/ristrutturazioni-interni": 6,
+  "/ristrutturazione-cucina-roma": 5,
+  "/infissi-serramenti": 4,
+  "/simulatore-online-costi-infissi-tapparelle-zanzariere": 4,
+  "/ristrutturazione-bagno-roma": 4,
+  "/case-in-legno-difetti-costi-permessi-durata": 4,
+  "/servizi": 4,
+  "mdedilgroup.netlify.app/case-in-legno": 20
+ },
+ "paesi_browser": {
+  "IT": 403,
+  "US": 134,
+  "DE": 81,
+  "NL": 10,
+  "GB": 9,
+  "BR": 9,
+  "SG": 9,
+  "CH": 8,
+  "CN": 8,
+  "BE": 8,
+  "FR": 6,
+  "UA": 5,
+  "KR": 4,
+  "IE": 4
+ },
+ "errori": "richieste automatiche a file inesistenti (meta.json 40, traffic-advice 12, apple-touch-icon-240x240 10): 404; nessun errore sulle pagine."
+}
