@@ -179,7 +179,7 @@ VOCI = [
     ),
     dict(
         file='rifacimento-facciata-roma', madre='ristrutturazioni-esterni', nome_madre='Ristrutturazioni esterni', briciola='FACCIATE',
-        title='Costo rifacimento facciata a Roma: prezzi al m² 2026 | MD Edil Group',
+        title='Costo rifacimento facciata a Roma: prezzi al m² 2027 | MD Edil Group',
         desc='Rifacimento della facciata a Roma da %s a %s al m² + IVA: ripristino, intonaco o cappotto termico. Esempi per condominio di 5 piani e villa calcolati con il nostro simulatore.' % (eur(parz), eur(capLR)),
         ey='RISTRUTTURAZIONI ESTERNI · FACCIATE',
         h1='Rifacimento della facciata a Roma: costi al m², lavori ed esempi per condomini e ville',
@@ -350,6 +350,9 @@ VOCI = [
             ('cucine-ristrutturate-roma', 'Le cucine che abbiamo ristrutturato',
              FIG('/img/lavoro-19.webp', 'Cucina lineare in legno con top effetto marmo nero e luce LED ristrutturata a Roma Porta Pia', 'Cucina lineare con top effetto marmo nero e taglio di luce LED a Porta Pia, Roma.') +
              P('Altre cucine e ambienti finiti sono nella galleria della pagina <a href="/ristrutturazioni-interni">ristrutturazione casa a Roma</a>.')),
+            ('video-ristrutturazione-cucina-roma', 'Il video: quanto costa rifare la cucina a Roma',
+             P('In 30 secondi gli impianti da fare prima dei mobili e il prezzo di partenza di una cucina completa, con i prezzi 2027 del nostro simulatore. Le immagini sono render di progetto del nostro interior design.')
+             + '<video controls playsinline preload="none" poster="/img/social-cucina-roma-copertina.jpg" width="1080" height="1920" aria-label="Video: quanto costa rifare la cucina a Roma, impianti e prezzi" style="display: block; width: 100%; max-width: 420px; height: auto; margin: 0 0 18px; background: #000"><source src="/video/ristrutturazione-cucina-roma-reel.mp4" type="video/mp4">Il tuo browser non riproduce il video.</video>'),
             ('pratiche-e-bonus-cucina', 'Pratiche e bonus',
              P('Rifare impianti, rivestimenti e pitture senza toccare le pareti è di solito manutenzione; se sposti muri o cambi in modo importante gli impianti serve la CILA, e la SCIA quando si tocca la struttura. Il nostro studio tecnico verifica il tuo caso.') +
              P('Dentro una ristrutturazione, le opere della cucina rientrano nel bonus ristrutturazioni e possono aprire la strada al bonus mobili: trovi le regole nella <a href="/bonus-mobili-elettrodomestici-2026">guida al bonus mobili 2026</a>.')),
