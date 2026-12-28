@@ -19,7 +19,7 @@ import sys
 
 RADICE = pathlib.Path(__file__).resolve().parents[2]
 ESCLUSI = ('detrazioni', 'bonus-', 'iva-agevolata', 'bonifico-')
-MODELLO = re.compile(r'\b(Prezzi|prezzi|Prezzo|LISTINO PREZZI|listino prezzi|casa a Roma nel|case in legno nel) (20\d\d)\b')
+MODELLO = re.compile(r'\b(prezzi al m²|Prezzi|prezzi|Prezzo|LISTINO PREZZI|listino prezzi|casa a Roma nel|case in legno nel) (20\d\d)\b')
 
 
 def file_da_controllare():
