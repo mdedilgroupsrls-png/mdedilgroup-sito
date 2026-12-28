@@ -164,7 +164,7 @@ VOCI = [
              P('L’impianto viene realizzato da tecnici abilitati e consegnato con la <b>dichiarazione di conformità</b> prevista dal D.M. 37/2008: è il documento che attesta che l’impianto è fatto a regola d’arte, e serve anche per le pratiche e per i bonus.') +
              P('Il rifacimento dell’impianto elettrico, dentro una ristrutturazione, rientra nelle spese del bonus ristrutturazioni: trovi le regole nella nostra <a href="/detrazioni-ristrutturazione-infissi-2026">guida alle detrazioni 2026</a>.')),
             ('impianto-elettrico-e-ristrutturazione', 'Rifarlo durante la ristrutturazione',
-             P('Il momento migliore per rifare l’impianto è durante una ristrutturazione: le tracce nei muri si aprono e si chiudono insieme alle altre opere, e con i controsoffitti in cartongesso si possono aggiungere faretti e strisce LED senza rompere i soffitti.') +
+             P('Il momento migliore per rifare l’impianto è durante una ristrutturazione: le tracce nei muri si aprono e si chiudono insieme alle altre opere, e con i <a href="/controsoffitti-cartongesso-roma">controsoffitti in cartongesso</a> si possono aggiungere faretti e strisce LED senza rompere i soffitti.') +
              P('Nel <a href="/simulatore-online-costi-ristrutturazioni-interni">simulatore della ristrutturazione</a> trovi l’impianto elettrico insieme a tutte le altre voci, con il totale della tua casa.')),
             ('video-impianto-elettrico', 'Il video: impianto elettrico da rifare in 30 secondi',
              '<video controls playsinline preload="none" poster="/img/social-impianto-elettrico-copertina.jpg" width="1080" height="1920" aria-label="Video: impianto elettrico da rifare, segnali e costi a Roma" style="display: block; width: 100%; max-width: 420px; height: auto; margin: 0 0 18px; background: #000"><source src="/video/rifacimento-impianto-elettrico-roma-reel.mp4" type="video/mp4">Il tuo browser non riproduce il video.</video>'),
@@ -217,7 +217,7 @@ VOCI = [
                   ('Trattamento anticorrosivo dei ferri d’armatura', eur(X['ferri']) + ' al m²'),
                   ('Ripristino del calcestruzzo e del copriferro (malta R4)', eur(X['copriferro']) + ' al m²')])),
             ('cappotto-termico-facciata-roma', 'Cappotto termico: efficienza energetica della facciata',
-             P('Il cappotto isola l’edificio dall’esterno: d’inverno disperde meno calore, d’estate resta più fresco. La rasatura armata è già compresa, la finitura si sceglie a parte.') +
+             P('Il cappotto isola l’edificio dall’esterno: d’inverno disperde meno calore, d’estate resta più fresco. La rasatura armata è già compresa, la finitura si sceglie a parte. Spessori, materiali ed esempi di costo per ville e condomini sono nella pagina del <a href="/cappotto-termico-roma">cappotto termico a Roma</a>.') +
              TAB([('Cappotto in EPS grafitato 12 cm', eur(X['cap12']) + ' al m²'),
                   ('Cappotto in EPS grafitato 14 cm', eur(X['cap14']) + ' al m²'),
                   ('Cappotto in lana di roccia 10 cm, non combustibile', eur(X['capLR']) + ' al m²'),
@@ -354,7 +354,7 @@ VOCI = [
              P('In 30 secondi gli impianti da fare prima dei mobili e il prezzo di partenza di una cucina completa, con i prezzi 2027 del nostro simulatore. Le immagini sono render di progetto del nostro interior design.')
              + '<video controls playsinline preload="none" poster="/img/social-cucina-roma-copertina.jpg" width="1080" height="1920" aria-label="Video: quanto costa rifare la cucina a Roma, impianti e prezzi" style="display: block; width: 100%; max-width: 420px; height: auto; margin: 0 0 18px; background: #000"><source src="/video/ristrutturazione-cucina-roma-reel.mp4" type="video/mp4">Il tuo browser non riproduce il video.</video>'),
             ('pratiche-e-bonus-cucina', 'Pratiche e bonus',
-             P('Rifare impianti, rivestimenti e pitture senza toccare le pareti è di solito manutenzione; se sposti muri o cambi in modo importante gli impianti serve la CILA, e la SCIA quando si tocca la struttura. Il nostro studio tecnico verifica il tuo caso.') +
+             P('Rifare impianti, rivestimenti e pitture senza toccare le pareti è di solito manutenzione; se sposti muri o cambi in modo importante gli impianti serve la <a href="/cila-o-scia-ristrutturazione-roma">CILA</a>, e la SCIA quando si tocca la struttura. Il nostro studio tecnico verifica il tuo caso.') +
              P('Dentro una ristrutturazione, le opere della cucina rientrano nel bonus ristrutturazioni e possono aprire la strada al bonus mobili: trovi le regole nella <a href="/bonus-mobili-elettrodomestici-2026">guida al bonus mobili 2026</a>.')),
             ('zone-roma-ristrutturazione-cucina', 'Dove lavoriamo a Roma', P(ZONE)),
         ],
@@ -500,7 +500,7 @@ VOCI = [
                   ('Posa di pavimenti in gres fino a 60 × 60 cm', eur(I['posPav']) + ' al m²'),
                   ('Rasatura e pittura chiara delle pareti', eur(I['raschi'] + I['rasat'] + I['levig'] + I['pitChi']) + ' al m²'),
                   ('Pulizia finale del cantiere', eur(I['pulizia']) + ' al m²')]) +
-             P('Prezzi 2027 + IVA dal listino del nostro simulatore per gli interni. Tutti gli impianti sono consegnati con la dichiarazione di conformità prevista dal D.M. 37/2008.')),
+             P('Prezzi 2027 + IVA dal listino del nostro simulatore per gli interni. Tutti gli impianti sono consegnati con la dichiarazione di conformità prevista dal D.M. 37/2008. Le singole voci hanno una pagina con esempi: <a href="/impianto-climatizzazione-casa-roma">climatizzazione con split</a>, <a href="/controsoffitti-cartongesso-roma">controsoffitti e pareti in cartongesso</a> e <a href="/cila-o-scia-ristrutturazione-roma">pratiche CILA o SCIA</a>.')),
             ('cosa-non-comprende-ristrutturazione-chiavi-in-mano', 'Cosa non comprende: i materiali che scegli tu',
              P('Nel nostro prezzo è compreso tutto il materiale che resta murato (tubazioni, cavi, massetti, impermeabilizzazioni, lastre e stucchi). Sono esclusi i <b>materiali di finitura</b>, che scegli con noi e acquisti dal tuo fornitore o tramite noi: piastrelle e rivestimenti, parquet, sanitari e rubinetteria, box doccia, porte interne, condizionatori, corpi illuminanti, cucina e arredi.') +
              P('Così il preventivo resta trasparente: paghi la manodopera e le opere a prezzo fisso e scegli le finiture al prezzo che vuoi.')),
@@ -569,7 +569,7 @@ VOCI = [
         ey='RISTRUTTURAZIONI INTERNI · TEMPI',
         h1='Quanto dura la ristrutturazione di un appartamento a Roma: tempi reali',
         breve=('Nei nostri cantieri a Roma la <b style="color: #E2C373">ristrutturazione completa di un appartamento da 70 a 100 m² dura da 3 a 4 mesi</b>, dalla demolizione alla pulizia finale. '
-               'Il <b style="color: #E2C373">rifacimento di un bagno dura da 7 a 10 giorni</b>. Prima dei lavori servono il sopralluogo, il preventivo e la pratica edilizia: con la CILA i lavori possono partire il giorno stesso della presentazione.'),
+               'Il <b style="color: #E2C373">rifacimento di un bagno dura da 7 a 10 giorni</b>. Prima dei lavori servono il sopralluogo, il preventivo e la pratica edilizia: con la <a href="/cila-o-scia-ristrutturazione-roma">CILA</a> i lavori possono partire il giorno stesso della presentazione.'),
         intro='I tempi di una ristrutturazione dipendono da quante lavorazioni si fanno, da quanto sono pronte le scelte dei materiali e dalle regole del condominio. Con un solo referente e squadre specializzate per ogni lavorazione evitiamo i tempi morti tra un artigiano e l’altro: ti diamo un cronoprogramma prima di iniziare e lo rispettiamo.',
         foto=('/img/camera-cantiere.webp', 'Camera di un appartamento durante la ristrutturazione a Roma, a impianti e intonaci in corso', 'Un nostro appartamento a metà dei lavori.'),
         sezioni=[
@@ -625,7 +625,7 @@ VOCI = [
              P('Fuori casa ci occupiamo di facciate, cappotto termico, terrazzi e balconi, pavimentazioni esterne e vialetti, come il viale d’ingresso in autobloccanti a spina di pesce di una villa che abbiamo realizzato. Programmare insieme interni ed esterni fa risparmiare: il ponteggio si monta una volta sola e le squadre non si intralciano.') +
              FIG('/img/cb44cf0c81db6ed4f5d593db94d0c3e6.webp', 'Ingresso di una villa realizzata da MD Edil Group con vialetto in autobloccanti posati a spina di pesce', 'Il viale d’ingresso in autobloccanti di una villa realizzata da noi.')),
             ('pratiche-ristrutturazione-villa', 'Permessi: CILA, SCIA e vincoli',
-             P('Per i lavori interni senza opere strutturali basta la CILA; per muri portanti, solai, ampliamenti o modifiche esterne servono la SCIA o il permesso di costruire, e nelle zone con vincolo paesaggistico anche l’autorizzazione paesaggistica. <a href="/cila-o-scia-ristrutturazione-roma">Quale pratica serve e quanto costa</a>.')),
+             P('Per i lavori interni senza opere strutturali basta la <a href="/cila-o-scia-ristrutturazione-roma">CILA</a>; per muri portanti, solai, ampliamenti o modifiche esterne servono la SCIA o il permesso di costruire, e nelle zone con vincolo paesaggistico anche l’autorizzazione paesaggistica. <a href="/cila-o-scia-ristrutturazione-roma">Quale pratica serve e quanto costa</a>.')),
             ('zone-roma-ville', 'Dove lavoriamo a Roma', P(ZONE)),
         ],
         faq=[('Quanto costa ristrutturare una villa a Roma?', 'Con i nostri simulatori gli interni costano da 600 a 1.000 € al m² + IVA: per 150 m² da circa 90.000 a 150.000 €. Facciata, terrazzi, infissi e giardino si aggiungono in base ai lavori.'),
