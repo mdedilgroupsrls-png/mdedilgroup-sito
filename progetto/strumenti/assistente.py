@@ -30,15 +30,15 @@ def voci(f,s):
     t=open(f).read()
     for m in re.finditer(r'<dt id="(prezzo-[^"]+)">(.*?)</dt>\s*<dd>(.*?)</dd>',t,re.S):
         d=m[3];n=cl(m[2]);u=S+f[:-5]+'#'+m[1]
-        sub=re.findall(r'<li><b>(.*?)</b>:?(.*?)<span class="guida-prezzo">Prezzo: (.*?)</span>',d,re.S)
+        sub=re.findall(r'<li><b>(.*?)</b>:?(.*?)<span class="guida-prezzo">Prezzo(?: 20\d\d)?: (.*?)</span>',d,re.S)
         des=cl(re.split(r'<ul>|<span class="guida-prezzo"|<a class',d)[0])
         if sub: K.append(dict(q=n,a=des,p=[[cl(a),cl(c)] for a,b,c in sub],u=u,s=s))
         else:
-            p=re.search(r'guida-prezzo">Prezzo: (.*?)</span>',d,re.S)
+            p=re.search(r'guida-prezzo">Prezzo(?: 20\d\d)?: (.*?)</span>',d,re.S)
             if p: K.append(dict(q=n,a=des,p=[[n,cl(p[1])]],u=u,s=s))
 voci('ristrutturazioni-interni.html','interni');voci('ristrutturazioni-esterni.html','esterni facciata terrazzo')
 t=open('infissi-serramenti.html').read()
-for m in re.finditer(r'<details id="(prezzo-[^"]+)">\s*<summary><h3[^>]*>(.*?)</h3></summary>\s*<p>(.*?)</p>\s*<dl>.*?Prezzo (da .*?)</span>',t,re.S):
+for m in re.finditer(r'<details id="(prezzo-[^"]+)">\s*<summary><h3[^>]*>(.*?)</h3></summary>\s*<p>(.*?)</p>\s*<dl>.*?Prezzo (?:20\d\d )?(da .*?)</span>',t,re.S):
     p=cl(m[4]);K.append(dict(q=cl(m[2]),a=cl(m[3]),p=[[cl(m[2]),p if 'IVA' in p else p+' + IVA']],u=S+'infissi-serramenti#'+m[1],s='infissi'))
 t=open('index.html').read();g=set()
 for m in re.finditer(r'href="(/case-in-legno\?modello=[^"]+)".*?<h3>(.*?)</h3><div class="d">(.*?)</div>.*?</span>(.*?)<small>(.*?)</small>',t,re.S):

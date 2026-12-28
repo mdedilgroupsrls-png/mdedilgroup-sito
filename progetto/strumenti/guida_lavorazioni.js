@@ -80,9 +80,9 @@ function guida(cfg, p, idUsati) {
     voci.forEach(([it, idv]) => {
       h += '<dt id="' + idv + '">' + esc(it.d) + '</dt>\n<dd>' + esc(it.x);
       if (it.tipo === 'scelta') h += '\n<ul>' + it.opz.map(o => '<li><b>' + esc(o.d) + '</b>' + (o.x ? ': ' + esc(o.x.charAt(0).toLowerCase() + o.x.slice(1)) : '') +
-        (p.prezzi && prezzoOpz(o, it) ? '<span class="guida-prezzo">Prezzo: ' + esc(prezzoOpz(o, it)) + esc(p.iva) + '</span>' : '') + '</li>').join('') + '</ul>';
+        (p.prezzi && prezzoOpz(o, it) ? '<span class="guida-prezzo">Prezzo 2027: ' + esc(prezzoOpz(o, it)) + esc(p.iva) + '</span>' : '') + '</li>').join('') + '</ul>';
       const pr = p.prezzi && prezzo(it);
-      if (pr) h += '\n<span class="guida-prezzo">Prezzo: ' + esc(pr) + esc(p.iva) + '</span>';
+      if (pr) h += '\n<span class="guida-prezzo">Prezzo 2027: ' + esc(pr) + esc(p.iva) + '</span>';
       if (p.prezzi) h += '\n<a class="guida-voce-link" href="/' + p.html.replace(/\.html$/, '') + '#' + idv + '">🔗 Link a questa voce: ' + esc(it.d) + '</a>';
       h += '</dd>\n';
     });
@@ -118,7 +118,7 @@ function listinoInfissi() {
   const src = fs.readFileSync(path.join(radice, 'js/infissi.js'), 'utf8');
   const P = new Function('return ' + src.match(/var P = (\{[\s\S]*?\n  \});/)[1])();
   // ogni voce è un titolo che si apre, con il suo link (#prezzo-infissi-pvc…)
-  const v = (id, dt, dd, da, iva) => '<details id="' + id + '">\n<summary><h3>' + esc(dt) + '</h3></summary>\n<p>' + esc(dd) + '</p>\n<dl><dd><span class="guida-prezzo">Prezzo da ' + esc(euro(da)) + (iva === false ? '' : ' + IVA') + '</span></dd></dl>\n</details>\n';
+  const v = (id, dt, dd, da, iva) => '<details id="' + id + '">\n<summary><h3>' + esc(dt) + '</h3></summary>\n<p>' + esc(dd) + '</p>\n<dl><dd><span class="guida-prezzo">Prezzo 2027 da ' + esc(euro(da)) + (iva === false ? '' : ' + IVA') + '</span></dd></dl>\n</details>\n';
   return '<section class="guida" id="listino-infissi" aria-labelledby="listino-t">\n<div class="guida-in">\n' +
     '<p class="guida-ey">LISTINO PREZZI 2027</p>\n<h2 id="listino-t">Prezzi di infissi in PVC, tapparelle e zanzariere a Roma</h2>\n' +
     '<p class="guida-intro">Quanto costano infissi Rehau Synego con doppio vetro, tapparelle e zanzariere: i prezzi di partenza del nostro listino. Montiamo a Roma e in tutto il Lazio.</p>\n' +

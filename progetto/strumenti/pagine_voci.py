@@ -112,7 +112,7 @@ VOCI = [
              TAB([('Controsoffitto: struttura metallica, lastre da 13 mm, giunti stuccati in due mani', eur(I['ctrSof']) + ' al m²'),
                   ('Parete divisoria spessa 10 cm, lastre sui due lati', eur(I['divCar']) + ' al m²'),
                   ('Velette e mensole sagomate per strisce LED', eur(I['velette']) + ' al metro')]) +
-             P('Prezzi IVA esclusa dal listino del nostro simulatore per gli interni. Rasatura e pittura si aggiungono a parte, come per le altre pareti.')),
+             P('Prezzi 2027 IVA esclusa dal listino del nostro simulatore per gli interni. Rasatura e pittura si aggiungono a parte, come per le altre pareti.')),
             ('controsoffitto-cartongesso-a-cosa-serve', 'Controsoffitto: a cosa serve',
              P('Il controsoffitto abbassa il soffitto di qualche centimetro e crea uno spazio dove passano impianti elettrici, tubazioni del clima e ventilazione. Permette di inserire faretti incassati e profili LED senza tracce nel solaio, e migliora l’acustica degli ambienti.') +
              P('Si usa spesso in corridoi, bagni e cucine, dove nasconde le tubazioni, e nei soggiorni per disegnare la luce.')),
@@ -156,7 +156,7 @@ VOCI = [
                   ('Nuovo quadro elettrico fino a 70 m² di casa', eur(750)),
                   ('Nuovo quadro elettrico fino a 100 m², poi 250 € ogni 20 m² in più', eur(1000)),
                   ('Smontaggio del vecchio impianto fino a 70 m², poi 250 € ogni 30 m² in più', eur(I['disEl']))]) +
-             P('Prezzi + IVA dal listino del nostro simulatore per gli interni. Per orientarti, in una casa serve circa un punto luce o presa per ogni metro quadro.')),
+             P('Prezzi 2027 + IVA dal listino del nostro simulatore per gli interni. Per orientarti, in una casa serve circa un punto luce o presa per ogni metro quadro.')),
             ('esempi-costo-impianto-elettrico', 'Esempi: casa da 50, 70 e 100 m²',
              TAB([('%d m² · %d punti, quadro e smontaggio' % (mq, mq), eur(sum(EL[mq]))) for mq in (50, 70, 100)]) +
              P('Calcolo con un punto per ogni m² di casa, il quadro e lo smontaggio del vecchio impianto. Non comprende rasature e pitture dopo le tracce, che trovi a parte nel simulatore, né lampadari e corpi illuminanti.')),
@@ -197,7 +197,7 @@ VOCI = [
                   ('Ponteggio: montaggio, smontaggio e primo mese', eur(pon)),
                   ('Ponteggio: ogni mese in più', eur(X['pon2'])),
                   ('Oneri della sicurezza', '8% dei lavori')]) +
-             P('Prezzi al m² di facciata, IVA esclusa, dal listino del nostro simulatore per gli esterni.')),
+             P('Prezzi 2027 al m² di facciata, IVA esclusa, dal listino del nostro simulatore per gli esterni.')),
             ('lavoro-realizzato-facciata-mosaico-aventino', 'Un nostro lavoro: facciata in mosaico all’Aventino, 1.600 m²',
              P('Rifacimento della facciata di un condominio all’Aventino, a Roma: ponteggio, demolizione di 1.600 m² di vecchio mosaico e posa del mosaico nuovo su tutta la superficie, con il mosaico a rilievo sulle fasce verticali. La posa del mosaico in facciata parte da 50 € al m² + IVA.') +
              FIG('/img/facciata-mosaico-aventino-prima.webp', 'Facciata condominiale in mosaico all’Aventino, Roma, prima del rifacimento', 'Prima: la facciata con il vecchio mosaico.') +
@@ -338,7 +338,7 @@ VOCI = [
                   ('Posa del pavimento in ceramica o gres', eur(I['posPav']) + ' al m²'),
                   ('Controsoffitto in cartongesso', eur(I['ctrSof']) + ' al m²'),
                   ('Raschiatura, rasatura, fondo e pittura chiara', eur(RAS) + ' al m²')]) +
-             P('Prezzi IVA esclusa dal listino del nostro simulatore per gli interni, solo manodopera e materiali di posa: piastrelle, mobili ed elettrodomestici sono esclusi.')),
+             P('Prezzi 2027 IVA esclusa dal listino del nostro simulatore per gli interni, solo manodopera e materiali di posa: piastrelle, mobili ed elettrodomestici sono esclusi.')),
             ('esempi-costo-ristrutturazione-cucina', 'Tre esempi: dalla cucina base a quella con faretti',
              TAB([('Cucina completa: 10 prese e punti luce, acqua, gas, 4 m² di rivestimento, 10 m² di pareti', eur(CUC_BASE)),
                   ('La stessa, con il pavimento di 12 m² rimosso e posato di nuovo', eur(CUC_PAV)),
@@ -396,7 +396,7 @@ VOCI = [
                   ('Intonachino colorato con fondo', eur(X['intonachino']) + ' al m²'),
                   ('Rasante termoisolante da circa 1 cm, dove il cappotto non si può fare', eur(X['eco']) + ' al m²'),
                   ('Ponteggio: montaggio, smontaggio e primo mese', eur(X['pon1']) + ' al m²')]) +
-             P('Prezzi + IVA dal listino del nostro simulatore per gli esterni. Agli importi si aggiungono gli oneri della sicurezza, all’8% dei lavori.')),
+             P('Prezzi 2027 + IVA dal listino del nostro simulatore per gli esterni. Agli importi si aggiungono gli oneri della sicurezza, all’8% dei lavori.')),
             ('esempi-costo-cappotto-termico', 'Esempi: villa da 250 m² e condominio da 700 m²',
              TAB([('Villa, 250 m² di facciata, cappotto 12 cm con intonachino', eur(C_VILLA[0])),
                   ('Villa, 250 m² di facciata, cappotto 14 cm con intonachino', eur(C_VILLA[1])),
@@ -457,7 +457,7 @@ VOCI = [
                   ('Predisposizione per il climatizzatore canalizzato: linee, scarico condensa e opere', 'da 1.000 €'),
                   ('Controsoffitto in cartongesso per nascondere le tubazioni (se serve)', eur(I['ctrSof']) + ' al m²'),
                   ('Velette per luci LED e passaggi', eur(I['velette']) + ' al metro')]) +
-             P('Prezzi + IVA dal listino del nostro simulatore per gli interni. La fornitura dei condizionatori è esclusa: li scegliamo insieme in base agli ambienti, alla classe energetica e al rumore.')),
+             P('Prezzi 2027 + IVA dal listino del nostro simulatore per gli interni. La fornitura dei condizionatori è esclusa: li scegliamo insieme in base agli ambienti, alla classe energetica e al rumore.')),
             ('esempi-costo-climatizzazione-casa', 'Esempi di costo per 50, 70 e 100 m²',
              TAB([('Bilocale di 50 m²: soggiorno e camera, un impianto dual split', eur(I['clima'])),
                   ('Appartamento di 70 m²: soggiorno e due camere più lo studio, due impianti', eur(2 * I['clima'])),
@@ -500,7 +500,7 @@ VOCI = [
                   ('Posa di pavimenti in gres fino a 60 × 60 cm', eur(I['posPav']) + ' al m²'),
                   ('Rasatura e pittura chiara delle pareti', eur(I['raschi'] + I['rasat'] + I['levig'] + I['pitChi']) + ' al m²'),
                   ('Pulizia finale del cantiere', eur(I['pulizia']) + ' al m²')]) +
-             P('Prezzi + IVA dal listino del nostro simulatore per gli interni. Tutti gli impianti sono consegnati con la dichiarazione di conformità prevista dal D.M. 37/2008.')),
+             P('Prezzi 2027 + IVA dal listino del nostro simulatore per gli interni. Tutti gli impianti sono consegnati con la dichiarazione di conformità prevista dal D.M. 37/2008.')),
             ('cosa-non-comprende-ristrutturazione-chiavi-in-mano', 'Cosa non comprende: i materiali che scegli tu',
              P('Nel nostro prezzo è compreso tutto il materiale che resta murato (tubazioni, cavi, massetti, impermeabilizzazioni, lastre e stucchi). Sono esclusi i <b>materiali di finitura</b>, che scegli con noi e acquisti dal tuo fornitore o tramite noi: piastrelle e rivestimenti, parquet, sanitari e rubinetteria, box doccia, porte interne, condizionatori, corpi illuminanti, cucina e arredi.') +
              P('Così il preventivo resta trasparente: paghi la manodopera e le opere a prezzo fisso e scegli le finiture al prezzo che vuoi.')),
@@ -551,7 +551,7 @@ VOCI = [
                   ('Esempio: appartamento di 50 m²', eur(50 * I['proget'])),
                   ('Esempio: appartamento di 70 m²', eur(70 * I['proget'])),
                   ('Esempio: appartamento di 100 m²', eur(100 * I['proget']))]) +
-             P('Prezzi + IVA dal listino del nostro simulatore per gli interni. Le parti strutturali (calcoli, pratica sismica) e i diritti di segreteria del Comune si preventivano a parte. Tutti i servizi tecnici nella pagina <a href="/studio-tecnico">studio tecnico a Roma</a>.')),
+             P('Prezzi 2027 + IVA dal listino del nostro simulatore per gli interni. Le parti strutturali (calcoli, pratica sismica) e i diritti di segreteria del Comune si preventivano a parte. Tutti i servizi tecnici nella pagina <a href="/studio-tecnico">studio tecnico a Roma</a>.')),
             ('zone-roma-pratiche-edilizie', 'Dove lavoriamo a Roma', P(ZONE)),
         ],
         faq=[('Per ristrutturare casa serve la CILA o la SCIA?', 'La CILA se i lavori non toccano le strutture (pareti interne, impianti, bagni); la SCIA se si interviene su muri portanti, solai o altre parti strutturali.'),
