@@ -1,0 +1,177 @@
+{
+ "data": "2026-12-29",
+ "finestra": "ultime 24 ore fino al 29/12/2026 23:50 (Roma)",
+ "nota": "eventi da s?e= (primi 45 per numero: gli eventi piccoli, compresi WhatsApp e Sofia, non sono entrati nella pagina letta); città da s.txt con almeno 6 richieste. Comprendono le visite di Eugenio e di Claude. Giorno della pubblicazione del 29/12 (anno 2027 sui prezzi, pagina architetto). Case in legno 157 viste, Home 84, 51 simulazioni case in legno (45 + 6). Arrivi: Google 82, diretto 45, Facebook 14, Instagram 11. Modelli più guardati: Olivia e Montblanc. 7 clic verso il modulo dalla Home.",
+ "eventi": {
+  "vista-case-in-legno": 157,
+  "vista-home": 84,
+  "arrivo-google": 82,
+  "simulazione-case-in-legno": 45,
+  "arrivo-diretto": 45,
+  "vista-simulatore-online-costi-case-in-legno": 21,
+  "scheda-casa-olivia": 20,
+  "modello-olivia": 20,
+  "scheda-casa-montblanc": 17,
+  "modello-montblanc": 17,
+  "modello-siver": 14,
+  "arrivo-facebook": 14,
+  "modello-flat-double": 13,
+  "modello-mini-barn-boutique": 13,
+  "scheda-casa-mini-barn-boutique": 13,
+  "scheda-casa-siver": 13,
+  "scheda-casa-a-frame-l": 12,
+  "scheda-casa-flat-double": 12,
+  "modello-a-frame-l": 12,
+  "modello-nord-house": 12,
+  "scheda-casa-nord-house": 11,
+  "modello-barn-mini": 11,
+  "arrivo-instagram": 11,
+  "scheda-casa-barn-mini": 10,
+  "modello-barn-double": 10,
+  "modello-fjord": 10,
+  "scheda-casa-barn-double": 10,
+  "modello-flat-house-1-5": 9,
+  "scheda-casa-fjord": 9,
+  "modello-norway": 9,
+  "scheda-casa-a-frame": 8,
+  "scheda-casa-flat-house-1-5": 8,
+  "scheda-casa-norway": 8,
+  "modello-a-frame": 8,
+  "vai-al-modulo-home": 7,
+  "modello-flat-house": 7,
+  "vista-chi-siamo": 7,
+  "modello-barn-light": 6,
+  "scheda-casa-flat-house": 6,
+  "modello-sherwood": 6,
+  "simulazione-simulatore-online-costi-case-in-legno": 6,
+  "vista-progettazione-case-in-legno-su-misura": 5,
+  "scheda-casa-sherwood": 5,
+  "scheda-casa-barn-light": 5,
+  "vista-ristrutturazioni-interni": 4
+ },
+ "citta_parziali": [
+  {
+   "e": "vista-case-in-legno",
+   "c": "Milan",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 19
+  },
+  {
+   "e": "vista-case-in-legno",
+   "c": "?",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 18
+  },
+  {
+   "e": "vista-case-in-legno",
+   "c": "?",
+   "r": "?",
+   "n": "IT",
+   "count": 18
+  },
+  {
+   "e": "arrivo-google",
+   "c": "Milan",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 14
+  },
+  {
+   "e": "arrivo-google",
+   "c": "?",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 12
+  },
+  {
+   "e": "vista-home",
+   "c": "Milan",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 11
+  },
+  {
+   "e": "arrivo-google",
+   "c": "?",
+   "r": "?",
+   "n": "IT",
+   "count": 10
+  },
+  {
+   "e": "scheda-casa-mini-barn-boutique",
+   "c": "?",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 8
+  },
+  {
+   "e": "vista-case-in-legno",
+   "c": "Rossano",
+   "r": "Calabria",
+   "n": "IT",
+   "count": 8
+  },
+  {
+   "e": "vista-case-in-legno",
+   "c": "Rome",
+   "r": "Lazio",
+   "n": "IT",
+   "count": 7
+  },
+  {
+   "e": "modello-mini-barn-boutique",
+   "c": "?",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 7
+  },
+  {
+   "e": "vista-home",
+   "c": "?",
+   "r": "?",
+   "n": "IT",
+   "count": 6
+  },
+  {
+   "e": "scheda-casa-barn-mini",
+   "c": "?",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 6
+  },
+  {
+   "e": "modello-barn-mini",
+   "c": "?",
+   "r": "Lombardy",
+   "n": "IT",
+   "count": 6
+  }
+ ],
+ "pagine_browser": {
+  "/": 120,
+  "/case-in-legno": 94,
+  "/simulatore-online-costi-case-in-legno": 15,
+  "/chi-siamo": 6,
+  "/ristrutturazioni-interni": 4,
+  "/bonus-casa-50-pagare-entro-31-dicembre-2026": 3,
+  "/privacy": 3,
+  "/servizi": 3,
+  "/case-in-legno-difetti-costi-permessi-durata": 2,
+  "/iva-agevolata-10-ristrutturazione": 2,
+  "/ristrutturazioni-esterni": 2,
+  "/infissi-serramenti": 2
+ },
+ "paesi_browser": {
+  "IT": 195,
+  "US": 29,
+  "DE": 17,
+  "NL": 10,
+  "GB": 7,
+  "ES": 7,
+  "CN": 5,
+  "IE": 4
+ },
+ "errori": "traffic-advice 7 e apple-touch-icon 6 richieste automatiche: 404; nessun errore sulle pagine del sito."
+}
