@@ -58,3 +58,4 @@ Prima di lavorare leggi la cartella `progetto/`:
 - **Idee di articoli** (Eugenio, 21/10/2026): quando Eugenio chiede "che articolo si può fare", proponi prima le idee salvate in `progetto/seo.md` → "Idee di articoli da proporre".
 - **Home già piena, non aggiungere niente** (Eugenio, 26/12/2026): per ora in `index.html` non si aggiungono sezioni, testi, domande o esempi nuovi. Le risposte per la SEO (prezzi, esempi, domande) vanno nelle altre pagine e negli articoli.
 - Scrivi un messaggio di commit chiaro in italiano.
+- **Controllo qualità permanente** (Eugenio, 29/12/2026): modello migliore disponibile, skill e agenti solo se migliorano il risultato, verifica indipendente dei lavori importanti, fonti ufficiali e aggiornate, controllo finale, registro delle skill e gestione di quelle obsolete. Regole e registro in `progetto/qualita.md`.
