@@ -2,6 +2,8 @@
 
 Aggiornato al 14/10/2026, giorno in cui il sito Nero & Oro è andato online.
 
+
+**Piano di gennaio 2027 (Eugenio, 30/12/2026):** cantieri, pratiche, fornitori e preventivi sono nel documento privato "Piano di gennaio 2027 – MD Edil Group" (Claude Docs, https://claude.ai/artifact/J145GcArGy4XkX1YtXS5Zj), non qui perché il repository è pubblico. Quando Eugenio chiede "cosa abbiamo da fare a gennaio", si legge quel documento e si fanno i punti uno alla volta, spuntandoli lì.
 ## Crediti Netlify (registro, aggiornare a ogni foto di Eugenio)
 - **Decisione di Eugenio (26/10/2026): si resta sul piano Personal (9 $ al mese, 1.000 crediti), non si torna al Free; i crediti devono bastare ogni mese e il sito deve funzionare sempre.** Promemoria "torna al Free" del 9 e 12/11 disattivati.
 - Piano Personal: 1.000 crediti al mese, periodo dal 15 al 14. Pubblicazione = 15 crediti; banda 20 crediti/GB; 2 crediti ogni 10.000 richieste.
