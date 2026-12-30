@@ -16,7 +16,13 @@ Ti allego tre cose:
 - **RENDER DEL NUOVO MODELLO**: la foto/render del catalogo della casa **[NOME MODELLO]**, [dimensioni, es. 8 x 6 m, 48 m², tetto a due falde / A-frame / tetto piano].
 - [PIANTA / MISURE, se allegate]
 
-**Obiettivo:** realizza un video illustrativo della costruzione del modello [NOME MODELLO], fatto **esattamente con la stessa modalità del video di riferimento**: stessi passaggi di montaggio nello stesso ordine, stessa qualità visiva, stessa luce, stesso stile di inquadrature e stesso ritmo. Cambia solo la struttura: alla fine del video la casa deve essere **identica al render allegato** (forma, proporzioni, tetto, finestre e porte nella stessa posizione, rivestimenti, colori e materiali).
+**Obiettivo:** realizza un video illustrativo della costruzione del modello [NOME MODELLO], fatto **esattamente con la stessa modalità del video di riferimento**: stessi passaggi di montaggio nello stesso ordine, stessa qualità visiva (o migliore), stesso stile di inquadrature e stesso ritmo; l'ambiente intorno può cambiare, sempre in Italia. Cambia solo la struttura: alla fine del video la casa deve essere **identica al render allegato** (forma, proporzioni, tetto, finestre e porte nella stessa posizione, rivestimenti, colori e materiali).
+
+**Qualità e stile (obbligatori):**
+- Usa **Astra 6.3 al massimo delle sue capacità**: massima risoluzione, massima qualità e massimo dettaglio disponibili.
+- Stile **cinematografico e realistico**, come un vero filmato girato in cantiere: luce naturale, ombre vere, profondità di campo, movimenti di camera fluidi (carrellate, dolly, gru, drone), niente effetto cartone animato o videogioco.
+- Un **montaggio vero e proprio**, come un time-lapse professionale di costruzione: tagli puliti tra un passaggio e l'altro, ritmo costante, materiali realistici (legno, pannelli, isolante, lamiera o tegole, vetro) con le giuste texture.
+- **Ambientazione sempre in Italia**: puoi cambiare il luogo rispetto al video di riferimento (campagna toscana, colline, lago, montagna alpina o appenninica, mare, periferia di un paese italiano), ma paesaggio, vegetazione, luce e case vicine devono essere credibili per l'Italia. Scrivimi quale ambientazione hai scelto. [AMBIENTAZIONE PREFERITA, se ne ho una]
 
 **Come procedere:**
 1. **Prima analizza il video di riferimento** e scrivimi l'elenco dei passaggi che vedi, con il tempo di ciascuno (es. 0:00–0:04 terreno e fondazione; 0:04–0:09 platea/travi di base; poi pareti, solaio, tetto, finestre, rivestimento, finiture, casa finita). Indica anche durata totale, formato (verticale 9:16 o orizzontale), tipo di inquadrature e movimenti di camera.
@@ -40,4 +46,5 @@ Alla fine consegnami: il video (o le scene numerate), l'elenco dei passaggi con 
 
 ## Note per Eugenio
 - Per i modelli successivi riusa **lo stesso video di riferimento** e cambia solo render, nome e misure: così tutti i video della serie restano uguali.
+- Il prompt chiede Astra 6.3, come hai indicato tu (30/12/2026): se in ChatGPT compare un modello video più nuovo, cambia il nome nel prompt.
 - Il video è generato dall'intelligenza artificiale: quando lo pubblichiamo su sito e social va segnalato come contenuto illustrativo (su Metricool "generato con AI"), mai presentato come un cantiere vero.
