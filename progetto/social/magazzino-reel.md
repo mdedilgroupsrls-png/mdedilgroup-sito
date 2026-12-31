@@ -49,7 +49,7 @@ Ogni lunedì: i contenuti "pronti" della lista (con il video online) si programm
 | sab 9/1 | legno | villaggio intero da vivere |
 | mar 12/1 | — | LIBERO (il reel #16 è andato al 27/2: qui sarebbe stato attaccato agli interni del 14/1) |
 | gio 14/1 | legno | cosa c'è dentro una casa in legno |
-| sab 16/1 | — | **LIBERO** |
+| sab 16/1 | esterni | **post carosello prezzi facciata condominio** (#19, pronto 31/12, da programmare il lunedì 11/1) |
 | mar 19/1 | legno | villaggio A-Frame L con piscina |
 | gio 21/1 | — | **LIBERO** |
 | sab 23/1 | legno | dal terreno alla struttura finita |
@@ -68,7 +68,7 @@ Ogni lunedì: i contenuti "pronti" della lista (con il video online) si programm
 | mar 23/2 | — | **LIBERO** |
 | gio 25/2 | legno | Vivresti in una casa così? A-Frame L |
 
-**Contenuti pronti non programmati: 1 / 26** (24/12/2026: + #18 reel cucina; 14/12/2026: #17 bonifico parlante programmato sab 23/1 ore 11:19, Metricool 467231285; #16 impianti Casal Bertone programmato sab 27/2 ore 10:46, Metricool 467231362).
+**Contenuti pronti non programmati: 2 / 26** (31/12/2026: + #19 post carosello prezzi facciata condominio, proposto sab 16/1; 24/12/2026: + #18 reel cucina; 14/12/2026: #17 bonifico parlante programmato sab 23/1 ore 11:19, Metricool 467231285; #16 impianti Casal Bertone programmato sab 27/2 ore 10:46, Metricool 467231362).
 
 **Attenzione (controllo del 14/12/2026):** il calendario vero su Metricool NON coincide più con questa tabella: il 29/11 (ore 10:00–10:05) molti contenuti sono stati spostati, alcuni anche di lunedì, mercoledì, venerdì e domenica. Calendario reale fino a metà marzo: gio 17/12 bonus mobili (detrazioni) · dom 20/12 villaggio A-frame (legno) · sab 26/12 ristrutturazione completa (interni, + scheda Google) · gio 31/12 bonus 2027 (BOZZA, non pubblicare) · sab 2/1 IVA 10% (detrazioni) · mar 5/1 carosello bagno Piazza Fiume (interni, + scheda Google) · gio 7/1 cappotto termico (esterni) · sab 9/1 A-Frame L (legno) · gio 14/1 quanto costa ristrutturare casa (interni, + scheda Google) · dom 17/1 case prefabbricate alta efficienza (legno) · gio 21/1 camera da letto (interni) · sab 23/1 bonifico parlante (detrazioni, #17) · mar 26/1 terrazzo San Pietro (esterni, + scheda Google) · ven 29/1 casa prefabbricata e terreno (legno) · lun 1/2 posa onice (interni) · gio 4/2 progettazione → consegna (legno) · dom 7/2 impianto elettrico (interni, + scheda Google) · mer 10/2 POV futura casa (interni) · sab 13/2 struttura ricettiva (legno) · mar 16/2 A-Frame L casa vacanze (legno) · gio 18/2 facciata ventilata EUR (esterni) · ven 19/2 bagno Roma 3 lavori (interni) · lun 22/2 villaggio (legno) · gio 25/2 dentro una casa in legno (legno) · sab 27/2 impianti Casal Bertone (interni, #16) · mar 2/3, sab 6/3, mer 10/3, dom 14/3 case in legno. Non spostati (regola: non toccare i contenuti già programmati); da chiedere a Eugenio se vuole riportarli a martedì/giovedì/sabato. Giorni liberi nelle prossime 4 settimane: mar 15/12, sab 19/12, mar 22/12, gio 24/12, mar 29/12, gio 31/12 (solo la bozza bonus 2027).
 
@@ -90,6 +90,7 @@ Ogni lunedì: i contenuti "pronti" della lista (con il video online) si programm
 | 16 | Reel impianti progettati prima, Casal Bertone (interni; modello impiantistica: piante, impianti 3D, cantiere vero) | Drive https://drive.google.com/file/d/1yb_kPocr0HoD4RrhpahGOsgF0nShgZIG/view | **pronto – da programmare mar 12/1/2027** (testo in `2027-01-reel-impianti-casal-bertone.md`) |
 | 17 | Reel articolo bonifico parlante (detrazioni; box oro testo nero, card, base lenta 96 bpm) | video/bonifico-parlante-ristrutturazione-reel.mp4 · Drive https://drive.google.com/file/d/18WDP_KY9dmEjq6yzfqkVR9p6pyVr6vRu/view | **pronto – da programmare mar 26/1/2027** (testo in `2027-01-articolo-bonifico-parlante.md`) |
 | 18 | Reel articolo ristrutturazione cucina Roma (interni; render di progetto con etichetta, sottotitoli eleganti con linea oro, pillole prezzi, lo-fi 84 bpm) | video/ristrutturazione-cucina-roma-reel.mp4 · Drive https://drive.google.com/file/d/14PlwyWoCc4ZevOblDHHK3hm3-DPZufph/view | **pronto – da programmare mar 9/2/2027** (testo in `2027-02-articolo-cucina-roma.md`; sul Metricool vero il 7/2 e il 10/2 hanno già interni: valutare con Eugenio) |
+| 19 | Post carosello prezzi rifacimento facciata condominio (6 immagini, foto facciata-04/05/06/07/08) | img/social-post-facciata-condominio-prezzi-1..6.jpg | **pronto 31/12/2026 – proposto sabato 16/1** (testo in `2027-01-post-facciata-condominio-prezzi.md`) |
 | 5 | Reel infissi Schüco montati da noi, Piazza Fiume (video IMG_2822, 22,4–31,3 s) | video/reel-infissi-schuco-piazza-fiume.mp4 | **sospeso: infissi non vanno sui social** (Eugenio, 21/10/2026) |
 
 Calendario Metricool al 20/10/2026: reel già programmati il 21/10, 24/10, 27/10, 3/11, 10/11, 17/11. **Restano lì e non contano** (Eugenio, 20/10/2026): il reel della settimana si mette in un altro giorno libero della stessa settimana (martedì–sabato). Primo: settimana 26–31/10, non il 27.
