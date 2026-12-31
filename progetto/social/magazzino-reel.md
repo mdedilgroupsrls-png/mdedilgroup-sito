@@ -31,7 +31,7 @@ Ogni lunedì: i contenuti "pronti" della lista (con il video online) si programm
 | sab 5/12 | interni | camera da letto chiavi in mano |
 | mar 8/12 | detrazioni | **reel articolo IVA al 10%** (#11, programmato 24/11: ore 11:12, Metricool 440893396 + LinkedIn 440893463 + Threads 440893500) – su Metricool l'8/12 risulta libero (controllo del 6/12) |
 
-> Reel #15 **bonus ristrutturazione 2027** (6/12): pronto su Drive `Interni` e come **bozza** su Metricool (uuid -593169220772608446), **fermo finché la legge di bilancio 2027 non è in Gazzetta** (Eugenio, 6/12). Poi va come quarto reel in un giorno libero, anche fuori dalla regola dei 3 a settimana (ok di Eugenio).
+> Reel #15 **bonus ristrutturazione 2027** (6/12): pronto su Drive `Interni` e come **bozza** su Metricool (uuid -593169220772608446), **fermo finché la legge di bilancio 2027 non è in Gazzetta** (Eugenio, 6/12). **31/12/2026: legge in Gazzetta (L. 242/2026, GU n. 302 del 30/12); si programma solo con l’ok di Eugenio.** Poi va come quarto reel in un giorno libero, anche fuori dalla regola dei 3 a settimana (ok di Eugenio).
 
 | gio 10/12 | legno | A-frame 58 m² a 29.000 € |
 | sab 12/12 | interni | reel posa onice Piazza Fiume (#4, 414617403) |
