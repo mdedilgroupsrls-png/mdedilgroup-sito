@@ -255,3 +255,5 @@ Sul sito in `/interior-design#listino-prezzi-progettazione-al-metro-quadro` (una
 | Progettazione di lusso e arredi su misura | 100–150 | 8.000–12.000 € |
 
 **Confermato da Eugenio il 28/12/2026:** ogni livello comprende i precedenti (l’esecutiva a 50 €/m² comprende già preliminare e definitiva); pratiche edilizie (CILA o SCIA), direzione lavori e calcoli strutturali si pagano a parte rispetto ai prezzi al m².
+
+- **Case in legno su misura, grezzo avanzato** (Eugenio, 2/1/2027): la struttura personalizzata parte da **750 € al m² + IVA** (finita all’esterno, da completare dentro). Si usa solo nelle risposte ai clienti (email), **non va sulle pagine del sito** (regola: niente prezzi unitari delle case in legno, salvo progettazione e pagina difetti/costi).
