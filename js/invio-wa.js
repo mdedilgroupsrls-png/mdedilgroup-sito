@@ -1,6 +1,6 @@
 /* Invio della simulazione su WhatsApp con i dati del cliente (simulatori infissi e case in legno).
-   Il cliente scrive nome e cognome, telefono e indirizzo: finiscono solo nel messaggio WhatsApp
-   che manda lui, il sito non li salva. Uso: MDInvio({ btn: 'id del pulsante WhatsApp', ... }). */
+   Il cliente scrive nome e cognome, telefono e indirizzo: finiscono nel messaggio WhatsApp che manda lui
+   e nella copia del preventivo PDF salvata nell'archivio di MD Edil Group su Google Drive (Eugenio, 2/1/2027). Uso: MDInvio({ btn: 'id del pulsante WhatsApp', ... }). */
 (function () {
   var CSS = '.mdi{display:flex;flex-direction:column;gap:12px;margin:18px 0 14px;padding-top:18px;border-top:1px solid #2A2722;text-align:left}' +
     '.mdi .t{margin:0;font-family:Urbanist,sans-serif;font-size:19px;font-weight:600;color:#F3EFE7}.mdi .s{margin:0;font-size:13px;line-height:1.5;color:#8A8478}' +
@@ -32,7 +32,7 @@
     var alt = document.createElement('p'); alt.className = 'mdi-alt';
     alt.innerHTML = 'Non usi WhatsApp? Chiamaci al <a href="tel:+393282145266">328 214 5266</a> oppure scrivici dal <a href="/#contatti">modulo contatti</a>.';
     var pr = document.createElement('p'); pr.className = 'mdi-pr';
-    pr.innerHTML = 'I tuoi dati arrivano solo a noi, nel messaggio WhatsApp che invii tu, e servono per ricontattarti (<a href="/privacy">informativa privacy</a>).';
+    pr.innerHTML = 'I tuoi dati arrivano solo a noi, nel messaggio WhatsApp che invii tu e in una copia della stima che conserviamo, e servono per ricontattarti (<a href="/privacy">informativa privacy</a>).';
     // il pulsante secondario (vecchio "richiedi") viene sostituito dalle alternative
     var vecchio = o.togli ? document.querySelector(o.togli) : null;
     var dopo = vecchio || btn;
@@ -70,7 +70,14 @@
       btn.href = 'https://wa.me/393282145266?text=' + encodeURIComponent(testo + '\n\nNome e cognome: ' + v.nome + '\nTelefono: ' + v.tel + '\n' + o.indirizzo + ': ' + v.ind + '\n\n' + o.richiesta);
       ok.hidden = false;
       if (window.MDStat) window.MDStat('stima-whatsapp-' + pagina, true);
+      if (conPdf) window.MDPdf.pronto(datiPdf(v)).catch(function () {}); // copia nell'archivio anche se il PDF non viene inviato
     }, true);
+
+    function datiPdf(v) {
+      var d = o.pdf(); d.cliente = { nome: v.nome, tel: v.tel, ind: v.ind, indLabel: o.indirizzo }; d.file = v.nome;
+      d.avviso = d.avviso || 'Stima indicativa, non vincolante. Il preventivo definitivo si ottiene solo dopo il sopralluogo. Le lavorazioni non presenti nel simulatore saranno quotate a parte.';
+      return d;
+    }
 
     // preventivo in PDF intestato MD Edil Group (js/preventivo-pdf.js)
     if (o.pdf && window.MDPdf) {
@@ -82,10 +89,8 @@
       bp.parentNode.insertBefore(hp, bp.nextSibling);
       bp.addEventListener('click', function () {
         var v = controlla('creare il preventivo in PDF'); if (!v) return;
-        var d = o.pdf(); d.cliente = { nome: v.nome, tel: v.tel, ind: v.ind, indLabel: o.indirizzo }; d.file = v.nome;
-        d.avviso = d.avviso || 'Stima indicativa, non vincolante. Il preventivo definitivo si ottiene solo dopo il sopralluogo. Le lavorazioni non presenti nel simulatore saranno quotate a parte.';
         var t = bp.textContent; bp.disabled = true; bp.textContent = 'PREPARAZIONE DEL PDF…';
-        window.MDPdf.crea(d).then(function (p) { if (window.MDStat) window.MDStat('stima-pdf-' + pagina, true); return window.MDPdf.consegna(p); })
+        window.MDPdf.pronto(datiPdf(v)).then(function (p) { if (window.MDStat) window.MDStat('stima-pdf-' + pagina, true); return window.MDPdf.consegna(p); })
           .catch(function () { var err = box.querySelector('.err'); err.textContent = 'Non è stato possibile creare il PDF: riprova o inviaci la simulazione su WhatsApp.'; err.hidden = false; })
           .then(function () { bp.disabled = false; bp.textContent = t; });
       });

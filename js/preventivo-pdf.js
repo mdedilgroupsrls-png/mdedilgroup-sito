@@ -1,6 +1,7 @@
 /* Preventivo indicativo in PDF, intestato MD Edil Group, creato nel browser del cliente dai simulatori
    (ristrutturazioni interni, infissi). Usa jsPDF (js/vendor, licenza MIT), caricato solo quando serve.
-   Il PDF non viene inviato al sito: il cliente lo scarica o lo condivide lui su WhatsApp.
+   Il cliente lo scarica o lo condivide lui su WhatsApp. Una copia va all'archivio di MD Edil Group su Google Drive
+   (POST /sim, netlify/edge-functions/simulazione.js; Eugenio, 2/1/2027), così la stima si ritrova anche se il PDF non arriva.
    Sul PDF non compaiono i prezzi unitari, solo quantità e importi delle voci. */
 (function () {
   var AZ = {
@@ -189,5 +190,22 @@
   function condivide() {
     try { return /Mobi|Android|iPhone|iPad/i.test(navigator.userAgent) && !!navigator.canShare && navigator.canShare({ files: [new File(['x'], 'p.pdf', { type: 'application/pdf' })] }); } catch (e) { return false; }
   }
-  window.MDPdf = { crea: crea, consegna: consegna, scarica: scarica, condivide: condivide };
+  // copia del PDF nell'archivio su Google Drive (cartella per tipo di lavoro), una volta sola per ogni stima
+  function salva(p, d) {
+    var q = '?c=' + encodeURIComponent(location.pathname) + '&n=' + encodeURIComponent((d.cliente && d.cliente.nome) || '') +
+      '&t=' + encodeURIComponent(eur(d.totale || 0).replace('€ ', '')) + '&num=' + encodeURIComponent(p.numero);
+    return fetch('/sim' + q, { method: 'POST', body: p.blob, headers: { 'Content-Type': 'application/pdf' }, cache: 'no-store', credentials: 'omit' })
+      .then(function (r) { return r.ok; }).catch(function () { return false; });
+  }
+  // crea il PDF e ne salva la copia; con gli stessi dati restituisce lo stesso PDF (stesso numero), senza rifarlo
+  var fatti = {};
+  function pronto(d) {
+    var k; try { k = JSON.stringify(d); } catch (e) { k = String(Math.random()); }
+    if (!fatti[k]) {
+      fatti[k] = crea(d).then(function (p) { salva(p, d); return p; });
+      fatti[k].catch(function () { delete fatti[k]; });
+    }
+    return fatti[k];
+  }
+  window.MDPdf = { crea: crea, pronto: pronto, consegna: consegna, scarica: scarica, condivide: condivide };
 })();
