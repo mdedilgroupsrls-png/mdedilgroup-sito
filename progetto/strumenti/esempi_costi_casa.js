@@ -13,7 +13,7 @@ function scen(X,nb,nt,np,nr){const pav=X-5*nb;return {
  bagno:nb,tramez:nt,punti:X,quadro:'si',centr:1,radiat:nr,pAcqua:1,gasCuc:1,
  posPav:pav,posRiv:4,posZoc:X,porBat:np,raschi:Math.round(3.5*pav),rasat:Math.round(3.5*pav),levig:Math.round(3.5*pav),pitChi:Math.round(3.5*pav),
  sicur:'si',pulizia:X,proget:'si'}}
-for(const [X,nb,nt,np,nr] of [[50,1,10,4,4],[70,1,15,6,6],[100,2,20,8,8]]){const r=sim(X,scen(X,nb,nt,np,nr));
+for(const [X,nb,nt,np,nr] of [[50,1,10,4,4],[70,1,15,6,6],[80,1,16,7,7],[80,2,16,7,7],[100,2,20,8,8]]){const r=sim(X,scen(X,nb,nt,np,nr));
  const prog=r.righe.filter(x=>x[1].startsWith('Progetto')).reduce((a,x)=>a+x[3],0);
  console.log('\n== '+X+' m²: totale',r.tot.toFixed(2),'| €/m²',(r.tot/X).toFixed(0),'| senza progetto',(r.tot-prog).toFixed(0),(((r.tot-prog)/X)).toFixed(0));
  if(process.argv[2])r.righe.forEach(x=>console.log('  ',x[1],'|',x[2],'|',x[3]));}

@@ -311,7 +311,7 @@ VOCI = [
     ),
     dict(
         file='ristrutturazione-cucina-roma', madre='ristrutturazioni-interni', nome_madre='Ristrutturazioni interni', briciola='CUCINA',
-        title='Ristrutturazione cucina a Roma: costi di impianti e opere | MD Edil Group',
+        title='Ristrutturazione cucina a Roma: prezzi 2027 da %s + IVA | MD Edil Group' % eur(CUC_BASE),
         desc='Quanto costa ristrutturare la cucina a Roma: impianti, gas, punto acqua e posa da %s + IVA, con tre esempi calcolati dal nostro simulatore e le cucine che abbiamo fatto.' % eur(CUC_BASE),
         ey='RISTRUTTURAZIONI INTERNI · CUCINA',
         h1='Ristrutturazione della cucina a Roma: impianti, opere e costi',
