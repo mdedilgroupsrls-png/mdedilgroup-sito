@@ -162,7 +162,7 @@ VOCI = [
              P('Calcolo con un punto per ogni m² di casa, il quadro e lo smontaggio del vecchio impianto. Non comprende rasature e pitture dopo le tracce, che trovi a parte nel simulatore, né lampadari e corpi illuminanti.')),
             ('dichiarazione-di-conformita-impianto-elettrico', 'Norme e dichiarazione di conformità',
              P('L’impianto viene realizzato da tecnici abilitati e consegnato con la <b>dichiarazione di conformità</b> prevista dal D.M. 37/2008: è il documento che attesta che l’impianto è fatto a regola d’arte, e serve anche per le pratiche e per i bonus.') +
-             P('Il rifacimento dell’impianto elettrico, dentro una ristrutturazione, rientra nelle spese del bonus ristrutturazioni: trovi le regole nella nostra <a href="/detrazioni-ristrutturazione-infissi-2026">guida alle detrazioni 2026</a>.')),
+             P('Il rifacimento dell’impianto elettrico, dentro una ristrutturazione, rientra nelle spese del bonus ristrutturazioni: nel 2027 il 50% sulla prima casa e il 36% negli altri casi, con le regole nel nostro articolo sul <a href="/bonus-ristrutturazione-2027">bonus ristrutturazione 2027</a>.')),
             ('impianto-elettrico-e-ristrutturazione', 'Rifarlo durante la ristrutturazione',
              P('Il momento migliore per rifare l’impianto è durante una ristrutturazione: le tracce nei muri si aprono e si chiudono insieme alle altre opere, e con i <a href="/controsoffitti-cartongesso-roma">controsoffitti in cartongesso</a> si possono aggiungere faretti e strisce LED senza rompere i soffitti.') +
              P('Nel <a href="/simulatore-online-costi-ristrutturazioni-interni">simulatore della ristrutturazione</a> trovi l’impianto elettrico insieme a tutte le altre voci, con il totale della tua casa.')),
@@ -240,9 +240,9 @@ VOCI = [
             ('esempio-facciata-villa-250-mq', 'Esempio: villa con 250 m² di facciate',
              P('Stesso calcolo per una villa o una casa singola:') +
              TAB([('Ristrutturazione parziale', eur(round(F_VILLA[0])) + ' + IVA'), ('Cappotto termico 12 cm con intonachino', eur(round(F_VILLA[1])) + ' + IVA')])),
-            ('detrazioni-facciata-2026', 'Detrazioni fiscali nel 2026',
-             P('Il bonus facciate al 90% non c’è più. Per le spese pagate nel 2026 c’è la detrazione per le ristrutturazioni: 50% sull’abitazione principale e 36% negli altri casi, fino a 96.000 € per unità, in 10 anni. '
-               'Nei condomini ogni proprietario detrae la sua quota: verifica il tuo caso con l’amministratore o il commercialista. Dettagli e fonti ufficiali nell’articolo sul <a href="/bonus-casa-50-pagare-entro-31-dicembre-2026">bonus casa al 50% entro il 31 dicembre 2026</a>.')),
+            ('detrazioni-facciata-2026', 'Detrazioni fiscali nel 2027',
+             P('Il bonus facciate al 90% non c’è più. Per le spese pagate nel 2027 la legge di bilancio 2027 conferma la detrazione per le ristrutturazioni: 50% sull’abitazione principale e 36% negli altri casi, fino a 96.000 € per unità, in 10 anni. '
+               'Nei condomini ogni proprietario detrae la sua quota: verifica il tuo caso con l’amministratore o il commercialista. Dettagli e fonti ufficiali nell’articolo sul <a href="/bonus-ristrutturazione-2027">bonus ristrutturazione 2027</a>.')),
             ('zone-roma-facciate', 'In quali zone di Roma lavoriamo', P(ZONE)),
         ],
         faq=[('Quanto costa rifare la facciata di un condominio a Roma?', 'Con i nostri prezzi da %s a %s al m² + IVA, più ponteggio e oneri della sicurezza. Per 700 m² di facciate: circa %s + IVA con la ristrutturazione parziale e circa %s + IVA con il cappotto da 12 cm.' % (eur(parz), eur(capLR), eur(round(F_COND[0], -2)), eur(round(F_COND[1], -2)))),
@@ -298,8 +298,8 @@ VOCI = [
             ('esempio-terrazzo-30-mq', 'Esempio: terrazzo di 30 m²',
              P('Calcolato con il nostro simulatore per un terrazzo di 30 m² con 22 metri di bordo e un bocchettone, oneri della sicurezza (8%) compresi; smaltimento della guaina e piastrelle esclusi:') +
              TAB([('Impermeabilizzazione senza demolire', eur(round(T_SENZA)) + ' + IVA'), ('Rifacimento completo', eur(round(T_COMPL)) + ' + IVA')])),
-            ('detrazioni-terrazzo-2026', 'Detrazioni fiscali nel 2026',
-             P('Il rifacimento di terrazzi e balconi rientra nella detrazione per le ristrutturazioni: per le spese pagate nel 2026, 50% sull’abitazione principale e 36% negli altri casi. Verifica il tuo caso con il commercialista; dettagli nell’articolo sul <a href="/bonus-casa-50-pagare-entro-31-dicembre-2026">bonus casa al 50%</a>.')),
+            ('detrazioni-terrazzo-2026', 'Detrazioni fiscali nel 2027',
+             P('Il rifacimento di terrazzi e balconi rientra nella detrazione per le ristrutturazioni: per le spese pagate nel 2027, 50% sull’abitazione principale e 36% negli altri casi, fino a 96.000 € per unità. Verifica il tuo caso con il commercialista; dettagli e fonti ufficiali nell’articolo sul <a href="/bonus-ristrutturazione-2027">bonus ristrutturazione 2027</a>.')),
             ('zone-roma-terrazzi', 'In quali zone di Roma lavoriamo', P(ZONE)),
         ],
         faq=[('Quanto costa impermeabilizzare un terrazzo a Roma?', 'Con i nostri prezzi: senza demolire da %s al m², rifacimento completo da circa %s al m², + IVA. Per 30 m²: circa %s oppure circa %s + IVA.' % (eur(senza_mq), eur(round(completo_mq)), eur(round(T_SENZA, -1)), eur(round(T_COMPL, -1)))),
@@ -355,7 +355,7 @@ VOCI = [
              + '<video controls playsinline preload="none" poster="/img/social-cucina-roma-copertina.jpg" width="1080" height="1920" aria-label="Video: quanto costa rifare la cucina a Roma, impianti e prezzi" style="display: block; width: 100%; max-width: 420px; height: auto; margin: 0 0 18px; background: #000"><source src="/video/ristrutturazione-cucina-roma-reel.mp4" type="video/mp4">Il tuo browser non riproduce il video.</video>'),
             ('pratiche-e-bonus-cucina', 'Pratiche e bonus',
              P('Rifare impianti, rivestimenti e pitture senza toccare le pareti è di solito manutenzione; se sposti muri o cambi in modo importante gli impianti serve la <a href="/cila-o-scia-ristrutturazione-roma">CILA</a>, e la SCIA quando si tocca la struttura. Il nostro studio tecnico verifica il tuo caso.') +
-             P('Dentro una ristrutturazione, le opere della cucina rientrano nel bonus ristrutturazioni e possono aprire la strada al bonus mobili: trovi le regole nella <a href="/bonus-mobili-elettrodomestici-2026">guida al bonus mobili 2026</a>.')),
+             P('Dentro una ristrutturazione, le opere della cucina rientrano nel bonus ristrutturazioni e possono aprire la strada al bonus mobili: trovi le regole nella <a href="/bonus-mobili-2027">guida al bonus mobili 2027</a> (nel 2027 la legge parla solo di mobili, non più di elettrodomestici).')),
             ('zone-roma-ristrutturazione-cucina', 'Dove lavoriamo a Roma', P(ZONE)),
         ],
         faq=[('Quanto costa ristrutturare una cucina a Roma?', 'Con i prezzi del nostro simulatore le opere per una cucina completa (prese dedicate, punto acqua, gas, rivestimento e pareti) partono da circa %s + IVA. Mobili, elettrodomestici e piastrelle sono a parte.' % eur(CUC_BASE)),
@@ -425,7 +425,7 @@ VOCI = [
              P('Dove il cappotto non si può posare, per esempio su facciate vincolate o troppo vicine al confine, si può usare un rasante termoisolante da circa 1 cm, meno efficace ma quasi invisibile.')),
             ('cappotto-termico-condominio', 'Cappotto termico in condominio',
              P('In condominio il cappotto si decide in assemblea e si fa su tutta la facciata, insieme al rifacimento di intonaci, balconi e frontalini, così il ponteggio si monta una volta sola. Prepariamo noi il computo e il preventivo da portare in assemblea.') +
-             P('Le detrazioni per l’efficienza energetica cambiano di anno in anno: trovi le regole aggiornate nella nostra <a href="/detrazioni-ristrutturazione-infissi-2026">guida alle detrazioni 2026</a>.')),
+             P('Le detrazioni per l’efficienza energetica cambiano di anno in anno: per il 2027 l’ecobonus è al 50% sulla prima casa e al 36% negli altri casi, come spieghiamo nella <a href="/detrazioni-infissi-2027">guida alle detrazioni 2027</a>.')),
             ('zone-roma-cappotto-termico', 'Dove lavoriamo a Roma', P(ZONE)),
         ],
         faq=[('Quanto costa il cappotto termico al m² a Roma?', 'Con i prezzi del nostro simulatore il cappotto in EPS grafitato con rasatura armata e intonachino costa %s al m² con 12 cm e %s con 14 cm, + IVA, più ponteggio e oneri della sicurezza.' % (eur(cap12f), eur(cap14f))),
