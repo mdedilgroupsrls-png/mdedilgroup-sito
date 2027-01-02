@@ -81,3 +81,5 @@ MD Edil Group vende ristrutturazioni di classe **premium / lusso** e cerca clien
 - **Sì**: ristrutturazioni complete; bagno o cucina completi; ristrutturazioni parziali (rasatura e pittura, posa dei pavimenti, impermeabilizzazione del terrazzo anche senza demolizione).
 - **No**: manutenzione, riparazioni e piccoli interventi singoli di idraulica, elettricità o altre piccole lavorazioni.
 - L'assistente del sito (Sofia, ancora in prova) segue questa regola e, 10 secondi dopo una risposta, propone una volta sola il sopralluogo gratuito con il link WhatsApp (per le case in legno rimanda invece allo studio tecnico).
+
+- **Classe energetica delle case in legno** (Eugenio, 2/1/2027): le nostre strutture partono dalla classe A1 e arrivano fino alla A4 (dipende da isolamento, serramenti e impianti; certificata con l’APE). Scritto nelle domande di `/case-in-legno-prefabbricate-come-sono-fatte#classe-energetica-case-in-legno`.
