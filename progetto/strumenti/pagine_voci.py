@@ -519,6 +519,7 @@ VOCI = [
              ('Quanto costa una ristrutturazione chiavi in mano al m² a Roma?', 'Con il nostro simulatore da 600 a 1.000 € al m² + IVA, secondo i lavori: circa 43.600 € per 70 m² con un bagno, progetto e CILA compresi.'),
              ('Le pratiche edilizie sono comprese?', 'Sì, se le scegli nel preventivo: progetto, CILA o SCIA e direzione lavori costano %s al m² + IVA con il nostro studio tecnico.' % eur(I['proget'])),
              ('Quanto dura una ristrutturazione chiavi in mano?', 'Da 3 a 4 mesi per un appartamento da 70 a 100 m², da 7 a 10 giorni per un bagno.'),
+             ('Fate la ristrutturazione chiavi in mano di appartamenti e case a Roma?', 'Sì: ristrutturiamo chiavi in mano appartamenti, case e ville in tutta Roma e in provincia, con un solo contratto e un solo referente dal progetto alla consegna delle chiavi. Puoi calcolare il costo del tuo appartamento con il simulatore e poi confermarlo con il sopralluogo.'),
              ('Il sopralluogo si paga?', 'No: sopralluogo e preventivo sono gratuiti.')],
         sim=('/simulatore-online-costi-ristrutturazioni-interni', 'CALCOLA IL COSTO DELLA TUA CASA'),
         nota='Prezzi 2027 del listino MD Edil Group per gli interni, IVA esclusa: stime indicative, il prezzo definitivo si conferma dopo il sopralluogo gratuito. Tutti i lavori interni nella pagina <a href="/ristrutturazioni-interni">ristrutturazione di appartamenti a Roma</a>.',
